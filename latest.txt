@@ -1,85 +1,77 @@
 ===== V2EX HOT =====
-1. [分享创造] 做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码  (181 replies)
-    在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了，心里还是膈应；折腾 Rime 系吧，干净是干净，但皮肤和按键手感怎么调都跟原生差一口气。前阵子看到苹果自带键盘灰名单的新闻，干脆自己动手写了一个，叫 Lokey，1.0.1 刚过审上架。  做它的时候我就盯着两件事：真的连不上网，和手感贴近原生。  联网这块没写什么空头承诺，主 App 和键盘扩展直接没引 Network、CFNetwork、WebKit 这些网络框架，编译出来的二进制里
-    https://www.v2ex.com/t/1260856
-2. [职场话题] 工作快十年了，才攒了不到 20 个，是不是拉完了  (131 replies)
-    看到一个老哥，工作四五年攒了一百多个，想想自己工资一万出头，工作快十年了，才攒了不到 20 个。无房、无车、无不良爱好、无购置任何资产，除了谈对象估计花了也有个大几万、健身买课花了五六万，偶尔旅个游，买个电子产品大几万，其他想不起来花哪儿了，平时吃喝方面还算比较舍得，一个月吃饭两三千估计有的。
-    https://www.v2ex.com/t/1260954
-3. [发音] gemini 怎么读？  (123 replies)
-    https://www.v2ex.com/t/1260881
-4. [生活] 开智以后绝对不会买的衣服是什么  (115 replies)
-    https://www.v2ex.com/t/1260826
-5. [推广] [HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度  (112 replies)
-    站点： https://hyperapi.cc  欢迎加 QQ 群：1095326876
-    https://www.v2ex.com/t/1260821
-6. [职场话题] AI 全面接手编程工作后，感觉工作越来越无聊了  (103 replies)
-    以前古法编程的时候，时间过得很快。现在时间尤其难熬，更重要的是，效率越来越高，反而越感受不到输出的价值。每天翻很多遍论坛、摸鱼、做自己的事，也是索然无味。  看着其他较传统部门同事忙忙碌碌的样子，虽然我也很忙，但是我们的忙碌是不一样的。我的软件职业生涯不会就在这种索然无味中走完吧？  各位 V 友有同样的感觉吗？
-    https://www.v2ex.com/t/1260812
-7. [分享创造] 失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评  (89 replies)
-    - 失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。 - 看你们能玩到哪些隐藏剧情哈哈 - 能切换方言的，看有没有你们那边的语言 - 下方有二维码哈 --- 如果觉得能玩，希望多多分享吧，谢谢 --- ![img](https://i.imgur.com/p7ypQsQ.jpeg)
-    https://www.v2ex.com/t/1260803
-8. [职场话题] 今天通知裁员  (80 replies)
-    坐标：深圳福田 前端开发 34 岁  大佬们给点建议，是拿失业金适应日后的下行日子还是，转 AI
-    https://www.v2ex.com/t/1260936
+1. [职场话题] 焦虑症又有点严重了  (135 replies)
+    之前发作过一段时间，相对严重，去看医生，开了点抗抑郁和焦虑的药，吃了一颗那个副作用差点没给我送走，吐了几次。坚决不吃了。  后面轮番发作，着实难受，心理咨询，八段锦，看各种书，儒释道里面都去找过解法。中西方文化都去扣过门。慢慢好转。好了比较长一段时间。  最近因为工作的原因，压力逐渐累积，又有点复苏的痕迹，身体反应开始有点体现。  问问大家，有没有天涯沦落人
+    https://www.v2ex.com/t/1261123
+2. [职场话题] 工作了 16 年第一次税前百万  (129 replies)
+    受益于一笔到期的股权，也算实现了一个小成就。  最近几年身边每个季度都在裁人换新，有时焦虑有时认命有时不甘，最近每天到工位第一件事读一遍滕王阁序，渐渐有了宿命论的倾向。
+    https://www.v2ex.com/t/1261174
+3. [推广] 牛市要来了！股票 ETF 免五券商火热开通中！抽键盘迈从 Ace 68 V2  (111 replies)
+    果然 3400 点抄底了，哈哈，有没有胆子大的朋友抄底了？  ⚠️这周抽键盘迈从 Ace 68 V2   ⚠️回帖即可参与抽奖！  ⚠️大笑脸开户，股票基金 etf 最低费率，etf 低至“万 0.5 免五”，欢迎来开！  ⚠️大笑脸开户推荐： YH 证券：ETF 万 0.5 免 5 [etf 费率最低，打新，纳指，宽基，逆回购 1 折，新手必备] GTHT ： ETF 万 0.5 免 5 [etf 费率低，头部券商] GD 证券： 万 1 免 5 [低门槛股票 etf 双免 5,龙头券商] DB 证券： 万 0.641 免 5 [国企券
+    https://www.v2ex.com/t/1261121
+4. [程序员] 闭源软件还有未来吗  (96 replies)
+    今天下载试用了下 OpenIdea  发现整体的体验和 IntelliJ Idea 很接近了，甚至都还有插件系统  加上 Tauri + Rust 的优势，相信取代 IntelliJ Idea 指日可待  --- 但是在喜迎开源平替以及看乐子的同时  我突然意识到 AI 极大增强了这样的软件迭代模式  让开源社区来分摊软件测试的成本  软件开发者只需要让 AI 不断地生成代码，社区就会自动帮忙测试并提 issue   相比之下，闭源软件因为没有社区只能自己承担测试成本，而复杂软件的测试成本是巨大的  开源软件开发者只需要
+    https://www.v2ex.com/t/1261179
+5. [OpenAI] 谁能想到四年前今天，这条推文开启了 AI 时代  (87 replies)
+    短短四年，咱们的生活娱乐和工作都被彻底重塑了   https://i.imgur.com/Btcfbmq.jpeg
+    https://www.v2ex.com/t/1261135
+6. [分享创造] iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码]  (86 replies)
+    大家好，最近我发布了自己的第一款 macOS 应用 **iFloat** 🎉 想和大家分享一下，也借这个帖子送出一些激活码。  浏览器的画中画可以把视频留在屏幕一角。我想，等 Codex 跑任务时，能不能也把它的最后几行输出留在眼前？于是做了 **iFloat**。它是一款原生 macOS 画中画工具，可以把**窗口、桌面、框选区域或整个显示器**的画面变成置顶浮窗。切换桌面继续工作时，抬眼就能看到进展。  iFloat 可以将 Mac 中的任意画面进行画中画，是的，你没听错，任意！  **[https://ifloat.app](https
+    https://www.v2ex.com/t/1261138
+7. [宽带症候群] 减少开支，家里宽带电信换了联通有感  (77 replies)
+    原来是 59 元的江苏电信 50g 流量 1000 分钟通话，宽带 500mbps，上行 70mbps，（不是主卡） 换了一个限定的联通套餐 19 元 70g 流量 900 通话和免费 300mbps,上行 30mbps。体感上晚高峰的时候，上行会有点限速，然后跨网使用 cn2 或者使用 9929 感觉抖动和延迟都比电信的略高，有点后悔了。。。
+    https://www.v2ex.com/t/1261204
+8. [程序员] 把笔记本电脑当台式机用的朋友多么？  (70 replies)
+    听说不少码农笔记本 24 小时开机，笔记本散热没台式机好，这么用，是不是会降低笔记本电脑的使用寿命？
+    https://www.v2ex.com/t/1261219
+9. [买买买] 分享一个你买到智商税的东西或者好用的东西  (68 replies)
+    昨天有个老哥提了个主题《开智以后绝对不会买的衣服是什么》 今天我想把范围增广一点，不限制衣服，也包括好用的
+    https://www.v2ex.com/t/1261156
 
 ===== XUEQIU HOT STOCKS (opencli; rebang.vip topics as fallback) =====
-1 英伟达 NVDA 0.32% @ 150.975 热度：14577  [RISING 624→14577 since 2026-11-29]  https://xueqiu.com/S/NVDA
-2 Summit Therapeutics SMMT 91.82% @ 20.39 热度：12141  [NEW]  https://xueqiu.com/S/SMMT
-3 闪迪 SNDK 4.85% @ 89.5 热度：8060  https://xueqiu.com/S/SNDK
-4 Anthropic ANT 9.30% @ 100.425 热度：7684  https://xueqiu.com/S/ANT
-5 康方生物 09926 3.75% @ 59.55 热度：5996  [NEW]  https://xueqiu.com/S/09926
-6 科蓝软件 SZ300663 20.03% @ 7.97 热度：5927  [NEW]  https://xueqiu.com/S/SZ300663
-7 SK海力士 SKHY 7.66% @ 128.65 热度：4980  [RISING 2990→4980 since 2026-11-28]  https://xueqiu.com/S/SKHY
-8 美光科技 MU 7.14% @ 693.165 热度：4628  https://xueqiu.com/S/MU
+1 英伟达 NVDA 2.99% @ 157.105 热度：18647  https://xueqiu.com/S/NVDA
+2 Anthropic ANT 3.17% @ 109.8231 热度：7660  https://xueqiu.com/S/ANT
+3 Summit Therapeutics SMMT 11.02% @ 22.66 热度：5809  https://xueqiu.com/S/SMMT
+4 闪迪 SNDK -1.15% @ 88.8 热度：5717  https://xueqiu.com/S/SNDK
+5 SK海力士 SKHY 4.67% @ 133.415 热度：4710  https://xueqiu.com/S/SKHY
+6 康方生物 09926 30.98% @ 78 热度：3849  https://xueqiu.com/S/09926
+7 美光科技 MU 4.17% @ 719.245 热度：3782  https://xueqiu.com/S/MU
+8 超威半导体 AMD 7.48% @ 459.7682 热度：3005  https://xueqiu.com/S/AMD
 
 ===== HF TEXT-GEN NEW 7D (downloads desc, likes desc; re-uploads and quants folded) =====
-window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
-1. prism-ml/Ternary-Bonsai-2.5-27B-GGUF | downloads 659285 | likes 948 | created 2026-11-24 | https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-2. ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF | downloads 171591 | likes 451 | created 2026-11-26 | https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
-   also: thiagovelsa/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF | downloads 11586 | likes 1 | created 2026-11-25 | https://huggingface.co/thiagovelsa/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF | FLAG possibly inflated downloads (very few likes) | repackages thinkingmachines/Inkling-2-Mini
-   also: onemunanoyo/Inkling-2-Mini-GSQ-RCO-Abliterated-GGUF | downloads 4638 | likes 4 | created 2026-11-27 | https://huggingface.co/onemunanoyo/Inkling-2-Mini-GSQ-RCO-Abliterated-GGUF | repackages thinkingmachines/Inkling-2-Mini
-3. AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF | downloads 57244 | likes 247 | created 2026-11-24 | https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
-   also: kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF | downloads 40138 | likes 15 | created 2026-11-24 | https://huggingface.co/kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-   also: dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF | downloads 23305 | likes 16 | created 2026-11-25 | https://huggingface.co/dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-   also: OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF | downloads 5184 | likes 1 | created 2026-11-28 | https://huggingface.co/OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-4. florian862-art/ERNIE-5.5-Flash-Preview-Basalt | downloads 56059 | likes 8 | created 2026-11-26 | https://huggingface.co/florian862-art/ERNIE-5.5-Flash-Preview-Basalt | FLAG possibly inflated downloads (very few likes)
-5. KRAFTON/Raon-1-mini-gguf | downloads 41179 | likes 71 | created 2026-11-24 | https://huggingface.co/KRAFTON/Raon-1-mini-gguf
-6. Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF | downloads 39821 | likes 1 | created 2026-11-27 | https://huggingface.co/Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF | FLAG possibly inflated downloads (very few likes)
-7. dendriteholdings/Ingot-genesis-9B-Q2 | downloads 34788 | likes 0 | created 2026-11-26 | https://huggingface.co/dendriteholdings/Ingot-genesis-9B-Q2 | FLAG possibly inflated downloads (very few likes)
-8. peasantsmith/Ling-3.2-air-Maya-GGUF | downloads 26592 | likes 14 | created 2026-11-26 | https://huggingface.co/peasantsmith/Ling-3.2-air-Maya-GGUF
-9. ccore/Inkling-2-Mini-3D-Coder | downloads 23424 | likes 101 | created 2026-11-29 | https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder
-10. tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview | downloads 17875 | likes 2 | created 2026-11-29 | https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview | FLAG possibly inflated downloads (very few likes)
-11. incoai/Inkling-2-Mini-DFlash2 | downloads 12940 | likes 72 | created 2026-11-24 | https://huggingface.co/incoai/Inkling-2-Mini-DFlash2
-   also: maternion/Inkling-2-Mini-DFlash2-GGUF | downloads 5451 | likes 5 | created 2026-11-26 | https://huggingface.co/maternion/Inkling-2-Mini-DFlash2-GGUF | repackages incoai/Inkling-2-Mini-DFlash2
-12. peasantsmith/ERNIE-5.5-Flash-Preview-Maya-GGUF | downloads 12394 | likes 20 | created 2026-11-24 | https://huggingface.co/peasantsmith/ERNIE-5.5-Flash-Preview-Maya-GGUF
-   also: Xylolabs/ERNIE-5.5-Flash-Preview-GGUF | downloads 10609 | likes 2 | created 2026-11-26 | https://huggingface.co/Xylolabs/ERNIE-5.5-Flash-Preview-GGUF | FLAG possibly inflated downloads (very few likes) | repackages baidu/ERNIE-5.5-Flash-Preview
-   also: Baekpica/ERNIE-5.5-Flash-Preview-VQ-GGUF | downloads 9358 | likes 0 | created 2026-11-29 | https://huggingface.co/Baekpica/ERNIE-5.5-Flash-Preview-VQ-GGUF | repackages baidu/ERNIE-5.5-Flash-Preview
-13. XingChen-AGI/Xing4.1-Preview | downloads 11768 | likes 1060 | created 2026-11-25 | https://huggingface.co/XingChen-AGI/Xing4.1-Preview
-14. pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF | downloads 7436 | likes 0 | created 2026-11-29 | https://huggingface.co/pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF
-15. mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF | downloads 6528 | likes 1 | created 2026-11-28 | https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF
-16. mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF | downloads 6486 | likes 2 | created 2026-11-26 | https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF
-17. yadavkapil7155/Falcon3-10B-Instruct-GGUF | downloads 5968 | likes 1 | created 2026-11-28 | https://huggingface.co/yadavkapil7155/Falcon3-10B-Instruct-GGUF
-18. skyzer4ever/GigaChat4-708B-A41B-GGUF | downloads 5936 | likes 4 | created 2026-11-27 | https://huggingface.co/skyzer4ever/GigaChat4-708B-A41B-GGUF
-19. thatacube/Qwen3.8-27B-MoE-GGUF | downloads 5712 | likes 1 | created 2026-11-25 | https://huggingface.co/thatacube/Qwen3.8-27B-MoE-GGUF
-20. necrasov-ilya/GigaChat4-37B-A4B-NKSV-GGUF | downloads 5347 | likes 4 | created 2026-11-26 | https://huggingface.co/necrasov-ilya/GigaChat4-37B-A4B-NKSV-GGUF
-21. ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp | downloads 5254 | likes 3 | created 2026-11-28 | https://huggingface.co/ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp
-22. NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic-GGUF | downloads 5043 | likes 1 | created 2026-11-26 | https://huggingface.co/NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic-GGUF
-23. hongyue0721/banju-pal | downloads 4746 | likes 1 | created 2026-11-24 | https://huggingface.co/hongyue0721/banju-pal
-24. mradermacher/Dark-Scarlett-v1.0-26B-A4B-Uncensored-i1-GGUF | downloads 4721 | likes 0 | created 2026-11-26 | https://huggingface.co/mradermacher/Dark-Scarlett-v1.0-26B-A4B-Uncensored-i1-GGUF
-25. AbsentTraceX/ATX-Specialist-2B-GGUF | downloads 4701 | likes 1 | created 2026-11-29 | https://huggingface.co/AbsentTraceX/ATX-Specialist-2B-GGUF
+window: created >= 2026-11-24T17:05Z, 4113 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
+1. ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF | downloads 201798 | likes 504 | created 2026-11-26 | https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
+   also: Emansec/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF | downloads 15006 | likes 2 | created 2026-11-25 | https://huggingface.co/Emansec/Inkling-2-Mini-Unbound-Fast-AntiOverthink-GGUF | FLAG possibly inflated downloads (very few likes) | repackages thinkingmachines/Inkling-2-Mini
+   also: alesha-pro/Inkling-2-Mini-GSQ-RCO-Uncensored-GGUF | downloads 7374 | likes 20 | created 2026-11-29 | https://huggingface.co/alesha-pro/Inkling-2-Mini-GSQ-RCO-Uncensored-GGUF | repackages thinkingmachines/Inkling-2-Mini
+2. AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF | downloads 77037 | likes 273 | created 2026-11-24 | https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF
+   also: kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF | downloads 45911 | likes 16 | created 2026-11-24 | https://huggingface.co/kelsey1337/Ternary-Bonsai-2.5-27B-Uncensored-MTP-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+   also: dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF | downloads 26863 | likes 17 | created 2026-11-25 | https://huggingface.co/dealignai/Bonsai-2.5-27B-UNCENSORED-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+   also: OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF | downloads 8567 | likes 1 | created 2026-11-28 | https://huggingface.co/OS-Software/Ternary-Bonsai-2.5-27B-Uncensored-Heretic-GGUF | repackages prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+3. florian862-art/ERNIE-5.5-Flash-Preview-Basalt | downloads 56956 | likes 8 | created 2026-11-26 | https://huggingface.co/florian862-art/ERNIE-5.5-Flash-Preview-Basalt | FLAG possibly inflated downloads (very few likes)
+4. ccore/Inkling-2-Mini-3D-Coder | downloads 41088 | likes 139 | created 2026-11-29 | https://huggingface.co/ccore/Inkling-2-Mini-3D-Coder
+5. Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF | downloads 40635 | likes 1 | created 2026-11-27 | https://huggingface.co/Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF | FLAG possibly inflated downloads (very few likes)
+6. dendriteholdings/Ingot-genesis-9B-Q2 | downloads 34941 | likes 0 | created 2026-11-26 | https://huggingface.co/dendriteholdings/Ingot-genesis-9B-Q2 | FLAG possibly inflated downloads (very few likes)
+7. peasantsmith/Ling-3.2-air-Maya-GGUF | downloads 30344 | likes 16 | created 2026-11-26 | https://huggingface.co/peasantsmith/Ling-3.2-air-Maya-GGUF
+8. tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview | downloads 24522 | likes 3 | created 2026-11-29 | https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview | FLAG possibly inflated downloads (very few likes)
+9. decentfuture/DeepSeek-V4.1-Flash-1017-dsx-t16 | downloads 15661 | likes 0 | created 2026-11-27 | https://huggingface.co/decentfuture/DeepSeek-V4.1-Flash-1017-dsx-t16 | FLAG possibly inflated downloads (very few likes)
+10. Baekpica/ERNIE-5.5-Flash-Preview-VQ-GGUF | downloads 14227 | likes 0 | created 2026-11-29 | https://huggingface.co/Baekpica/ERNIE-5.5-Flash-Preview-VQ-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: Xylolabs/ERNIE-5.5-Flash-Preview-GGUF | downloads 10925 | likes 3 | created 2026-11-26 | https://huggingface.co/Xylolabs/ERNIE-5.5-Flash-Preview-GGUF | repackages baidu/ERNIE-5.5-Flash-Preview
+11. XingChen-AGI/Xing4.1-Preview | downloads 13803 | likes 1110 | created 2026-11-25 | https://huggingface.co/XingChen-AGI/Xing4.1-Preview
+12. mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF | downloads 8907 | likes 1 | created 2026-11-28 | https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF
+13. mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF | downloads 8551 | likes 2 | created 2026-11-26 | https://huggingface.co/mr-andrey-isachenko/Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF
+14. pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF | downloads 8446 | likes 0 | created 2026-11-29 | https://huggingface.co/pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF
+15. ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp | downloads 6666 | likes 3 | created 2026-11-28 | https://huggingface.co/ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp
+16. thatacube/Qwen3.8-27B-MoE-GGUF | downloads 6646 | likes 1 | created 2026-11-25 | https://huggingface.co/thatacube/Qwen3.8-27B-MoE-GGUF
+17. maternion/Inkling-2-Mini-DFlash2-GGUF | downloads 6142 | likes 5 | created 2026-11-26 | https://huggingface.co/maternion/Inkling-2-Mini-DFlash2-GGUF
+18. skyzer4ever/GigaChat4-708B-A41B-GGUF | downloads 6105 | likes 5 | created 2026-11-27 | https://huggingface.co/skyzer4ever/GigaChat4-708B-A41B-GGUF
+19. yadavkapil7155/Falcon3-10B-Instruct-GGUF | downloads 5980 | likes 2 | created 2026-11-28 | https://huggingface.co/yadavkapil7155/Falcon3-10B-Instruct-GGUF
+20. Saiko016/Inkling-2-Mini-Cyber-Basalt | downloads 5953 | likes 3 | created 2026-11-27 | https://huggingface.co/Saiko016/Inkling-2-Mini-Cyber-Basalt
+21. bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF | downloads 5944 | likes 0 | created 2026-11-29 | https://huggingface.co/bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF
+22. MCGlitch1001/organic-ai-gemma4-12b | downloads 5643 | likes 0 | created 2026-11-28 | https://huggingface.co/MCGlitch1001/organic-ai-gemma4-12b
+23. necrasov-ilya/GigaChat4-37B-A4B-NKSV-GGUF | downloads 5640 | likes 5 | created 2026-11-26 | https://huggingface.co/necrasov-ilya/GigaChat4-37B-A4B-NKSV-GGUF
+24. mradermacher/MoE-tikz-DPO-V2-i1-GGUF | downloads 5474 | likes 1 | created 2026-11-29 | https://huggingface.co/mradermacher/MoE-tikz-DPO-V2-i1-GGUF
+25. AbsentTraceX/ATX-Specialist-2B-GGUF | downloads 5425 | likes 1 | created 2026-11-29 | https://huggingface.co/AbsentTraceX/ATX-Specialist-2B-GGUF
 
 --- details (top 25 families, first row of each) ---
-## prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-   base_model: ['Qwen/Qwen3.8-27B']
-   license: apache-2.0
-   params: None
-   excerpt: A 27B ternary model built for agents, for llama.cpp (CUDA, Metal, CPU) > **\~9×** smaller than FP16 | **FP16-level** agentic tool calling | **90%** of FP16 agentic coding | the **strongest agentic model under 10 GB** Ternary Bonsai 2.5 27B is the agentic release of the Ternary Bonsai 27B line. It keeps the Qwen3.8-27B hybrid-attention architecture and the ternary weight format of Bonsai 2, so it is still **1.76 bits per weight** and **5.93 GB**, against 53.8 GB for the FP16 model. This release targets long-horizon, tool-driven work. - **FP16-level agentic tool calling at one ninth of the size*
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Ternary Bonsai 2.5 27B on the ITLab Bench ‹ ITLAB <https://itlab.cl/en/ternary-bonsai-2-5-27b-itlab-bench/>
-   coverage: N/A <https://www.eesel.ai/blog/ternary-bonsai-2-5-review>
-   coverage: PrismML — Introducing Ternary Bonsai 2.5 27B: Powering Agentic Coding and Private Knowledge Work <https://prismml.com/news/bonsai-2-5-27b>
-   coverage: Ternary Bonsai 2.5 27B | Hacker News <https://news.ycombinator.com/item?id=50633922>
 ## ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF
    base_model: thinkingmachines/Inkling-2-Mini
    license: apache-2.0
@@ -106,17 +98,20 @@ window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, qua
    excerpt: > **Notice (Apache-2.0 §4(b) & §6):** This repository is an **independent, unofficial community conversion** of > [baidu/ERNIE-5.5-Flash-Preview](https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview) into the `.basalt` single-file > format for [Basalt](https://github.com/jesdga95/basalt). It is not affiliated with, sponsored by, or endorsed by > Baidu, Inc. or the Basalt maintainers. Model file for [Basalt](https://github.com/jesdga95/basalt) ([basalt.jgulfo.com](https://basalt.jgulfo.com)), a local inference engine for NVIDIA Blackwell GPUs (sm_120) with an OpenAI- and Anthropic-compatible AP
    card_api_mentions: []
    api_providers_live: none
-   coverage: Is ERNIE-5.5-Flash-Preview Getting Dumber? Community Reviews | IADT <https://isaidumber.today/model/ernie/version/ernie5-5flashpreview>
-   coverage: Is Claude Opus & DeepSeek RIP? Testing ERNIE 5.5 160GB Local AI 🤯 <https://www.youtube.com/watch?v=ZQGi61LS7n4>
-## KRAFTON/Raon-1-mini-gguf
-   base_model: ['KRAFTON/Raon-1-mini', 'KRAFTON/Raon-1-mini-dflash2']
+   coverage: Cool Random Website <https://coolrandomwebsite.com/p/bookmark-0279/jesdga95/basalt/blob/main/docs/models/ernie55.md>
+   coverage: feat(ernie55): add ERNIE-5.5-Flash-Preview support (MXFP4 converter, DSpark drafter, MMQ/PeerShare prefill, GQA HCA/MLA-DSA, AVX-VNNI CPU kernel) <https://github.com/jesdga95/basalt/pull/687>
+   coverage: ERNIE 5.5 Flash Preview - Intelligence, Performance & Price Analysis | Artificial Analysis <https://artificialanalysis.ai/models/ernie-5-5-flash>
+## ccore/Inkling-2-Mini-3D-Coder
+   base_model: thinkingmachines/Inkling-2-Mini
    license: apache-2.0
-   params: None
-   excerpt: > [!NOTE] > This repository contains the GGUF files of [Raon-1 mini](https://huggingface.co/KRAFTON/Raon-1-mini) for llama.cpp. > > The GGUF files were converted from the BF16 weights of the same checkpoint. The main repository stores the routed experts in MXFP8. Q6_K and smaller were quantized with an importance matrix (imatrix). Raon-1 mini is a 30B-A4B Mixture-of-Experts (MoE) language model, designed and **trained from scratch** by [KRAFTON AI](https://krafton.ai/en/). It demonstrates **strong capabilities in Korean conversation and agentic tasks**. As part of the Raon open model family, i
-   card_api_mentions: ['Raon-1 mini can be used with agent harnesses such as [Hermes Agent](https://github.com/NousResearch/hermes-agent), [Pi](https://pi.dev), and [OpenCode](https://opencode.ai) through an OpenAI-compatibl']
+   params: 26388641280
+   excerpt: Inkling 2 Mini-3D-Coder generates interactive Three.js scenes with **roughly 34–86% fewer output tokens** in my tests. The LoRA used **34.7% fewer tokens on average** across 19 scenes, and the strongest result I saw used **86.8% fewer**. Give it a scene description and it writes a standalone HTML file you can open in a browser and explore. [Base model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) I started this experiment because Thinking Machines Lab offered free LoRA fine-tuning for Inkling 2 Mini on Tinker. It gave me a chance to revisit a question from my earlier 4B experiments.
+   card_api_mentions: []
    api_providers_live: none
-   coverage: Raon-1 mini Can Fit a 24 GB GPU, but Needs the Fork <https://webdiga.com/raon-1-mini-local/>
-   coverage: KRAFTON's Raon-1 mini preview: IQ4_XS GGUF with the DFlash2 drafter — Results v2 — niklaslenz.com <https://niklaslenz.com/v2/raon-1-mini-preview-5060ti-iq4xs-dflash2-llamacpp/>
+   coverage: Inkling 2 Mini 3D Coder: Three.js Scenes, Too Big for 8GB | Michael Leung <https://www.michaelleung.info/latest-news/inkling-2-mini-3d-coder-threejs-8gb-gpu>
+   coverage: A LoRA turned Inkling 2 Mini into a 3D scene coder that uses a third fewer tokens — the video makes the case — AI Frontier Post <https://aifrontierpost.com/articles/inkling-2-mini-3d-coder-fewer-tokens/>
+   coverage: Inkling-2-Mini-3D-Coder Performance Metrics and User Feedback Released :: Neural Wire <https://neuralwire.co/articles/inkling-2-mini-3d-coder-performance-metrics-and-user-feedback-released/>
+   coverage: Inkling-2-Mini-3D-Coder LoRA cuts 3D scene tokens up to 86.8% <https://aibriefs.news/card/c8a3dc7f-3773-444a-83c6-51a63174bd83>
 ## Shozi007/Qwen3-Coder-Next-Uncensored-Heretic-GGUF
    base_model: ['llmfan46/Qwen3-Coder-Next-Uncensored-Heretic']
    license: apache-2.0
@@ -140,47 +135,36 @@ window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, qua
    excerpt: GGUF quants of [Ling-3.2-air](https://huggingface.co/inclusionAI/Ling-3.2-air) by inclusionAI. Quality is measured against the original model on a mixed set of chat, code, reasoning, tool-call, long and multilingual text. The same measurement as a chart, by model file size, next to bartowski's GGUF files (scored the same way, on the same conversations): Measured with Project Maya (`./maya.sh --bench`) on Tesla V100-PCIE-32GB cards (2x Xeon Gold 6138, PCIe 3.0), drafting on, median of 3 runs: On one card part of Maya-S's experts run from RAM. Vision: `vision/Ling-3.2-air-mmproj-BF16.gguf` (0.87
    card_api_mentions: []
    api_providers_live: none
-   coverage: mw00/project-maya <https://github.com/mw00/project-maya/>
    coverage: tools/ling_quant: Maya quants of Ling-3.2-air (4 tiers) + evaluation against FP8 <https://github.com/mw00/project-maya/pull/1247>
-   coverage: FeliksMaks/Ling-AMD <https://github.com/FeliksMaks/Ling-AMD>
-## ccore/Inkling-2-Mini-3D-Coder
-   base_model: thinkingmachines/Inkling-2-Mini
-   license: apache-2.0
-   params: 26388641280
-   excerpt: Inkling 2 Mini-3D-Coder generates interactive Three.js scenes with **roughly 34–86% fewer output tokens** in my tests. The LoRA used **34.7% fewer tokens on average** across 19 scenes, and the strongest result I saw used **86.8% fewer**. Give it a scene description and it writes a standalone HTML file you can open in a browser and explore. [Base model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) I started this experiment because Thinking Machines Lab offered free LoRA fine-tuning for Inkling 2 Mini on Tinker. It gave me a chance to revisit a question from my earlier 4B experiments.
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Inkling 2 Mini 3D Coder: Three.js Scenes, Too Big for 8GB | Michael Leung <https://www.michaelleung.info/latest-news/inkling-2-mini-3d-coder-threejs-8gb-gpu>
-   coverage: A LoRA turned Inkling 2 Mini into a 3D scene coder that uses a third fewer tokens — the video makes the case — AI Frontier Post <https://aifrontierpost.com/articles/inkling-2-mini-3d-coder-fewer-tokens/>
-   coverage: Inkling-2-Mini-3D-Coder Performance Metrics and User Feedback Released :: Neural Wire <https://neuralwire.co/articles/inkling-2-mini-3d-coder-performance-metrics-and-user-feedback-released/>
-   coverage: Inkling-2-Mini-3D-Coder LoRA cuts 3D scene tokens up to 86.8% <https://aibriefs.news/card/c8a3dc7f-3773-444a-83c6-51a63174bd83>
+   coverage: mw00/project-maya <https://github.com/mw00/project-maya/>
+   coverage: inclusionAI Ling-3.2-Air Benchmark Results for Data Analysis | Plotly <https://plotly.com/blog/ling-3-2-air-plotly-data-analytics-bench/>
 ## tablinum/Moon-Beam-2-8B-A1B-GGUF-Research-Preview
    base_model: tablinum/Moon-Beam-2-8B-A1B-Research-Preview
    license: mit
    params: None
-   excerpt: GGUF builds of the Moon-beam 2 Research Preview: standard `Q8_0`–`IQ3_XXS` rungs, `MXFP4_MOE`, and Lite-Beam v2 1–2 bit quants. > **Status: Research Preview.** This is the Round 2 loop *retrofit* of Moon-Beam 1: a small adapter trained on 14M tokens, > 131K context. **Coming soon — Moon-beam 2 Preview:** full-weight looped training of all 8B parameters (in training now) > and a **3M-token context window**. Track: Research Preview → **Preview (next)** → Release. > **Runtime note.** These files hold the Research Preview trunk (Round 2 LoRA merged, band routers adapted) and run as a > normal **si
+   excerpt: GGUF builds of the Moon-beam 2 Research Preview (standard `Q8_0`–`IQ3_XXS` rungs, `MXFP4_MOE`, and Lite-Beam v2 1–2 bit quants). This card mirrors the [main repo card](https://huggingface.co/tablinum/Moon-Beam-2-8B-A1B-Research-Preview). Moon-beam 2 is a **looped Mixture-of-Experts** model: the middle of the network (layers 12–19) runs **twice** per token, giving each token more sequential compute without adding weights. It continues [Moon-Beam-8B-A1B](https://huggingface.co/tablinum/Moon-Beam-8B-A1B) (8B total / ~1B active, built on `inclusionAI/Ling-3.0-tiny`). We release Moon-beam 2 in the 
    card_api_mentions: []
    api_providers_live: none
    coverage: Moon-Beam 2 8B-A1B — MoE модель Moon-Beam 2: петлевая архитектура 8B | NeyroLearn <https://neyrolearn.cloud/news/tablinum--moon-beam-2-8b-a1b-research-preview/>
-## incoai/Inkling-2-Mini-DFlash2
-   base_model: ['thinkingmachines/Inkling-2-Mini']
-   license: apache-2.0
-   params: 494983424
-   excerpt: [Blog](https://inco.ai/blog/dflash2/) | [GitHub](https://github.com/z-lab/dflash) This repository contains the DFlash 2 draft model for [`thinkingmachines/Inkling-2-Mini`](https://huggingface.co/thinkingmachines/Inkling-2-Mini). It is not a standalone language model: it runs inside a speculative decoding server and drafts tokens for the target model to verify. DFlash 2 is a block-diffusion drafter for speculative decoding. It predicts a whole block of tokens in a single pass and keeps the top candidates at every position. A lightweight selector then traces one coherent path through them. Two-t
+## decentfuture/DeepSeek-V4.1-Flash-1017-dsx-t16
+   base_model: ['deepseek-ai/DeepSeek-V4.1-Flash-1017']
+   license: mit
+   params: None
+   excerpt: DeepSeek-V4.1-Flash-1017 (552B MoE + 196B Engram) in one 252 GB download for two RTX 3090s and 128 GB of RAM, with the routed experts in **T16**, dsx's own trellis format: exllamav3's bitshift trellis with a codebook made for desktop CPUs, quantized from DeepSeek's original weights. Runs on [**dsx**](https://github.com/lxe/dsx), a Rust + CUDA engine for this model. The default package contains an IQ4_NL Engram table. The optional `q6k-engram` branch uses Q6_K instead; the quality measurements below identify the package used for each result. The quality and speed figures below belong to this mo
    card_api_mentions: []
    api_providers_live: none
-   coverage: Inkling 2 Mini on a 5060 Ti: 93 t/s with DFlash2, 5/5 Tool Calling, and a Better Car Configurator <https://njannasch.dev/blog/inkling-2-mini-5060ti-dflash2-coding/>
-   coverage: Inco AI's DFlash2 Makes Inkling-2-Mini Run 2.77x Faster on a Single GPU <https://alphasignal.ai/model/inco-ai-s-dflash2-makes-inkling-2-mini-run-2-77x-faster-on-a-single-gpu>
-   coverage: Inkling 2 Mini reaches 2.2x Qwen3.8-27B's output rate on a 120k prompt in 41.5 GiB, 1.2x at chat, and scores lower on GSM8K | Adam Costanza <https://acostanza.com/benchmarks/inkling2-mini-vs-qwen38-27b/>
-## peasantsmith/ERNIE-5.5-Flash-Preview-Maya-GGUF
+   coverage: lxe/dsx <https://github.com/lxe/dsx>
+   coverage: DeepSeek-V4.1-Flash-1017 quantized build for the dsx engine · Tensor Journal <https://tensorjournal.com/en/news/model-authors-quantized-build-dsx-engine>
+   coverage: Deepseek's latest AI model is smarter than ever, but its low running costs come at a price — uses only one-quarter of the HBM and one-eighth of SSD storage but still battles hallucinations in agentic workloads | Tom's Hardware <https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseeks-latest-ai-model-is-smarter-than-ever-but-its-low-running-costs-come-at-a-price-open-weight-model-is-fit-for-agentic-workloads-but-is-more-prone-to-hallucination-than-proprietary-competitors>
+## Baekpica/ERNIE-5.5-Flash-Preview-VQ-GGUF
    base_model: baidu/ERNIE-5.5-Flash-Preview
    license: apache-2.0
    params: None
-   excerpt: > **Experimental only. Do not use these files.** > ERNIE 5.5 Flash Preview is a preview model, and Maya does not support it. No released program loads these GGUFs, > and they have not been tested in an engine. They are published as an experiment and may be changed or removed at > any time. The draft head (`drafter/`, 11 GB) is the model's own, unchanged. Checksums: `SHA256SUMS` (Maya-XS), `SHA256SUMS.Maya-S`, `SHA256SUMS.Maya-M`.
+   excerpt: > [!WARNING] > **Experimental low-bit release.** The routed experts, which hold most of the weights, are stored at 2.6 bits > per weight (13-bit codes plus an 8-bit residual stage on every MoE layer), far below common 4-bit GGUF quants. > The CUDA Rust hosts in ds4-dfm-rs serve this release on one DGX Spark. The engine measurements below cover > the stated prompts and operating modes. The conversion-fidelity tables compare the released weights with > the original FP8 checkpoint under teacher forcing. > > **The files can change.** To keep a fixed build, download a pinned commit: > `hf download 
    card_api_mentions: []
    api_providers_live: none
-   coverage: How to Run ERNIE 5.5 Flash Preview Locally (The Minimum Is a 288 GB GPU) | Authon Blog <https://blog.authon.dev/ernie-5-5-flash-preview-run-locally-vram-license-benchmarks>
    coverage: Introducing ERNIE 5.5 Flash Preview · ERNIE <https://ernie.baidu.com/release/ernie-5-5-flash-preview/>
+   coverage: ERNIE 5.5 Flash Preview Review: API, Pricing, Benchmarks <https://aireiter.com/blog/ernie-5-5-flash-preview-api-review>
 ## XingChen-AGI/Xing4.1-Preview
    base_model: None
    license: apache-2.0
@@ -191,16 +175,6 @@ window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, qua
    coverage: 电信 Xing4.1‑Preview  大模型测评！这是来开玩笑的吗？ | AI产品狙击手 <https://www.techgogogo.com/2026/11/26/china-telecom-xing4-1-preview-review/>
    coverage: China Telecom releases Xing4.1-Preview under Apache 2.0: 285 billion parameters trained on 8,192 Huawei Ascend chips | Neural Brew <https://neuralbrew.ai/en/articles/2026/11/china-telecom-xing4-1-preview-285b-open-weights-ascend-chips/>
    coverage: Xing4.1-Preview Benchmarks: 18 Official Scores, SuperCLUE <https://modelbrief.app/xing4-1-preview/articles/xing4-1-preview-benchmarks/>
-## pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF
-   base_model: culturerevolt/gemma-4-12b-heretic-abliterated
-   license: apache-2.0
-   params: None
-   excerpt: This repository hosts a complete, professional-grade suite of **iMatrix (Importance Matrix) GGUF quantizations** of `culturerevolt/gemma-4-12b-heretic-abliterated`. The base model is an abliterated, fully decensored variant of Google's `gemma-4-12b-it` architecture, stripped of categorical refusal strings via norm-preserving directional ablation. This comprehensive GGUF suite is calibrated to preserve maximum linguistic entropy, narrative depth for creative fiction, and strict syntax parsing for agentic tools across multiple hardware profiles. --- All models (except the standard Q8_0 baseline)
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: The Uncensored Gemma 4 12B Is Taking Off on 12 GB GPUs | CWYZ <https://cwyz.com/news/gemma-4-12b-heretic-abliterated-en>
-   coverage: Gemma 4 12B Unified Abliteration Benchmarks: 12 Variants Compared | Abliterlitics <https://abliterlitics.dev/models/gemma4-12b/>
-   coverage: Gemma 4 Abliterated: Builds, Refusals and Quality Loss | Refusal Rate <https://refusalrate.com/gemma-4-abliterated>
 ## mr-andrey-isachenko/Tenet-GLM-4.5-Air-106B-A12B-Abliterated-Unslop-v3-GGUF
    base_model: zai-org/GLM-4.5-Air
    license: apache-2.0
@@ -220,25 +194,26 @@ window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF huggingface.co api & mr-andrey-isachenko Tenet-GLM-4.7-Flash-30B-A3B-Abliterated-Unslop-v3-GGUF github AI Model - Toolify <https://www.toolify.ai/ai-model/mr-andrey-isachenko-tenet-glm-4-7-flash-30b-a3b-abliterated-unslop-v3-gguf>
    coverage: GLM-4.7-Flash Abliteration Benchmarks: Heretic vs Huihui vs HauhauCS vs Abliterix | Abliterlitics <https://abliterlitics.dev/models/glm-4.7-flash/>
-## yadavkapil7155/Falcon3-10B-Instruct-GGUF
-   base_model: ['tiiuae/Falcon3-10B-Instruct']
+## pRxNeXuz/gemma-4-12b-heretic-abliterated-GGUF
+   base_model: culturerevolt/gemma-4-12b-heretic-abliterated
    license: apache-2.0
    params: None
-   excerpt: Six locally benchmarked GGUF quantizations of [Falcon3-10B-Instruct](https://huggingface.co/tiiuae/Falcon3-10B-Instruct), developed originally by the Technology Innovation Institute (TII). This collection is intended for efficient local inference and comparative quantization research. No additional training or fine-tuning was performed. - **IQ4_XS:** fastest measured decoding (41.02 tokens/s), lowest observed perplexity (7.2126), and 48.9% smaller than Q8_0. - **Q4_K_M:** highest measured prompt throughput (782.07 tokens/s). - **Q3_K_M:** smallest file (4.71 GiB), with a higher measured perple
+   excerpt: This repository hosts a complete, professional-grade suite of **iMatrix (Importance Matrix) GGUF quantizations** of `culturerevolt/gemma-4-12b-heretic-abliterated`. The base model is an abliterated, fully decensored variant of Google's `gemma-4-12b-it` architecture, stripped of categorical refusal strings via norm-preserving directional ablation. This comprehensive GGUF suite is calibrated to preserve maximum linguistic entropy, narrative depth for creative fiction, and strict syntax parsing for agentic tools across multiple hardware profiles. --- All models (except the standard Q8_0 baseline)
    card_api_mentions: []
    api_providers_live: none
-   coverage: Falcon 3 Review — TII's STEM-Focused Open-Weight Family (1B–10B + Mamba) — ChatForest <https://chatforest.com/reviews/tii-falcon-3-open-weight-llm-family-review/>
-   coverage: Falcon3 10B Instruct: benchmark results | OpenWeights Bench <https://openweightsbench.com/models/falcon3-10b-instruct>
-## skyzer4ever/GigaChat4-708B-A41B-GGUF
-   base_model: ai-sage/GigaChat4-708B-A41B
-   license: mit
+   coverage: The Uncensored Gemma 4 12B Is Taking Off on 12 GB GPUs | CWYZ <https://cwyz.com/news/gemma-4-12b-heretic-abliterated-en>
+   coverage: Gemma 4 12B Unified Abliteration Benchmarks: 12 Variants Compared | Abliterlitics <https://abliterlitics.dev/models/gemma4-12b/>
+   coverage: Gemma 4 Abliterated: Builds, Refusals and Quality Loss | Refusal Rate <https://refusalrate.com/gemma-4-abliterated>
+## ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp
+   base_model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF
+   license: apache-2.0
    params: None
-   excerpt: Unofficial low-bit GGUF quants of [ai-sage/GigaChat4-708B-A41B](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) (710B total / 41B active MoE). The official GGUF repo stops at Q4_K_M (429 GB); these are aimed at single machines with 192–256 GB of memory. **Requires llama.cpp with GigaChat4 support: PR [#32767](https://github.com/ggml-org/llama.cpp/pull/32767)** (built and tested at commit `0541e50e2`). Stock llama.cpp releases will not load these files until the PR is merged. - Requantized from the official Q8_0 GGUF (`--allow-requantize`) with an importance matrix computed on that Q8_0: 16
+   excerpt: **A DFlash2 draft model (Qwen3.8-27B backbone by Inco AI) adapted to draft for [Ternary Bonsai 2.5 27B](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF), bringing speculative decoding to the ternary target on unpatched llama.cpp while preserving the target's outputs.** Because the fix lives in the card and not in the engine, nothing in it is specific to one build: the card is made for llama.cpp and for the builds derived from it, and none of them needs a patch of its own. It loads and drafts on stock llama.cpp (b12345) and on the mainline builds b12774 and b12845. On Unsloth's buil
    card_api_mentions: []
    api_providers_live: none
-   coverage: Sber open-sources 708B GigaChat 4 MoE under MIT licence · AI Compass <https://ashutoshai.com/ai-compass/2026/11/27/sber-gigachat-4-708b-moe-mit/>
-   coverage: GigaChat 4 Review: Sber 708B MIT Model, 1M Context | ModelBrief <https://modelbrief.app/gigachat-4/>
-   coverage: GigaChat 4: Technical Report <https://raw.githubusercontent.com/salute-developers/gigachat4/main/GigaChat_4.pdf>
+   coverage: vmfu/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp <https://github.com/vmfu/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp>
+   coverage: DFlash2 speculative decoding on a ternary 27B (PrismML fork): 2.15-2.22x on math/code on one L4, with controls · ggml-org/llama.cpp · Discussion #29387 · GitHub <https://github.com/ggml-org/llama.cpp/discussions/29387>
+   coverage: llama.cpp <https://docs.prismml.com/run/llamacpp>
 ## thatacube/Qwen3.8-27B-MoE-GGUF
    base_model: thatacube/Qwen3.8-27B-MoE
    license: apache-2.0
@@ -250,50 +225,81 @@ window: created >= 2026-11-23T17:05Z, 4032 models; top 25 distinct families, qua
    coverage: Whittle MoE 27B: the routers moved 4.5 degrees <https://ai.satyajit.si/articles/qwen3-8-whittle-moe>
    coverage: Qwen3.8-27B Benchmarks: Speed and Quality | Petronella <https://petronellatech.com/ai/llm-benchmarks/models/qwen3-8-27b/>
    coverage: Qwen 3.8 27B is excellent, but it defaults to wildly overthinking things <https://simonwillison.net/2026/Aug/16/qwen-38-27b/>
+## maternion/Inkling-2-Mini-DFlash2-GGUF
+   base_model: ['incoai/Inkling-2-Mini-DFlash2', 'thinkingmachines/Inkling-2-Mini']
+   license: apache-2.0
+   params: None
+   excerpt: > [!TIP] > Requires a `llama.cpp` build from current master with Inkling DFlash2 support > ([PR #33073](https://github.com/ggml-org/llama.cpp/pull/33073)). Older stock builds such as > `b12588` and `b12675` abort on the first token; see [Runtime requirement](#runtime-requirement). > [!WARNING] > Please **re-pull** the GGUFs — they were updated on Nov 27. Earlier copies are missing > `token_embd_norm.weight` due to layer name mismatch, which gives zero draft acceptance on current llama.cpp. This repo packages the DFlash2 draft for [Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Inkling 2 Mini on a 5060 Ti: 93 t/s with DFlash2, 5/5 Tool Calling, and a Better Car Configurator <https://njannasch.dev/blog/inkling-2-mini-5060ti-dflash2-coding/>
+   coverage: Inco AI's DFlash2 Makes Inkling-2-Mini Run 2.77x Faster on a Single GPU <https://alphasignal.ai/model/inco-ai-s-dflash2-makes-inkling-2-mini-run-2-77x-faster-on-a-single-gpu>
+   coverage: Inkling 2 Mini reaches 2.2x Qwen3.8-27B's output rate on a 120k prompt in 41.5 GiB, 1.2x at chat, and scores lower on GSM8K | Adam Costanza <https://acostanza.com/benchmarks/inkling2-mini-vs-qwen38-27b/>
+## skyzer4ever/GigaChat4-708B-A41B-GGUF
+   base_model: ai-sage/GigaChat4-708B-A41B
+   license: mit
+   params: None
+   excerpt: Unofficial low-bit GGUF quants of [ai-sage/GigaChat4-708B-A41B](https://huggingface.co/ai-sage/GigaChat4-708B-A41B) (710B total / 41B active MoE). The official GGUF repo stops at Q4_K_M (429 GB); these are aimed at single machines with 192–256 GB of memory. **Requires llama.cpp with GigaChat4 support: PR [#32767](https://github.com/ggml-org/llama.cpp/pull/32767)** (built and tested at commit `0541e50e2`). Stock llama.cpp releases will not load these files until the PR is merged. - Requantized from the official Q8_0 GGUF (`--allow-requantize`) with an importance matrix computed on that Q8_0: 16
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Sber GigaChat Review 2026: 708B Open Weights, Split Licenses <https://iadecider.com/articles/gigachat-review>
+   coverage: Sber releases GigaChat 4 708B under the MIT license: a one-million-token context, but its own tables show it trailing on DeepSWE and Terminal-Bench 2.1 | Neural Brew <https://neuralbrew.ai/en/articles/2026/11/sber-gigachat-4-708b-open-weights-mit-license/>
+   coverage: GigaChat 4 Review: Sber 708B MIT Model, 1M Context | ModelBrief <https://modelbrief.app/gigachat-4/>
+## yadavkapil7155/Falcon3-10B-Instruct-GGUF
+   base_model: ['tiiuae/Falcon3-10B-Instruct']
+   license: apache-2.0
+   params: None
+   excerpt: Six locally benchmarked GGUF quantizations of [Falcon3-10B-Instruct](https://huggingface.co/tiiuae/Falcon3-10B-Instruct), developed originally by the Technology Innovation Institute (TII). This collection is intended for efficient local inference and comparative quantization research. No additional training or fine-tuning was performed. - **IQ4_XS:** fastest measured decoding (41.02 tokens/s), lowest observed perplexity (7.2126), and 48.9% smaller than Q8_0. - **Q4_K_M:** highest measured prompt throughput (782.07 tokens/s). - **Q3_K_M:** smallest file (4.71 GiB), with a higher measured perple
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Falcon 3 Review — TII's STEM-Focused Open-Weight Family (1B–10B + Mamba) — ChatForest <https://chatforest.com/reviews/tii-falcon-3-open-weight-llm-family-review/>
+   coverage: Falcon3 10B Instruct: benchmark results | OpenWeights Bench <https://openweightsbench.com/models/falcon3-10b-instruct>
+## Saiko016/Inkling-2-Mini-Cyber-Basalt
+   base_model: ['thinkingmachines/Inkling-2-Mini', 'nokeepai/Inkling-2-Mini-Prime', 'SC117/Inkling-2-Mini-abliterated-FIT-GGUF', 'sergiogmn/Inkling-2-Mini-Cyber-GGUF']
+   license: apache-2.0
+   params: None
+   excerpt: A 26B-parameter looped mixture-of-experts model packaged as a single **Basalt** model file for local red-team and authorized security testing. It combines the Prime "act instead of overthinking" add-on, a measured attention-only abliteration, and the sergiogmn cyber LoRA. - **Architecture:** Inkling 2 Mini — 26.2B total, 3.4B active, 128 routed experts, looped core, native 1M context, vision tower + DSpark drafter. - **Pack:** `inkling-cyber.basalt`, **17,696,702,376 bytes**, all 24 expert layers in NVFP4, attention in Q8_0, embeddings BF16, DSpark + vision included. - **Not an official Thinki
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: inkling-2-mini news · KBlip - Noise-Free AI News Aggregator <https://kblip.com/topic/inkling-2-mini>
+   coverage: Inkling 2 Mini Review - Demietrich <https://www.demietrich.com/blog/inkling-2-mini-review/>
+   coverage: Inkling 2 Mini benchmarks | OpenBeast <https://openbeast.ai/benchmarks/inkling-2-mini/>
+## bartowski/fabriciocarraro_LFM3-1.7B-BR-GGUF
+   base_model: fabriciocarraro/LFM3-1.7B-BR
+   license: other
+   params: None
+   excerpt: Using <a href="https://github.com/ggml-org/llama.cpp/">llama.cpp</a> release <a href="https://github.com/ggml-org/llama.cpp/releases/tag/b12843">b12843</a> for quantization. Original model: https://huggingface.co/fabriciocarraro/LFM3-1.7B-BR **Model details:** - Parameter count: 2B (source checkpoint) - Input support: text - Speculative decoding: no - imatrix: yes - [details](#imatrix) [How to run](#how-to-run) {system_prompt}<|im_end|> {prompt}<|im_end|> {system_prompt} {"name": "get_stock_price", "description": "Get the current stock price", "parameters": {"type": "object", "properties": {"s
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: [TUTORIAL] How to fine-tune an LLM for Brazilian Portuguese without breaking what it already knows? | Fabrício Carraro <https://fabriciocarraro.com.br/posts/how-to-fine-tune-an-llm-for-brazilian-portuguese/>
+   coverage: @fabriciocarraro: Fun news! After a few weeks of GPUs burning, I finally published LFM3-1.7B-BR, a version of @liquidai's new model that … <https://bittide.aicompass.dev/article/bb7909b0-1a02-452b-9bdd-23dbc7e30cb9>
+## MCGlitch1001/organic-ai-gemma4-12b
+   base_model: ['unsloth/gemma-4-12b-it']
+   license: gemma
+   params: None
+   excerpt: Made by **[Ishaan Dalvi](https://ishaan.dalvigroup.co.in)** (`ishaan.dalvigroup.co.in`) > **Important Disclaimer — Heavily Built by AI & Not Human-Verified:** This model, its training datasets, and the companion skill/MCP tooling were **heavily built using AI** and have **not been human-verified by an agronomist or agricultural scientist**. Do not treat outputs as verified agronomic prescriptions—always confirm rates and treatments with a laboratory soil test and a local **KVK / certified agronomy specialist**. - **GitHub (Organic AI Skill, MCP Server & Training Code):** https://github.com/MCG
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: MCGlitch/organic-ai-gemma4-12b <https://recentmodel.com/models/MCGlitch/organic-ai-gemma4-12b/>
+   coverage: Gemma 4 12B Reviewed and Tested - 16GB Local LLM setup <https://www.youtube.com/watch?v=SKkoZIePr-4>
+   coverage: Gemma 4 12B — FreshContext benchmarks <https://freshcontext.io/benchmarks/models/gemma4-12b/>
 ## necrasov-ilya/GigaChat4-37B-A4B-NKSV-GGUF
    base_model: ai-sage/GigaChat4-37B-A4B-bf16
    license: other
    params: None
-   excerpt: Mixed-precision GGUFs from the [original BF16 checkpoint](https://huggingface.co/ai-sage/GigaChat4-37B-A4B-bf16/tree/295bbe3535a1289d2f391258b62c5ebb0ea0c1d3), without fine-tuning. Pruned168 keeps **168 of 192 routed experts per MoE layer** and still activates eight per token. The retained weights, quantization formats, shared experts, and dense NextN block are unchanged from Calibrated16.7GB. Three masks were compared against BF16 on separate calibration inputs covering Russian, code, tool calls, and long documents; the released mask had the lowest calibration KL. 2,040 scored tokens from hel
+   excerpt: Mixed-precision GGUFs from the [original BF16 checkpoint](https://huggingface.co/ai-sage/GigaChat4-37B-A4B-bf16/tree/295bbe3535a1289d2f391258b62c5ebb0ea0c1d3), without fine-tuning. Pruned168 keeps **168 of 192 routed experts per MoE layer** and still activates eight per token. The retained weights, quantization formats, shared experts, and dense NextN block are unchanged from Calibrated16.7GB. Three masks were compared against BF16 on separate calibration inputs covering Russian, code, tool calls, and long documents; the released mask had the lowest calibration KL. **Pruned140 (10.99 GB, weigh
    card_api_mentions: []
    api_providers_live: none
    coverage: A community GigaChat4 build cuts the download to 14.9 GB by pruning experts <https://guthlabs.ai/news/story/gigachat4-pruned168-149gb-community-gguf-2026-11-28>
-## ARRANCORE/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp
-   base_model: prism-ml/Ternary-Bonsai-2.5-27B-GGUF
-   license: apache-2.0
+## mradermacher/MoE-tikz-DPO-V2-i1-GGUF
+   base_model: Praha-Labs/MoE-tikz-DPO-V2
+   license: None
    params: None
-   excerpt: **A DFlash2 draft model (Qwen3.8-27B backbone by Inco AI) adapted to draft for [Ternary Bonsai 2.5 27B](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF), bringing speculative decoding to the ternary target on unpatched llama.cpp while preserving the target's outputs.** Draft backbone: **Qwen3.8-27B-DFlash2** by [Inco AI](https://huggingface.co/incoai) (1.9B parameters) · Target: **Ternary Bonsai 2.5 27B, Q2_0** by [Prism ML](https://huggingface.co/prism-ml) · Runtime: stock **llama.cpp** (tested on b12345) · Build code and measurements: [GitHub](https://github.com/vmfu/DFlash2-Tern
+   excerpt: weighted/imatrix quants of https://huggingface.co/Praha-Labs/MoE-tikz-DPO-V2 ***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#MoE-tikz-DPO-V2-i1-GGUF).*** static quants are available at https://huggingface.co/mradermacher/MoE-tikz-DPO-V2-GGUF **This is a vision model - mmproj files (if any) will be in the [static repository](https://huggingface.co/mradermacher/MoE-tikz-DPO-V2-GGUF).** If you are unsure how to use GGUF files, refer to one of [TheBloke's READMEs](https://huggingface.co/TheBloke/KafkaLM-70B-German-V0.1-GGUF) for more de
    card_api_mentions: []
    api_providers_live: none
-   coverage: vmfu/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp <https://github.com/vmfu/DFlash2-Ternary-Bonsai-2.5-27B-llama.cpp>
-   coverage: DFlash2 speculative decoding on a ternary 27B (PrismML fork): 2.15-2.22x on math/code on one L4, with controls · ggml-org/llama.cpp · Discussion #29387 · GitHub <https://github.com/ggml-org/llama.cpp/discussions/29387>
-   coverage: llama.cpp <https://docs.prismml.com/run/llamacpp>
-## NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic-GGUF
-   base_model: ['NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic', 'OpenLLM-France/Luciole-1B-Instruct-1.1']
-   license: apache-2.0
-   params: None
-   excerpt: ARA ARA~ GGUF quants of [NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic](https://huggingface.co/NuclearDorfus/Luciole-1B-Instruct-1.1-Heretic), which is a modified version of [OpenLLM-France/Luciole-1B-Instruct-1.1](https://huggingface.co/OpenLLM-France/Luciole-1B-Instruct-1.1) with refusal behavior reduced using [Heretic](https://github.com/p-e-w/heretic) and its ARA method. - Tool: Heretic v2.1.0 - Optimization: 60 trials, run with 2x Tesla T4 GPUs - Base model: OpenLLM-France/Luciole-1B-Instruct-1.1 - Selected trial: 9 of 60 (the Pareto-optimal trial with the fewest refusals) - Results (meas
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: luciole-1b-instruct-1.1 Benchmarks: Speed, VRAM & Quality | llm-bench.io <https://llm-bench.io/models/luciole-1b-instruct-1-1>
-   coverage: Heretic: how abliteration removes refusals from a model | RED <https://720p.red/blog/heretic-abliterated-models-explained/>
-## hongyue0721/banju-pal
-   base_model: Qwen/Qwen3.5-9B
-   license: apache-2.0
-   params: 8953803264
-   excerpt: `hongyue0721/banju-pal` 是基于 [Qwen/Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) 定制的适老智能家居边缘代理模型，采用 **双轨解耦（EQ SFT + EQ DPO × 长上下文 Tool SFT）线性融合配方**，兼顾零误扰安全旁听门控、30 工具严谨 JSON 决策契约与二轮自愈、多步状态沙盒、适老短句陪伴与单张 **16 GB Tesla T4 实机亚秒级首句播报**。 配套全套开源轨迹数据集（17,000 条 SFT + 1,000 对 DPO，`banju_curated_sft` 5,032 条去重伴居多轮轨迹，经四道确定性闸门过滤且零泄题）已同步发布于 [**hongyue0721/banju-pal-trajectories**](https://huggingface.co/datasets/hongyue0721/banju-pal-trajectories)。 - **根目录（HF BF16 合并权重）**：`model.safetensors`、`config.json`、`tokenizer.json`、`chat_template.jinja` 等，可直接用于 `transformers` / `vLLM` 加载。 - **`gguf/`（`Banju-Pal` `
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: New & Rising Models — Page 513 | OpenModelStats <https://openmodelstats.com/rankings/new-models?page=513>
-## mradermacher/Dark-Scarlett-v1.0-26B-A4B-Uncensored-i1-GGUF
-   base_model: rakshazi/Dark-Scarlett-v1.0-26B-A4B-Uncensored
-   license: apache-2.0
-   params: None
-   excerpt: weighted/imatrix quants of https://huggingface.co/rakshazi/Dark-Scarlett-v1.0-26B-A4B-Uncensored ***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Dark-Scarlett-v1.0-26B-A4B-Uncensored-i1-GGUF).*** static quants are available at https://huggingface.co/mradermacher/Dark-Scarlett-v1.0-26B-A4B-Uncensored-GGUF **This is a vision model - mmproj files (if any) will be in the [static repository](https://huggingface.co/mradermacher/Dark-Scarlett-v1.0-26B-A4B-Uncensored-GGUF).** If you are unsure how to use GGUF files, refer to one of [TheBlok
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Uncensoring models, starting with Gemma 4 MoE - Nikita Chernyi <https://rakshazi.me/blog/gemma-4-abliteration/>
-   coverage: Dark Scarlett 26B-A4B v1.0 Uncensored (rakshazi) · Caliper Bench Leaderboard <https://caliperbench.com/m/dark-scarlett-v1.0-26b-a4b-uncensored/>
+   coverage: MoE-tikz DPO V2のGGUF配布、自然文から編集できるTikZ図へ。Q4_K_Mは約21.7GB – GEN FRAME FLASH <https://gffnews.com/?p=1039>
+   coverage: MoE-tikz-DPO-V3 — TikZ and LaTeX diagram generator: create charts from text | NeyroLearn <https://neyrolearn.cloud/en/news/praha-labs--moe-tikz-dpo-v3/>
 ## AbsentTraceX/ATX-Specialist-2B-GGUF
    base_model: huihui-ai/Huihui-Qwen3.5-2B-abliterated
    license: apache-2.0
