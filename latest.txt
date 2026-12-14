@@ -1,92 +1,85 @@
 ===== V2EX HOT =====
-1. [推广] [AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。  (112 replies)
-    GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有**0.013x**，压力不大。    爽吃地址：https://aiask.me ，分组：gpt - 跑量 2 ，**稳定满血满智，限时送 8 倍极速**！  顺带发点**赛博鸡蛋**，回复用户 id 就发。 用户 ID，在登录后面板的左边 LOGO 旁边。    [**最新福利**]   1，分组：**Opus5.5 haiku-5-5 sonnet-5-5 跑量**，满血满智商极速。这次除了支持 claude-opus-5-5、还支持 claude-haiku-5
-    https://www.v2ex.com/t/1264250
-2. [推广] 我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。  (50 replies)
-    我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） https://apps.apple.com/app/id6803730452 先送 5 个： WY6JW66NHRA6 LX6KKA3EXLFH AEPKJY343X7M 7H6HELWRXL9A FKHKXHX674W3
-    https://www.v2ex.com/t/1264221
-3. [OpenAI] gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决  (36 replies)
-    看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它
-    https://www.v2ex.com/t/1264237
-4. [OpenAI] 年初我还在嘲笑用 ai 剪辑视频的人  (36 replies)
-    但是认为用 ai 剪辑视频太浪费 token 了，得不偿失  但是现在用 6.3Astra 剪辑视频真的太流畅了，效果又好，甚至不需要剪辑软件直接就完成了  AI 发展实在太快了
-    https://www.v2ex.com/t/1264289
-5. [分享创造] macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码）  (35 replies)
-    前几天在 V2EX 发了 Arklet 0.1.0 的介绍贴（基础定位和原理详情可以看上一篇：https://v2ex.com/t/1263281 ）。这几天集中迭代了一轮，连发了几个版本，刚刚把 **0.5.0** 推了上去，整理一下相对 0.1.0 比较大的变化，也再送一批 Pro 买断码给 V 友体验。  ### 一、几个主要的新功能  1. **Apple 照片零锁定冷备份（0.5.0）**    新增了独立的 Apple 照片备份计划，不再是把整个封闭的 `.photoslibrary` 硬塞进去，而是将原图、Live Photo（`
-    https://www.v2ex.com/t/1264242
-6. [问与答] 首选密码管理器？2026  (35 replies)
-    1.Bitwarden 2.1Password 3.Google 密码管理工具 4.Apple Password
-    https://www.v2ex.com/t/1264348
-7. [职场话题] 学点什么面对以后的生活呢？  (30 replies)
-    应该分 2 种类型？ 婚前婚后？ 我和 ai 多次沟通 ai 说还是学电工 然后搞 plc 编程 以后可以润出去。 再有就是出国学修飞机 你们觉得怎么样？ 值不值得背水一战？ 还是学学后端 再找找工作？（题主 10 年前端）  你说没工作吧，干点啥还挣不出口吃的呢？我刚进 30，我前女友刚毕业都去了个医疗运营公司 一个月 3000 块都能吊我，我之前工资是她 16 倍，但是人家 3000 块挣的都很开心，还让我也去她那上班。。。你们怎么抉择？是再等等？ 还是随便找个工作应付生活？等到啥时候？
-    https://www.v2ex.com/t/1264317
-8. [分享创造] 超好看超好用的「免费」Jellyfin/Emby 播放器  (28 replies)
-    **软件名称**  Jellume  **一句简介**  一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。  **应用平台**  Android、iOS、iPadOS、Android TV、Apple TV  **推荐类型**  [开发者自荐]  **是否收费**  完全免费，所有客户端功能均可免费使用。  ---  ## 应用简介  大家好，我是 Jellume 的开发者，今天给大家带来一款我自己开发的 
-    https://www.v2ex.com/t/1264305
-9. [程序员] 为什么全是讨论 gpt 没有 Claude  (23 replies)
-    很多其实是可以稳定用 Claude 的啊，有些环境做好都运行漫长时间了
-    https://www.v2ex.com/t/1264283
-10. [分享创造] [首发+送码] Mirror Hub：用手机远程控真机/模拟器，补齐 AI Coding 开发 App 的最后一步验收  (23 replies)
-    做客户端开发的朋友应该都有类似体验：出门在外已经很习惯直接拿手机给 Codex / Claude Code / 其他 Coding Agent 派开发任务，或者用 UU 远程控制家里的电脑。写代码和编译这一步其实早就能离开工位了，但验收 App 的 UI 和交互一直很麻烦：  代码改完、包打好了，测试真机和模拟器都跑在公司或家里的电脑上。在手机小屏里开远程桌面去戳模拟器非常别扭，手势、缩放、文字输入都很折腾。  为了顺手解决自己的这个痛点，我做了一个小工具 **MirrorHub**，把「手机远程派任务 → 手机直接操控测试机/模拟器验收」这条链
-    https://www.v2ex.com/t/1264338
+1. [汽车] 提车了  (169 replies)
+    上次发帖是 2025 年 11 月 13 日，当时问各位 V 友买 BYD 还是大众。一年过去，最后选择了大众。感谢各位当时的建议。  https://imgly.net/i/2026/12/14/87690122.jpg
+    https://www.v2ex.com/t/1264402
+2. [问与答] 这个月杠杆赚了 32.1W 刀，怎么运回国难住我了，特来请教  (155 replies)
+    我已经很久不玩了，刚开始接触还是十年前，第一次接触 btc 还是 7000 左右人民币的时候，后来 18 年又玩了一阵，当时是冲这狗狗币去的，扔里点钱最后也没剩下啥，然后也就没管剩下的钱，这个月把剩下的钱直接梭哈 btc 了，现在着实已经回本，但不知道怎么把米运回国，我想着用币安 c2c 的方式，感觉这个是不是靠谱点？有没有人了解给出个主意
+    https://www.v2ex.com/t/1264519
+3. [推广] 纳指回撤 17% 后，定投和一次性买入怎么选？｜老倔驴分享  (150 replies)
+    纳指刚从高点回撤了约 17%，「手里有笔钱，一次性买还是分批」这个问题又活了。  之前我们说定投很科学( /t/1260807 )，这次要说：**手里有一笔钱，一次性买入大概率比定投赚得多。**  定投摊低成本靠微笑曲线——先跌、多买份额、再涨回来。但纳指大多数时间不在跌，长期单边向上，微笑曲线根本不出现，分批买就变成每一批都比上一批贵。  Vanguard 研究过美股历史，一次性买入跑赢分批的概率约三分之二；纳指 41 年历史里，任意一天买入持有 10 年，胜率 93%。  举个直观的：12 万，指数一年涨 15%，一次性赚 1.8 万
+    https://www.v2ex.com/t/1264394
+4. [深圳] 20261214 深圳买车买哪个油车还是电车？  (127 replies)
+    # 目前深漂十几年了，从没摸过车，只是有驾照，想买个车 ## 看的有 rav4 和 宋 ultra 和 model y #### 需求是没有用车的地方，仅仅只是为了回老家过年拜年 #### 深圳回老家 700km 左右，买电车怕充电好久，自己也没冲电固定车位 #### 目前主推看了 rav4 落地龙华店 15.8w 挂东莞惠州牌还没试驾 #### 请问有车的大佬们选哪个好呀谢谢
+    https://www.v2ex.com/t/1264437
+5. [分享创造] [送码][macOS] iShot 又要续订阅了，自己做了个截图录屏工具 PokoShot：一个 App 替代 iShot + Snipaste + Screen Studio  (115 replies)
+    今天发布我的第一个 App：**PokoShot**，一款 Mac 上的截图 + 录屏工具。  https://pokoshot.app/  都说 AI 开发者一上来最爱做的就是待办、截图和记账，我也没能免俗😅，虽然截图 App 早就泛滥了，但为什么还是想做呢。我觉得现在有了 SOTA 模型去做这些确实简单多了，但是不能拿着锤子找钉子，否则就是为了做而做了，要做的话，不如就从自己日常需要和不太顺手的地方入手。  我之前一直在用 iShot，每年都要续订阅，刚好最近又快到期了，加上它也缺少我需要的几个功能，有些设计用着也不太顺手，就想干脆自己写
+    https://www.v2ex.com/t/1264572
+6. [互联网] 美国针对 HuggingFace 和 Github 的 KYC 提案，可能是灭顶之灾？  (86 replies)
+    搜了一下站内无此话题的讨论。目的是为了打击开源 AI 模型，但手段是：HF 和 GH 的 KYC。Github 进行 KYC，极有可能迫使那些开发让我们访问互联网的各种协议（你肯定知道我在说什么）和客户端的开发者也 KYC，那么，这部分项目还怎么继续呢？好像还没有人意识到这个问题的严重性。  具体可见：https://x.com/solidintel_x/status/2130950396583748045  主要内容：  美国众议员 Josh Gottheimer（民主党-新泽西州）和 John Moolenaar（共和党-密歇根州）提出了
+    https://www.v2ex.com/t/1264395
+7. [问与答] 给老年人买手机，有推荐的吗？预算是 2500，品牌没限制（苹果不用推荐）Android 就可以  (81 replies)
+    https://www.v2ex.com/t/1264398
+8. [生活] 鸡毛蒜皮  (81 replies)
+    前天晚上老婆要去打球，外面刚下过雨。  她让我开车送她过去，说自己开车技术不太好，怕剐蹭，而且回来的时候可能还会下雨。说球场停车免费，可以在车里玩两个小时手机等她。  我觉得球场离家不到三公里，当时也没下雨，开车、骑电动车或者打车都可以，就跟她说到时候看。  七点半左右准备出门，我出去看了一下，确实没下雨，但家里的车被堵住了，开不出来。我说那你骑电动车去吧。  她当时就不高兴了，说：“现在要你做点事都叫不动了吗？你以后有事也不要叫我。”  然后自己骑电动车走了。  我觉得这事有点莫名其妙。  让我开车送她过去，我在车里等两个小
+    https://www.v2ex.com/t/1264585
+9. [程序员] 今年出现了很多 IDE、编辑器类开源项目，大家体验下来哪个更适合看代码  (67 replies)
+    本人目前使用场景就是过一遍 AI 写的代码，做到流程心里有数，偶尔改改配置文件和简单代码，git 操作都少  今年新出了 OpenIDEA、Lithe-IDEA、Winc、RSCode 等等，本人没有一一体验，用过 OpenIDEA 还是感觉太重了  想看下大家的使用反馈
+    https://www.v2ex.com/t/1264472
 
 ===== XUEQIU HOT STOCKS (opencli; rebang.vip topics as fallback) =====
-1 五洲新春 SH603667 5.47% @ 55.49 热度：2207  [NEW]  https://xueqiu.com/S/SH603667
-2 九安医疗 SZ002432 10.00% @ 55.01 热度：1171  [NEW]  https://xueqiu.com/S/SZ002432
-3 英伟达 NVDA 1.56% @ 127.53 热度：1045  https://xueqiu.com/S/NVDA
-4 中际旭创 SZ300308 0.77% @ 416.75 热度：930  https://xueqiu.com/S/SZ300308
-5 汤臣倍健 SZ300146 8.92% @ 11.6 热度：914  [NEW]  https://xueqiu.com/S/SZ300146
-6 MINIMAX-W 00100 22.10% @ 227.6 热度：825  https://xueqiu.com/S/00100
-7 宁德时代 SZ300750 2.09% @ 206.34 热度：804  https://xueqiu.com/S/SZ300750
-8 华胜天成 SH600410 -8.95% @ 25.34 热度：699  https://xueqiu.com/S/SH600410
+1 英伟达 NVDA -1.12% @ 126.1057 热度：11154  [RISING 1045→11154 since 2026-12-14]  https://xueqiu.com/S/NVDA
+2 Anthropic ANT 3.98% @ 126.48 热度：9349  [RISING 4655→9349 since 2026-12-11]  https://xueqiu.com/S/ANT
+3 闪迪 SNDK 4.26% @ 89.24 热度：6949  https://xueqiu.com/S/SNDK
+4 美光科技 MU 2.29% @ 774.1 热度：5433  https://xueqiu.com/S/MU
+5 拼多多 PDD -5.51% @ 86.48 热度：5345  [NEW]  https://xueqiu.com/S/PDD
+6 中际旭创 SZ300308 0.45% @ 418.63 热度：4484  [RISING 930→4484 since 2026-12-14]  https://xueqiu.com/S/SZ300308
+7 特斯拉 TSLA 3.98% @ 363.0799 热度：3297  https://xueqiu.com/S/TSLA
+8 Lumentum控股 LITE 4.04% @ 598 热度：2669  [NEW]  https://xueqiu.com/S/LITE
 
 ===== HF TEXT-GEN NEW 7D (downloads desc, likes desc; re-uploads and quants folded) =====
-window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
-1. rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled-GGUF | downloads 228194 | likes 2 | created 2026-12-06 | https://huggingface.co/rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF | downloads 63037 | likes 229 | created 2026-12-09 | https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF | repackages Qwen/Qwen4-35B-A3B
-   also: esatapedico/Qwen4-35B-A3B-NVFP4-MTP-GGUF | downloads 32553 | likes 2 | created 2026-12-06 | https://huggingface.co/esatapedico/Qwen4-35B-A3B-NVFP4-MTP-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-   also: aktor-lab/Qwen4-35B-A3B-Basalt-NVFP4 | downloads 25229 | likes 1 | created 2026-12-07 | https://huggingface.co/aktor-lab/Qwen4-35B-A3B-Basalt-NVFP4 | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-   also: cryptonaut/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF | downloads 17882 | likes 1 | created 2026-12-11 | https://huggingface.co/cryptonaut/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-   also: headroomlabs/LeanQwen-35B-A3B-GGUF | downloads 14334 | likes 14 | created 2026-12-09 | https://huggingface.co/headroomlabs/LeanQwen-35B-A3B-GGUF | repackages Qwen/Qwen4-35B-A3B
-   also: rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix | downloads 12033 | likes 0 | created 2026-12-12 | https://huggingface.co/rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-2. Nanbeige/Nanbeige4.3-3B-GGUF | downloads 112818 | likes 261 | created 2026-12-08 | https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF
-   also: ngquocvinh/Nanbeige4.3-3B-GGUF | downloads 10546 | likes 5 | created 2026-12-10 | https://huggingface.co/ngquocvinh/Nanbeige4.3-3B-GGUF | repackages Nanbeige/Nanbeige4.3-3B
-3. slm4all/SLM4ALL-v1 | downloads 92634 | likes 644 | created 2026-12-10 | https://huggingface.co/slm4all/SLM4ALL-v1
-4. AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF | downloads 56212 | likes 44 | created 2026-12-08 | https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
-5. lethalbeats/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-Strata-GGUF | downloads 55331 | likes 11 | created 2026-12-07 | https://huggingface.co/lethalbeats/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-Strata-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: tanarchy/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF | downloads 54723 | likes 14 | created 2026-12-07 | https://huggingface.co/tanarchy/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF | repackages ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
-6. mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | downloads 34454 | likes 0 | created 2026-12-11 | https://huggingface.co/mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
-7. OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF | downloads 33397 | likes 21 | created 2026-12-12 | https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF
-8. shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF | downloads 30468 | likes 1 | created 2026-12-11 | https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF | FLAG possibly inflated downloads (very few likes)
-9. ego-ai/Gemma-4-31B-Persona-Voice-GGUF | downloads 25707 | likes 121 | created 2026-12-10 | https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF
-10. mradermacher/Saetbyeol-30B-i1-GGUF | downloads 24868 | likes 1 | created 2026-12-08 | https://huggingface.co/mradermacher/Saetbyeol-30B-i1-GGUF | FLAG possibly inflated downloads (very few likes)
-11. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB | downloads 24628 | likes 51 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB
-12. brody333/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 17609 | likes 0 | created 2026-12-06 | https://huggingface.co/brody333/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: Zincofax/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 17151 | likes 0 | created 2026-12-07 | https://huggingface.co/Zincofax/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen3.8-27B
-   also: 987w7ywt78w87/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 13811 | likes 0 | created 2026-12-06 | https://huggingface.co/987w7ywt78w87/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen3.8-27B
-13. incoai/Qwen4-35B-A3B-DFlash2 | downloads 16829 | likes 32 | created 2026-12-08 | https://huggingface.co/incoai/Qwen4-35B-A3B-DFlash2
-14. ljingjing/deepseek-v4-gguf | downloads 16620 | likes 0 | created 2026-12-13 | https://huggingface.co/ljingjing/deepseek-v4-gguf | FLAG possibly inflated downloads (very few likes)
-15. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB | downloads 16343 | likes 16 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB
-16. AtomicChat/Inkling-2-Mini-Base-GGUF | downloads 14202 | likes 17 | created 2026-12-12 | https://huggingface.co/AtomicChat/Inkling-2-Mini-Base-GGUF
-17. AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO | downloads 13766 | likes 111 | created 2026-12-11 | https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO
-18. OrkhonAI/Tonyukuk-1-GGUF | downloads 12060 | likes 0 | created 2026-12-11 | https://huggingface.co/OrkhonAI/Tonyukuk-1-GGUF | FLAG possibly inflated downloads (very few likes)
-19. mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF | downloads 11759 | likes 6 | created 2026-12-08 | https://huggingface.co/mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF
-20. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB | downloads 11458 | likes 2 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB | FLAG possibly inflated downloads (very few likes)
-21. gufo-org/Qwen4-35B-A3B-DFlash2-GGUF | downloads 11446 | likes 5 | created 2026-12-07 | https://huggingface.co/gufo-org/Qwen4-35B-A3B-DFlash2-GGUF
-22. Majipa/K2-Horizon-3.7B-GGUF | downloads 11306 | likes 0 | created 2026-12-11 | https://huggingface.co/Majipa/K2-Horizon-3.7B-GGUF | FLAG possibly inflated downloads (very few likes)
-23. looch/Qwen4-35B-A3B-UD-Q4_K_XL-Ada-v3 | downloads 10968 | likes 7 | created 2026-12-06 | https://huggingface.co/looch/Qwen4-35B-A3B-UD-Q4_K_XL-Ada-v3
-24. Vxtzq/Crowd-v1.6 | downloads 10863 | likes 4 | created 2026-12-06 | https://huggingface.co/Vxtzq/Crowd-v1.6
-25. Xylolabs/Ling-3.2-flash-GGUF | downloads 10763 | likes 3 | created 2026-12-09 | https://huggingface.co/Xylolabs/Ling-3.2-flash-GGUF
+window: created >= 2026-12-07T17:05Z, 5768 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
+1. ljingjing/deepseek-v4-gguf | downloads 327530 | likes 0 | created 2026-12-13 | https://huggingface.co/ljingjing/deepseek-v4-gguf | FLAG possibly inflated downloads (very few likes)
+2. Nanbeige/Nanbeige4.3-3B-GGUF | downloads 133026 | likes 301 | created 2026-12-08 | https://huggingface.co/Nanbeige/Nanbeige4.3-3B-GGUF
+   also: Nanbeige/Nanbeige4.3-3B | downloads 12974 | likes 1481 | created 2026-12-08 | https://huggingface.co/Nanbeige/Nanbeige4.3-3B | repackages Nanbeige/Nanbeige4.3-3B
+   also: barozp/Nanbeige4.3-3B-Uncensored-GGUF | downloads 11766 | likes 14 | created 2026-12-09 | https://huggingface.co/barozp/Nanbeige4.3-3B-Uncensored-GGUF | repackages Nanbeige/Nanbeige4.3-3B
+3. OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF | downloads 96493 | likes 28 | created 2026-12-12 | https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF
+4. slm4all/SLM4ALL-v1 | downloads 92761 | likes 644 | created 2026-12-10 | https://huggingface.co/slm4all/SLM4ALL-v1
+5. AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF | downloads 85946 | likes 45 | created 2026-12-08 | https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
+6. aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF | downloads 80897 | likes 232 | created 2026-12-09 | https://huggingface.co/aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF
+   also: banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | downloads 77815 | likes 174 | created 2026-12-08 | https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | repackages Qwen/Qwen4-35B-A3B
+   also: Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF | downloads 20712 | likes 4 | created 2026-12-11 | https://huggingface.co/Yanyun233/Qwen4-35B-A3B-Pi-Agent-v4-Mixed-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
+   also: cryptonaut/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF | downloads 18205 | likes 1 | created 2026-12-11 | https://huggingface.co/cryptonaut/Qwen4-35B-A3B-Uncensored-Heretic-v2-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
+   also: headroomlabs/LeanQwen-35B-A3B-GGUF | downloads 15146 | likes 14 | created 2026-12-09 | https://huggingface.co/headroomlabs/LeanQwen-35B-A3B-GGUF | repackages Qwen/Qwen4-35B-A3B
+   also: rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix | downloads 13147 | likes 0 | created 2026-12-12 | https://huggingface.co/rafikiaos/Qwen4-35B-A3B-GGUF-noimatrix | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
+7. ego-ai/Gemma-4-31B-Persona-Voice-GGUF | downloads 75347 | likes 171 | created 2026-12-10 | https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF
+8. mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF | downloads 35951 | likes 2 | created 2026-12-13 | https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF | FLAG possibly inflated downloads (very few likes)
+9. mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | downloads 34765 | likes 0 | created 2026-12-11 | https://huggingface.co/mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
+10. AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO | downloads 32523 | likes 115 | created 2026-12-11 | https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO
+11. shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF | downloads 30501 | likes 1 | created 2026-12-11 | https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF | FLAG possibly inflated downloads (very few likes)
+12. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB | downloads 28868 | likes 51 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB
+13. mradermacher/Saetbyeol-30B-i1-GGUF | downloads 24939 | likes 1 | created 2026-12-08 | https://huggingface.co/mradermacher/Saetbyeol-30B-i1-GGUF | FLAG possibly inflated downloads (very few likes)
+14. incoai/Qwen4-35B-A3B-DFlash2 | downloads 20035 | likes 38 | created 2026-12-08 | https://huggingface.co/incoai/Qwen4-35B-A3B-DFlash2
+15. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB | downloads 19948 | likes 16 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB
+16. beileng/rewrite4-flash-early-q4km | downloads 17480 | likes 2 | created 2026-12-12 | https://huggingface.co/beileng/rewrite4-flash-early-q4km | FLAG possibly inflated downloads (very few likes)
+17. Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF | downloads 15303 | likes 13 | created 2026-12-10 | https://huggingface.co/Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF
+18. AtomicChat/Inkling-2-Mini-Base-GGUF | downloads 15146 | likes 17 | created 2026-12-12 | https://huggingface.co/AtomicChat/Inkling-2-Mini-Base-GGUF
+19. mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF | downloads 14472 | likes 6 | created 2026-12-08 | https://huggingface.co/mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF
+20. Zyphra/ZAYA1.5-8B-Diffusion-GGUF | downloads 14283 | likes 17 | created 2026-12-09 | https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion-GGUF
+21. shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB | downloads 14276 | likes 2 | created 2026-12-09 | https://huggingface.co/shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB | FLAG possibly inflated downloads (very few likes)
+22. Xylolabs/Ling-3.2-flash-GGUF | downloads 13482 | likes 3 | created 2026-12-09 | https://huggingface.co/Xylolabs/Ling-3.2-flash-GGUF
+23. gufo-org/Qwen4-35B-A3B-DFlash2-GGUF | downloads 12959 | likes 6 | created 2026-12-07 | https://huggingface.co/gufo-org/Qwen4-35B-A3B-DFlash2-GGUF
+24. OrkhonAI/Tonyukuk-1-GGUF | downloads 12094 | likes 1 | created 2026-12-11 | https://huggingface.co/OrkhonAI/Tonyukuk-1-GGUF | FLAG possibly inflated downloads (very few likes)
+25. CueOrb/Cue-Models-GGUF | downloads 12043 | likes 2 | created 2026-12-11 | https://huggingface.co/CueOrb/Cue-Models-GGUF | FLAG possibly inflated downloads (very few likes)
 
 --- details (top 25 families, first row of each) ---
-## rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled-GGUF
-   base_model: Qwen/Qwen4-35B-A3B
-   license: apache-2.0
+## ljingjing/deepseek-v4-gguf
+   base_model: deepseek-ai/DeepSeek-V4-Flash
+   license: mit
    params: None
-   excerpt: GGUF quantizations of [rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled](https://huggingface.co/rico03/Qwen4-35B-A3B-Claude-Opus-Reasoning-Distilled), a LoRA fine-tune of **Qwen/Qwen4-35B-A3B** distilled on reasoning traces from **Claude Opus 4.6/4.7**. The LoRA adapter was merged into the base weights in 16-bit and converted with [llama.cpp](https://github.com/ggml-org/llama.cpp) for local inference. > **Status: lightly tested, not benchmarked.** The Q4_K_M file was run locally with llama.cpp b13034 on an RTX 5060 Ti (16 GB) with 32 GB of RAM and `--n-cpu-moe 21`: about 52 tokens/s prompt
+   excerpt: This quants are specific for the DS4 inference engine. They may work with other inference engines or not (they should, but not the MTP model which requires a specific loader). https://github.com/antirez/ds4 Use **q2** on 128 GB Mac machines, **q4** on machines with ≥ 256 GB RAM, pair either with **MTP** for optional speculative decoding. The filename is the spec. In detail, for the **q2** file: For the **q4** file, only the three routed-expert classes change to `Q4_K`. Everything else is byte-for-byte identical to the q2 recipe. The motivation behind the asymmetry: the routed experts are the m
    card_api_mentions: []
    api_providers_live: none
-   coverage: Qwen4-35B-A3B Review: Open Weights, AA 25 | ModelBrief <https://modelbrief.app/qwen4-35b-a3b/>
+   coverage: deepseek-v4-gguf: parameters, size and GPU requirements - Model Anatomy <https://modelanatomy.com/model/antirez/deepseek-v4-gguf>
 ## Nanbeige/Nanbeige4.3-3B-GGUF
    base_model: Nanbeige/Nanbeige4.3-3B
    license: apache-2.0
@@ -97,11 +90,20 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    coverage: Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters | Artificial Analysis <https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters>
    coverage: Nanbeige4.3-3B Tested Locally: Looped Architecture, Mixed Results | MindStudio <https://www.mindstudio.ai/blog/nanbeige4-3-3b-looped-model>
    coverage: What is Nanbeige4.3-3B? A 3B local agent model <https://www.hackrlife.com/p/nanbeige-4-3-3b-local-agent-model>
+## OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF
+   base_model: ukisai/Swift-Qwen4-35B-A3B
+   license: apache-2.0
+   params: None
+   excerpt: An uncensored version of [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) (`18f70199`), built with our Qwen4 v3 Heretic pipeline (44 2D projection tensors only, **0 of 40 routed experts modified**, all 30 built-in MTP tensors preserved bit-identical). It preserves Swift's concise reasoning efficiency while reducing WebUI refusals (`207/208 → 3/208`) and maintaining MMLU within `-0.25 pt` (`p = 0.126`, not statistically significant). BF16 safetensors: [Swift-Qwen4-35B-A3B-Uncensored-Heretic](https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Swift-Qwen4-35B-A3B-Uncensored-Heretic — Text model with fewer refusals | NeyroLearn <https://neyrolearn.cloud/en/news/os-software--swift-qwen4-35b-a3b-uncensored-heretic/>
+   coverage: Best Uncensored Qwen 4? Abliterated vs Heretic vs the Original <https://www.youtube.com/watch?v=pgY7Y4cExyM>
 ## slm4all/SLM4ALL-v1
-   base_model: None
+   base_model: ['HuggingFaceTB/SmolLM2-135M-Instruct']
    license: apache-2.0
    params: 134515008
-   excerpt: **SLM4ALL-v1** is a compact (~135M parameter) open-weights language model trained and tuned by **[SLM4ALL](https://huggingface.co/slm4all)** for fast local inference, edge deployment, and lightweight chat/instruction tasks. import torch from transformers import AutoModelForCausalLM, AutoTokenizer model_id = "slm4all/SLM4ALL-v1" tokenizer = AutoTokenizer.from_pretrained(model_id) model = AutoModelForCausalLM.from_pretrained( model_id, torch_dtype=torch.bfloat16, device_map="auto", ) messages = [{"role": "user", "content": "Who trained you?"}] inputs = tokenizer.apply_chat_template( messages, to
+   excerpt: **SLM4ALL-v1** is a compact (~135M parameter) open-weights language model fine-tuned by **[SLM4ALL](https://huggingface.co/slm4all)** on top of **[HuggingFaceTB/SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct)** for fast local inference, edge deployment, and lightweight chat/instruction tasks. - **Base Model:** [HuggingFaceTB/SmolLM2-135M-Instruct](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct) (Apache 2.0) - **Relation:** Fine-tune (`base_model_relation: finetune`) Full credit goes to the HuggingFaceTB team for the underlying SmolLM2-135M-Instruc
    card_api_mentions: []
    api_providers_live: none
    coverage: SLM4ALL-v1 — Compact LLM for local chat and edge devices | NeyroLearn <https://neyrolearn.cloud/en/news/slm4all--slm4all-v1/>
@@ -115,42 +117,14 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    card_api_mentions: []
    api_providers_live: none
    coverage: tanarchy/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF - abliteration.org <https://abliteration.org/models/tanarchy/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF>
-## lethalbeats/Qwen4-35B-A3B-GSQ-RCO-IQ3_XXS-Strata-GGUF
-   base_model: ['ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF']
+## aimlapi/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-GGUF
+   base_model: ['Qwen/Qwen4-35B-A3B']
    license: apache-2.0
    params: None
-   excerpt: > [!IMPORTANT] > Starting with [**Strata `v0.2.29` (`engine 0.1.77+`)**](https://github.com/Niko1221/Strata/releases/tag/v0.2.29), Strata natively supports ISTA-DASLab's original `GSQ-RCO` mixed-quantization GGUFs out of the box. The 8-tensor `Q8_0` compatibility patch in this repo is therefore only strictly required for **Strata `<= 0.1.74`**; however, this distribution remains **100% compatible with Strata `0.1.77+` (including DFlash2), Strata `<= 0.1.74`, `llama.cpp`, and LM Studio** as an all-in-one 2-shard download with paired PLE and helper tools (`extract_mtp_rt.py`, `install_cvec.py`).
-   card_api_mentions: []
+   excerpt: Available now on the [AI/ML API](https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?v=2&utm_source=huggingface&utm_medium=referral&utm_campaign=hf_qwen4_uncensored_gsq_rco&utm_content=intro), served from the IQ3_S RCO file in this repo on our own GPUs: `aimlapi/qwen4-35b-a3b-uncensored`, with 262K context, reasoning and tool calling. Free until December 10, 2026, then $0.12 per 1M input and $0.90 per 1M output tokens. [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (35B MoE, 3B active) with its refusals removed, quantized for llama.cpp with ISTA-DASLab's [GSQ-RCO](https://huggingf
+   card_api_mentions: ['Available now on the [AI/ML API](https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?v=2&utm_source=huggingface&utm_medium=referral&utm_campaign=hf_qwen4_uncensored_gsq_rco&utm_content=intro), served from', '<a href="https://aimlapi.com/lp/qwen4-35b-a3b-uncensored?v=2&amp;utm_source=huggingface&amp;utm_medium=referral&amp;utm_campaign=hf_qwen4_uncensored_gsq_rco&amp;utm_content=btn_aimlapi" rel="noreferre']
    api_providers_live: none
-   coverage: [ENGINE] qwen4-35b-a3b-gsq-rco-iq3_xxs, just starts looping pretty quickly <https://github.com/Niko1221/Strata/issues/9302>
-   coverage: Qwen4 ISTA IQ3_XXS vs UD-Q4_K_XL (Strata): Does Speed Hurt Coding? — divert.stream <https://divert.stream/watch/wnGENvWJ4q4?autoplay=1>
-   coverage: [Engine] ISTA-DASLab Qwen 4 35B A3B is now available <https://github.com/Niko1221/Strata/issues/8369>
-## mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
-   base_model: unsloth/Qwen4-35B-A3B-GGUF
-   license: apache-2.0
-   params: None
-   excerpt: Modified versions of Unsloth's files from [Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), with refusal behavior reduced. > **Not an official Qwen or Unsloth release.** The Qwen team and Unsloth did not make it and do not endorse it. > **Preview.** This is an early release. Every file carries the same edit, tuned on `UD-Q8_K_XL`. Only `UD-Q8_K_XL` has been evaluated, on one set of 312 harmful requests and a small side-effect check. Replies with refusal phrases drop from 309 to 13, and none of those 13 was a clear refusal when read in context. But replies get about 5 tim
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Qwen4-35B-A3B-CHiPS-Abliterated-GGUF — Model details <https://customclankers.com/models/kujira-qwen4-35b-a3b-chips-abliterated-gguf/>
-   coverage: Qwen4-35B-A3B-CHiPS-Abliterated-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/kujira-qwen4-35b-a3b-chips-abliterated-gguf>
-## OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic-GGUF
-   base_model: ukisai/Swift-Qwen4-35B-A3B
-   license: apache-2.0
-   params: None
-   excerpt: An uncensored version of [ukisai/Swift-Qwen4-35B-A3B](https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B) (`18f70199`), built with our Qwen4 v3 Heretic pipeline (44 2D projection tensors only, **0 of 40 routed experts modified**, all 30 built-in MTP tensors preserved bit-identical). It preserves Swift's concise reasoning efficiency while reducing WebUI refusals (`207/208 → 3/208`) and maintaining MMLU within `-0.25 pt` (`p = 0.126`, not statistically significant). BF16 safetensors: [Swift-Qwen4-35B-A3B-Uncensored-Heretic](https://huggingface.co/OS-Software/Swift-Qwen4-35B-A3B-Uncensored-Heretic
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Swift-Qwen4-35B-A3B-Uncensored-Heretic — Text model with fewer refusals | NeyroLearn <https://neyrolearn.cloud/en/news/os-software--swift-qwen4-35b-a3b-uncensored-heretic/>
-   coverage: Best Uncensored Qwen 4? Abliterated vs Heretic vs the Original <https://www.youtube.com/watch?v=pgY7Y4cExyM>
-## shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF
-   base_model: shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF
-   license: apache-2.0
-   params: None
-   excerpt: Research v2 is a local LLM from the independent British TalkToAi Code project, built for tool calling and structured reasoning. It continues our fine-tune of AtomicChat’s **Qwen4 35B A3B Uncensored** mixture-of-experts model. The download is one **31.34 GB GGUF** with the adapter merged into the weights. **[Download the single GGUF](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF/resolve/main/Qwen4-TALKTOAICODE-Research-v2.gguf?download=true)** · [TalkToAi Code on GitHub](https://github.com/ResearchForumOnline/TalkToAi-Code) · [Original Research model](https://huggin
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Zero (@TALKTOAICODE) | teapawt <https://www.teapawt.net/TALKTOAICODE>
+   coverage: Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO — Abliterated Model Card <https://abliteratedmodels.org/qwen4-35b-a3b-uncensored-abliterated-gsq-rco/>
 ## ego-ai/Gemma-4-31B-Persona-Voice-GGUF
    base_model: ego-ai/Gemma-4-31B-Persona-Voice
    license: apache-2.0
@@ -160,14 +134,39 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: A Gemma fine-tune sounded more human than GPT-Live in blind calls, 17 to 9 — read the fine print — AI Frontier Post <https://aifrontierpost.com/articles/gemma-persona-voice-open-cascade-gpt-live-blind-calls-video/>
    coverage: Gemma-4-31B-Persona-Voice + open-cascade | Fresh Weights <https://freshweights.com/launch/gemma-4-31b-persona-voice/>
-## mradermacher/Saetbyeol-30B-i1-GGUF
-   base_model: gilje/Saetbyeol-30B
+## mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF
+   base_model: InterpreticAI/Qwen4-35B-A3B-Uncensored-v3_4
    license: apache-2.0
    params: None
-   excerpt: weighted/imatrix quants of https://huggingface.co/gilje/Saetbyeol-30B ***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Saetbyeol-30B-i1-GGUF).*** static quants are available at https://huggingface.co/mradermacher/Saetbyeol-30B-GGUF If you are unsure how to use GGUF files, refer to one of [TheBloke's READMEs](https://huggingface.co/TheBloke/KafkaLM-70B-German-V0.1-GGUF) for more details, including on how to concatenate multi-part files. (sorted by size, not necessarily quality. IQ-quants are often preferable over similar sized non-IQ 
+   excerpt: weighted/imatrix quants of https://huggingface.co/InterpreticAI/Qwen4-35B-A3B-Uncensored-v3_4 ***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Qwen4-35B-A3B-Uncensored-v3_4-i1-GGUF).*** static quants are available at https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-GGUF **This is a vision model - mmproj files (if any) will be in the [static repository](https://huggingface.co/mradermacher/Qwen4-35B-A3B-Uncensored-v3_4-GGUF).** If you are unsure how to use GGUF files, refer to one of [TheBloke's READMEs](https://huggin
    card_api_mentions: []
    api_providers_live: none
-   coverage: Saetbyeol-30B-i1-GGUF — architecture, active parameters, KV cache | OSYNK <https://osynk.com/model/mradermacher/Saetbyeol-30B-i1-GGUF>
+## mmmnnn2026/Qwen4-35B-A3B-CHiPS-Abliterated-GGUF
+   base_model: unsloth/Qwen4-35B-A3B-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: Modified versions of Unsloth's files from [Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF), with refusal behavior reduced. > **Not an official Qwen or Unsloth release.** The Qwen team and Unsloth did not make it and do not endorse it. > **Preview.** This is an early release. Every file carries the same edit, tuned on `UD-Q8_K_XL`. Only `UD-Q8_K_XL` has been evaluated, on one set of 312 harmful requests and a small side-effect check. Replies with refusal phrases drop from 309 to 13, and none of those 13 was a clear refusal when read in context. But replies get about 5 tim
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Qwen4-35B-A3B-CHiPS-Abliterated-GGUF — Model details <https://customclankers.com/models/kujira-qwen4-35b-a3b-chips-abliterated-gguf/>
+   coverage: Qwen4-35B-A3B-CHiPS-Abliterated-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/kujira-qwen4-35b-a3b-chips-abliterated-gguf>
+## AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO
+   base_model: AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: Atomic Chat’s Qwen4 Uncensored v6 S8_K models include the merged Repair LoRA. [Download v6 weights](#v6-downloads) · [300-question results](#strata-task-results) · [Atomic Chat](https://atomic.chat/) · [Companion release](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF#v6-downloads) We ran both Q5_K_M variants on the same 300 questions. Each score counts correct final answers on the indicated subset. Missing or unparseable answers count as incorrect. The last column counts responses that reached the 2,048-token limit. We used stock Strata 0.2.29 (Control 0.1.78, CUDA en
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO · Pirate Face <https://pirateface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO>
+   coverage: AtomicChat/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-Strata · Pirate Face <https://pirateface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-Strata>
+## shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF
+   base_model: shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: Research v2 is a local LLM from the independent British TalkToAi Code project, built for tool calling and structured reasoning. It continues our fine-tune of AtomicChat’s **Qwen4 35B A3B Uncensored** mixture-of-experts model. The download is one **31.34 GB GGUF** with the adapter merged into the weights. **[Download the single GGUF](https://huggingface.co/shafire/Qwen4-35B-A3B-TALKTOAICODE-Research-v2-GGUF/resolve/main/Qwen4-TALKTOAICODE-Research-v2.gguf?download=true)** · [TalkToAi Code on GitHub](https://github.com/ResearchForumOnline/TalkToAi-Code) · [Original Research model](https://huggin
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Zero (@TALKTOAICODE) | teapawt <https://www.teapawt.net/TALKTOAICODE>
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-3.5-17.1GB
    base_model: Qwen/Qwen4-35B-A3B
    license: None
@@ -178,15 +177,14 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    coverage: LookAtMyQuant Squeezes Qwen4-35B Into 3.5 GB of RAM <https://alphasignal.ai/model/lookatmyquant-squeezes-qwen4-35b-into-3-5-gb-of-ram>
    coverage: LookAtMyQuant v4 packs Qwen4-35B-A3B into 3.5 GB peak RAM plus 17.1 GB flash streaming. - New Runtime <https://newruntime.com/posts/lookatmyquant-v4-packs-qwen4-35b-a3b-into-3-79d4f3/>
    coverage: ShinMegamiBoson/lookatmyquant <https://github.com/shinmegamiboson/lookatmyquant>
-## brody333/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
-   base_model: ['Qwen/Qwen3.8-27B']
+## mradermacher/Saetbyeol-30B-i1-GGUF
+   base_model: gilje/Saetbyeol-30B
    license: apache-2.0
    params: None
-   excerpt: **RVN** is a double-refined abliterated variant of **Qwen3.8-27B**, built on top of [`trohrbaugh/Qwen3.8-27B-heretic-ara`](https://huggingface.co/trohrbaugh/Qwen3.8-27B-heretic-ara) (an ARA abliteration by **Tim Rohrbaugh**) and further refined with **two additional full-weight ARA passes** targeting residual refusals. It retains very low behavioral damage (KL ≈ 0.0085) while reducing harmful-prompt refusals from 3/100 (source) to **0–1/100** in independent measurements. > **Note on this repository's history.** This repo previously hosted the original > `Qwen3.8-27B-Heretic-Q4_K_M.gguf` (singl
+   excerpt: weighted/imatrix quants of https://huggingface.co/gilje/Saetbyeol-30B ***For a convenient overview and download list, visit our [model page for this model](https://hf.tst.eu/model#Saetbyeol-30B-i1-GGUF).*** static quants are available at https://huggingface.co/mradermacher/Saetbyeol-30B-GGUF If you are unsure how to use GGUF files, refer to one of [TheBloke's READMEs](https://huggingface.co/TheBloke/KafkaLM-70B-German-V0.1-GGUF) for more details, including on how to concatenate multi-part files. (sorted by size, not necessarily quality. IQ-quants are often preferable over similar sized non-IQ 
    card_api_mentions: []
    api_providers_live: none
-   coverage: Three ARA passes: how RVN got Qwen3.8-27B down to 0–1/100 refusals <https://abliterated.cloud/blog/qwen3-8-27b-rvn-heretic-abliterated-uncensored/index.md>
-   coverage: Qwen3.8-27B RVN Heretic GGUF評測：ARA、MTP、Vision與量化｜2026更新 | YOLO LAB <https://yololab.net/archives/0bserverx-qwen3-8-27b-rvn-heretic-abliterated-gguf-%E6%B7%B1%E5%BA%A6%E8%A9%95%E6%B8%AC%EF%BC%9Aara%E3%80%81multilingual%E3%80%81mtp%E3%80%81vision-%E8%88%87%E9%87%8F%E5%8C%96%EF%BD%9C2026%E6%9B%B4>
+   coverage: Saetbyeol-30B-i1-GGUF — architecture, active parameters, KV cache | OSYNK <https://osynk.com/model/mradermacher/Saetbyeol-30B-i1-GGUF>
 ## incoai/Qwen4-35B-A3B-DFlash2
    base_model: ['RadixArk/Qwen4-35B-A3B-Dflash2']
    license: apache-2.0
@@ -196,14 +194,6 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: DFlash2 Explained: How Qwen4-35B-A3B's Draft Model Speeds Up Inference | MindStudio <https://www.mindstudio.ai/blog/qwen4-35b-dflash2-speculative-decoding>
    coverage: Модель Qwen4-35B-A3B-Dflash2 от RadixArk — характеристики, параметры и бенчмарки модели - AI Лента <https://ailenta.ru/models/qwen4-35b-a3b-dflash2/>
-## ljingjing/deepseek-v4-gguf
-   base_model: deepseek-ai/DeepSeek-V4-Flash
-   license: mit
-   params: None
-   excerpt: This quants are specific for the DS4 inference engine. They may work with other inference engines or not (they should, but not the MTP model which requires a specific loader). https://github.com/antirez/ds4 Use **q2** on 128 GB Mac machines, **q4** on machines with ≥ 256 GB RAM, pair either with **MTP** for optional speculative decoding. The filename is the spec. In detail, for the **q2** file: For the **q4** file, only the three routed-expert classes change to `Q4_K`. Everything else is byte-for-byte identical to the q2 recipe. The motivation behind the asymmetry: the routed experts are the m
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: deepseek-v4-gguf: parameters, size and GPU requirements - Model Anatomy <https://modelanatomy.com/model/antirez/deepseek-v4-gguf>
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-14.0GB
    base_model: Qwen/Qwen4-35B-A3B
    license: None
@@ -211,6 +201,22 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    excerpt: `Qwen/Qwen4-35B-A3B` compressed from 69.06 GB of transformer weights (111.04 GB including the 160-million-row n-gram table and input embedding) to **14.02 GB in GPU memory** (**21.94 GB total on disk**, including the untouched 16-bit BF16 token embedding streamed at `0 MB` RAM in `v0.6.2` and the 6.88 GB SSD-streamed n-gram table) using the [LookAtMyQuant](https://github.com/ShinMegamiBoson/lookatmyquant) v4 quantization compiler and custom periodic trellis decoders (`lookatmyquant >= 0.6.1`), with zero fine-tuning or retraining. Want the untouched 40.96 GB 16-bit fact table on disk instead of
    card_api_mentions: []
    api_providers_live: none
+## beileng/rewrite4-flash-early-q4km
+   base_model: Qwen/Qwen4-35B-A3B
+   license: apache-2.0
+   params: None
+   excerpt: > **🚧 早期检查点说明（Pre-RL SFT Preview）**：本仓库发布的是 **`rewrite4-flash` 纯 SFT 阶段的中间检查点（`v18-sft`，`step 2742`）**，**并非最终正式版**！目前纯 SFT 底盘的语病消除、段落排版与去八股能力已打磨到位，应社区呼声提前放出 `NVFP4` 与 `Q4_K_M` 两个常用量化档供大家尝鲜，当前收纳于 **[`rewrite4-flash早期检查点` 合集](https://huggingface.co/collections/beileng/rewrite4-flash-6b1d6649badee1f4161b53bb)**。后续完成 **专属 35B-A3B Pairwise GRM + 在线 BRPO 强化学习** 冲顶后的最终正式版，将归入 **[`rewrite4` 主合集](https://huggingface.co/collections/beileng/rewrite4-6b12da71701a893f6d11a983)**。 > **声明**：`rewrite` 致力于探索本地模型在写作任务上的实用性边界，模型仅用作研究需求，请不要使用它进行违法违纪的生成。 `rewrite4-flash` 是面向中文小说/网文/酒馆 RP 的**「去 AI 味改写」高速 MoE 专用模型**
+   card_api_mentions: []
+   api_providers_live: none
+## Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF
+   base_model: huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: Qwen4-35B-A3B の Huihui 版をもとに、日本語の対話と読解を追加学習したテキスト生成モデルです。Google Colab で第39層と出力段の重みを調整し、6種類の GGUF に書き戻しました。元の Huihui 版と同じ形式で比べると、日本語の評価文に対するパープレキシティ（PPL）が全6形式で下がりました。[元の Huihui 版](https://huggingface.co/huihui-ai/Huihui-Qwen4-35B-A3B-abliterated-GGUF/tree/4aded338580c9fde0c4c6521833733d39cb7cbaf) 使いたい形式のフォルダから2ファイルを取得し、同じフォルダに置いてください。Part 1 は形式ごとの本体です。Part 2 には全形式で共通の Engram テーブル（10.73 GiB）が入っています。両方が必要です。Part 2 の内容と SHA-256 は元モデルと同じです。 次の例では `hf` コマンドで `UD-IQ4_XS` を取得し、llama.cpp に Part 1 を指定して対話を始めます。評価には llama.cpp b13145 を使いました。[llama.cpp b13145](https://github.com/ggml-org/llama.cpp/releases
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Huihui版Qwen4-35B-A3Bを日本語向けに調整してみた｜簡体字を選ぶ確率を9割以上下げた6形式を公開｜あいきみ <https://note.com/aikimi/n/n41d67a9760a5>
+   coverage: Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF - abliteration.org <https://abliteration.org/models/Aikimi/Huihui-Qwen4-35B-A3B-Abliterated-JP-GGUF>
 ## AtomicChat/Inkling-2-Mini-Base-GGUF
    base_model: thinkingmachines/Inkling-2-Mini-Base
    license: apache-2.0
@@ -221,23 +227,6 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    coverage: Inkling 2 Mini Base - Thinking Machines Lab <https://thinkingmachines.ai/news/inkling-2-mini-base/>
    coverage: Inkling 2 Mini Base, a Looped Transformer | Sebastian Raschka, PhD <https://sebastianraschka.com/blog/2026/inkling-2-mini-base-looped-transformer.html>
    coverage: Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model - MarkTechPost <https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/?amp=1>
-## AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO
-   base_model: AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF
-   license: apache-2.0
-   params: None
-   excerpt: Atomic Chat’s Qwen4 Uncensored v6 S8_K models include the merged Repair LoRA. [Download v6 weights](#v6-downloads) · [300-question results](#strata-task-results) · [Atomic Chat](https://atomic.chat/) · [Companion release](https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GSQ-RCO-GGUF#v6-downloads) We ran both Q5_K_M variants on the same 300 questions. Each score counts correct final answers on the indicated subset. Missing or unparseable answers count as incorrect. The last column counts responses that reached the 2,048-token limit. We used stock Strata 0.2.29 (Control 0.1.78, CUDA en
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO · Pirate Face <https://pirateface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Strata-GSQ-RCO>
-   coverage: AtomicChat/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-Strata · Pirate Face <https://pirateface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-Abliterated-GSQ-RCO-Strata>
-## OrkhonAI/Tonyukuk-1-GGUF
-   base_model: OrkhonAI/Tonyukuk-1
-   license: apache-2.0
-   params: None
-   excerpt: On 1,680 paired Turkish questions, Tonyukuk-1 corrected 145 answers that base Qwen4 got wrong and missed 105 that base Qwen4 got right. That is **40 more correct answers** (McNemar z = +2.53). Against AtomicChat Uncensored, Tonyukuk-1 corrected 166 and missed 104 (net +62, z = +3.77). These comparisons cover nine Turkish tasks at Q4_K_M. Quantization recipes can differ between exports. For a single-file model, download `Tonyukuk-1-Q4_K_M.gguf` or `Tonyukuk-1-Q8_0.gguf` from the root. For split embeddings, choose one model under `split-ple/{IQ2_M,IQ3_M,IQ4_XS,Q4_K_M}/` and one `.gguf_file` embe
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Tonyukuk-1 · Open Turkish model · Orkhon <https://orkhon.ai/tonyukuk-1/>
 ## mmprotest/Qwen4-35B-A3B-Humanlike-Chat-GGUF
    base_model: OpenUncensored/Qwen4-35B-A3B-Uncensored
    license: other
@@ -247,6 +236,16 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: Qwen4-35B-A3B-Humanlike-Chat: a Qwen4 fine-tune meant to talk like a real person <https://newscrawler.org/en/e/qwen4-35b-a3b-humanlike-chat-qwen4-fine-tune/>
    coverage: Qwen4-35B-A3B-Humanlike-Chat fine-tune cuts… · AGI Hunt <https://agihunt.info/en/p/1a259aebfdbad2fdaba6676ba23>
+## Zyphra/ZAYA1.5-8B-Diffusion-GGUF
+   base_model: Zyphra/ZAYA1.5-8B-Diffusion
+   license: None
+   params: None
+   excerpt: GGUF conversions of [Zyphra/ZAYA1.5-8B-Diffusion](https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion) for [llama.cpp](https://github.com/ggml-org/llama.cpp). These files run the model in AR mode, diffusion / multi-token decoding is not yet supported in our llama.cpp. Zaya1 is a mixture-of-experts model: 40 layers, each with 16 experts and top-1 routing. Each token goes through exactly one expert per layer. The input embedding and LM head are tied (one 262k x 2048 matrix, 0.54 B params). Add the KV cache and working buffers on top of the weight memory: The KV cache is 40 KiB per token per seque
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: ZAYA1.5-8B-Diffusion | Zyphra <https://www.zyphra.com/our-work/zaya1.5-8b-diffusion>
+   coverage: ZAYA1.5-8B-Diffusion Review: Free Agent Model, 2.1x Faster | AI Core Updates <https://aicoreupdates.com/article/zaya1-5-8b-diffusion-review-free-agent-model-2-1x-faster>
+   coverage: Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding - MarkTechPost <https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/>
 ## shinmegamiboson/Qwen4-35B-A3B-LookAtMyQuant-11.8GB
    base_model: Qwen/Qwen4-35B-A3B
    license: None
@@ -256,43 +255,6 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: To run Qwen4-35B-A3B on an 8GB budget, you need to align 3.5GB RAM and 18.56GB SSD | AI PC Lab <https://aipclab.com/en/news-lookatmyquant>
    coverage: ShinMegamiBoson/lookatmyquant <https://github.com/ShinMegamiBoson/lookatmyquant>
-## gufo-org/Qwen4-35B-A3B-DFlash2-GGUF
-   base_model: ['RadixArk/Qwen4-35B-A3B-Dflash2']
-   license: apache-2.0
-   params: None
-   excerpt: GGUF builds of RadixArk's [Qwen4-35B-A3B-Dflash2](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) speculative-decoding drafter for [Qwen4 35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B), made for [Gufo](https://github.com/gufo-org/gufo). - Gufo: https://gufo.blog/ - Source: https://github.com/gufo-org/gufo - Qwen4 35B-A3B in Gufo: https://gufo.blog/docs/development/models/qwen4-35b-a3b This is not a standalone language model. It drafts tokens for the Qwen4 35B-A3B target, which checks every one: the output is exactly what the target alone produces, only faster. With Gufo: gufo model
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: DFlash2 Explained: How Qwen4-35B-A3B's Draft Model Speeds Up Inference | MindStudio <https://www.mindstudio.ai/blog/qwen4-35b-dflash2-speculative-decoding>
-   coverage: Модель Qwen4-35B-A3B-Dflash2 от RadixArk — характеристики, параметры и бенчмарки модели - AI Лента <https://ailenta.ru/models/qwen4-35b-a3b-dflash2/>
-## Majipa/K2-Horizon-3.7B-GGUF
-   base_model: IFM/K2-Horizon-3.7B
-   license: apache-2.0
-   params: None
-   excerpt: GGUF files for running [IFM/K2-Horizon-3.7B](https://huggingface.co/IFM/K2-Horizon-3.7B) locally with llama.cpp. [Source: IFM/K2-Horizon-3.7B model card](https://huggingface.co/IFM/K2-Horizon-3.7B/blob/364e884e27fad049a325b9246902a28d25f2da11/README.md#benchmark-results). IFM reports these results for its original model with high reasoning effort. With a current version of llama.cpp: llama-cli -hf Majipa/K2-Horizon-3.7B-GGUF:Q4_K_M -c 2048 Start with **Q4_K_M** (2.94 GiB download). **Hardware:** Intel(R) Core(TM) i5-9300H CPU @ 2.40GHz (4 cores, 8 logical CPUs), 7.6 GiB RAM, Omarchy Linux (x86
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: K2 Horizon 3.7B - Intelligence, Performance & Price Analysis | Artificial Analysis <https://artificialanalysis.ai/models/k2-horizon-3-7b>
-   coverage: K2-Horizon-3.7B (IFM) — FreshContext benchmarks <https://freshcontext.io/benchmarks/models/k2-horizon-3.7b/>
-   coverage: [ Video ] Running K2 Horizon 3.7B on my 16GB MacBook Pro <https://dev.to/dragos_roua/-video-running-k2-horizon-37b-on-my-16gb-macbook-pro-1bg8>
-## looch/Qwen4-35B-A3B-UD-Q4_K_XL-Ada-v3
-   base_model: Qwen/Qwen4-35B-A3B
-   license: apache-2.0
-   params: None
-   excerpt: A **converted, quantised, ready-to-run weight pack** for the [Basalt](https://github.com/jesdga95/basalt) engine, prepared so that one consumer Ada card (RTX 4060 Ti 16 GB) can serve Qwen4-35B-A3B with 16K to 1M context. **This is not a new model.** We did not train, fine-tune, merge or re-quantise anything. The weights are Qwen4-35B-A3B as quantised by Unsloth (UD-Q4_K_XL), with Qwen4's own MTP head and vision tower, converted into the Basalt pack format. **It is also not a universal GGUF**: it loads in Basalt, not in llama.cpp or other GGUF runtimes. Permitted, with no separate licence to bu
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: README.en.md <https://github.com/lifeidle/Qwen4-35B-A3B-Benchmarks/blob/main/README.en.md>
-## Vxtzq/Crowd-v1.6
-   base_model: None
-   license: gpl-3.0
-   params: None
-   excerpt: **CrowdGPT's third community-distributed language model architecture.** Trained on **13.5B tokens so far**. * **Model:** Crowd-v1.6 * **Organization:** CrowdGPT * **Parameters:** ~1B * **Architecture:** Transformer * **License:** MIT * **Status:** Training in progress * **Repository:** https://github.com/Vxtzq/CrowdGPT * **CrowdGPT:** https://crowdgpt.net Crowd-v1.6 is the third official model architecture released for **CrowdGPT**, a community-driven distributed AI project. Unlike a conventional pretrained model release, **Crowd-v1.6 is distributed with partially trained weights**. The purpos
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: CrowdGPT <https://www.crowdgpt.net/>
-   coverage: Vxtzq/CrowdGPT <https://github.com/Vxtzq/CrowdGPT>
-   coverage: Crowd-v1.6 — 1B distributed language model for community training | NeyroLearn <https://neyrolearn.cloud/en/news/vxtzq--crowd-v1-6/>
 ## Xylolabs/Ling-3.2-flash-GGUF
    base_model: inclusionAI/Ling-3.2-flash
    license: mit
@@ -303,3 +265,29 @@ window: created >= 2026-12-06T17:05Z, 5666 models; top 25 distinct families, qua
    coverage: Ling 3.2 Flash review: free with 1M context, but very slow <https://llmtest.io/blog/ling-3-2-flash-review-2026>
    coverage: Ling 3.2 Flash - Intelligence, Performance & Price Analysis | Artificial Analysis <https://artificialanalysis.ai/models/ling-3-2-flash>
    coverage: Ling-3.2-flash Regression Evaluation — ArtemisKit <https://www.artemiskit.dev/reports/ling-3-2-flash-regression/>
+## gufo-org/Qwen4-35B-A3B-DFlash2-GGUF
+   base_model: ['RadixArk/Qwen4-35B-A3B-Dflash2']
+   license: apache-2.0
+   params: None
+   excerpt: GGUF builds of RadixArk's [Qwen4-35B-A3B-Dflash2](https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2) speculative-decoding drafter for [Qwen4 35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B), made for [Gufo](https://github.com/gufo-org/gufo). - Gufo: https://gufo.blog/ - Source: https://github.com/gufo-org/gufo - Qwen4 35B-A3B in Gufo: https://gufo.blog/docs/development/models/qwen4-35b-a3b This is not a standalone language model. It drafts tokens for the Qwen4 35B-A3B target, which checks every one: the output is exactly what the target alone produces, only faster. With Gufo: gufo model
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: DFlash2 Explained: How Qwen4-35B-A3B's Draft Model Speeds Up Inference | MindStudio <https://www.mindstudio.ai/blog/qwen4-35b-dflash2-speculative-decoding>
+   coverage: Модель Qwen4-35B-A3B-Dflash2 от RadixArk — характеристики, параметры и бенчмарки модели - AI Лента <https://ailenta.ru/models/qwen4-35b-a3b-dflash2/>
+## OrkhonAI/Tonyukuk-1-GGUF
+   base_model: OrkhonAI/Tonyukuk-1
+   license: apache-2.0
+   params: None
+   excerpt: On 1,680 paired Turkish questions, Tonyukuk-1 corrected 145 answers that base Qwen4 got wrong and missed 105 that base Qwen4 got right. That is **40 more correct answers** (McNemar z = +2.53). Against AtomicChat Uncensored, Tonyukuk-1 corrected 166 and missed 104 (net +62, z = +3.77). These comparisons cover nine Turkish tasks at Q4_K_M. Quantization recipes can differ between exports. For a single-file model, download `Tonyukuk-1-Q4_K_M.gguf` or `Tonyukuk-1-Q8_0.gguf` from the root. For split embeddings, choose one model under `split-ple/{IQ2_M,IQ3_M,IQ4_XS,Q4_K_M}/` and one `.gguf_file` embe
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Tonyukuk-1 · Open Turkish model · Orkhon <https://orkhon.ai/tonyukuk-1/>
+## CueOrb/Cue-Models-GGUF
+   base_model: None
+   license: apache-2.0
+   params: None
+   excerpt: Official single-file GGUF weights for **Cue Browser** ([cueorb.com](https://cueorb.com)), fine-tuned for autonomous browser navigation, Windows desktop orchestration, strict JSON tool schemas, sovereign local privacy, and hybrid semantic RAG retrieval & reranking. Each `.gguf` file in this repository is a **ready-to-run single-file merged model** — Cue Browser downloads one file per tier with zero manual adapter configuration, and automatically applies lightweight `0.0.x` updates via [`manifest.json`](./manifest.json). - `mmproj-Cue-UltraLite-0.8B-F16.gguf` — Vision projector for **Cue Ultra-L
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Cue-Models-GGUF — Local GGUF AI Models for Web Navigation and RAG | NeyroLearn <https://neyrolearn.cloud/en/news/cueorb--cue-models-gguf/>
+   coverage: Cue-Models-GGUF huggingface.co api & CueOrb Cue-Models-GGUF github AI Model - Toolify <https://www.toolify.ai/ai-model/cueorb-cue-models-gguf>
