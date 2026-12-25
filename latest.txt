@@ -1,90 +1,76 @@
 ===== V2EX HOT =====
-1. [问与答] 纠结啊，到底该买油车还是电车？  (148 replies)
-    油车现在降价幅度大，但是后期使用成本高，同价位的电车配置高出一大截，后期使用成本还低，如果看残值的话，油车再这么降下去也谈不上什么保值了。电车的话目前看重了比亚迪元 plus 第三代，还在和海狮 05EV 对比，这俩款有什么坑么？
-    https://www.v2ex.com/t/1267195
-2. [问与答] 为啥今年的平安夜和圣诞的氛围没有前些年浓了？  (135 replies)
-    听同事然后推特也看了看，说今年很多高校不让过节，不让发朋友圈，不让装饰寝室？
-    https://www.v2ex.com/t/1267226
-3. [生活] 每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱  (102 replies)
-    :(
-    https://www.v2ex.com/t/1267133
-4. [OpenAI] 6.3Astra 你们都用哪个推理档位？  (101 replies)
-    之前一直用高，但感觉上次重置后额度降了不够用。昨天已经用了最后一张重置卡，额度一天就用掉 30%多。
-    https://www.v2ex.com/t/1267137
-5. [问与答] 还是想不通中国企业为什么要开源大模型？  (89 replies)
-    现在大模型的能力非常强，还随便破甲，为什么中国企业都还是在开源大模型(免费部署)  我自己想的原因： 1：打击美国 OA 公司，不让他们获得超额利润 2：让更多人知道并使用大模型，增加潜在用户 3：真的认为每个人应该拥有自己的 AI  1.打击美国，但是让加敌对的日本印度免费使用大模型值吗？ 2.免费让所有人使用，但没有顾忌有人使用大模型作恶，像潘多拉魔盒 3.DS 是这么说的，但是他又把 AI 比作核弹，让每个人都拥有核弹？  求解
-    https://www.v2ex.com/t/1267256
-6. [OpenAI] Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？  (82 replies)
-    大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，没降智，写需求基本一遍过。GPT6.3Astra 出来之后也没用过，想问问都用过的大佬们，Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？
-    https://www.v2ex.com/t/1267144
-7. [问与答] 2026 年要结束了，大家今年买到最值的东西是什么？  (81 replies)
-    1.gemini pro,3 个月,13 元. 2.chatGPT 土区祖传 70 元/月. 3.mac mini m6,4300 元.
-    https://www.v2ex.com/t/1267197
-8. [问与答] 看水果推广有感，现在的水果怎么全是纯甜的，没商家考虑种点酸甜口的吗？  (74 replies)
-    最近刷到站里不少卖橙子、金桔的帖子，文案都是 xx 度纯甜、完全不酸。仔细想想，这几年自己买到的水果都是甜度拉满，但吃多了反而觉得有点腻，少了果香味。  小时候吃的橘子、橙子，大多都是酸甜口的。挺好奇的，现在没有商家愿意专门种点酸甜口的水果？应该不止我一个人好这口吧。
-    https://www.v2ex.com/t/1267149
-9. [程序员] 看来我平时开发习惯给账密字段套多一层加密还是有道理的  (66 replies)
-    看了苹果 CVE-2026-114015 漏洞有感，以前有的同事说我套娃，说 https 本来加密了
-    https://www.v2ex.com/t/1267231
-10. [健身] 发现白天做力量训练后半夜容易醒，有什么解决办法吗？  (62 replies)
-    我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。 这个问题还挺头疼的,有没有类似经历的兄弟？
-    https://www.v2ex.com/t/1267163
+1. [情感问题] 人一定要结婚吗？  (277 replies)
+    与未婚妻（已给彩礼已办酒席的未婚妻）吵架了，起因是看到帖子也让 AI 骂了骂我，觉得挺好玩的，就给她说了一下。然后就开始批斗我。我 gap 了几个月，在这期间考了个证（在咱这里肯定不入流，但也是国际的证，就不踢名字了），gap 期间想创业项目，做了个 Agent 帮我找工作，也去做了兼职，但是没有实际创业，也没有跑外卖跑网约车，实际收入确实很少，她说，你这些有什么用，你赚到钱了吗？我一个亲戚事业去码头干了 20 天挣了一万多呢，你 gap 在家就只知道焦虑，不能去挣钱吗？我说我研究了个智能体帮我找工作，她说成果呢？挣到钱了吗？然后我就很生气很委屈。
+    https://www.v2ex.com/t/1267444
+2. [程序员] 明年可能真的是软件公司的生死之年了，锻炼身体吧各位。  (108 replies)
+    今早公司开了一次会，我们公司本身就是一家小公司。 目前主做硬件集成 和软件开发，工厂智能制造，化工，能源行业都有涉及， 但是回款很难，今年做的几个项目都不好回款，目前老板说已经准备起诉了。  关键是现在大模型的能力非常强，之前的客户，现在稍微懂点业务的，都能用 workbuddy 自己搞出来小系统了 虽然不是很完美，但是强在人家懂业务，做出来的东西非常贴合自己的工厂使用习惯。  那作为研发公司，软件公司，你还能提供什么价值？  业务 你没人家懂，技术又不值钱，人家也能用 AI 工具做出来了，而且都踏马迭代了。  2026 年都已经这
+    https://www.v2ex.com/t/1267570
+3. [🤖Vibe Coding] 你有没有那些之前一个人想做但做不到, 现在有了 AI 实现的东西?  (96 replies)
+    先说我: 在我高中的时候, 我贼喜欢一款步步高电子词典游戏, 叫做 伏魔记, 后来上了大学, 我花了非常多的力气在研究通宵虫写的游戏引擎, 非常魔性, 但是说实话, 搞不定, 只能说当时的程序员真的是面向 bit 编程的, 实在太复杂了. 现在有了 AI 我又重启了这条路, 发现一个人可以完成.  再说我朋友: 之前一直想做一款给自己孩子用的 APP, 但是无奈他不会编程, 现在他也做到了.  你有哪些之前未实现, 但现在实现了的东西, 可以讲讲?
+    https://www.v2ex.com/t/1267469
+4. [AI Agent 智能体] Anthropic 收书、又销毁，到底要干嘛？  (77 replies)
+    在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。达里奥这还搞什么“知识禁运”，我越来越觉得这完全是一个宗教公司了——为自己的偏执和所谓“信仰”做尽坏事，以安全之名打压其他公司，真希望 AI 圈的马太效应能慢一点。 还记得第一次用 Claude 的惊艳，现在怎么全干这些……
+    https://www.v2ex.com/t/1267571
+5. [职场话题] 被告知评优取消，有点难受  (75 replies)
+    刚才 HR 发消息通知，因为今年迟到次数太多，绩效评优被取消了（年终奖翻倍+额外年假）。  我看了下考勤记录，今年迟到 10 次。因为是骑小电驴通勤，基本都是下雨迟到的，而且迟到时间绝大多数在 2 分钟之内。  本来是可以用年假抵的，前几年我和同事都是这么做的。但是今年因为突发事件，再加上预留了国庆旅游的假期，年假很早就用完了。一开始觉得迟到了扣全勤奖也就认了，没想到还跟绩效挂钩。  自认为今年工作做得不错，直属领导和部门领导都给了较高的绩效，没想到因为考勤取消了。
+    https://www.v2ex.com/t/1267534
+6. [健康] 壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多  (72 replies)
+    有个两三年了，夏天都觉得冷，无精打采的，中午不睡根本扛不住，小红书上查了查，很多都说缺维生素 D，就去查了下 很简单，门口的卫生服务中心就能查，60 多块钱，第二天出结果， 7 月份查的，11 点多，就补了维生素 D 和镁（看缺的太多的时候没必要加 K2)，镁也是补了两周感觉有点抽筋（感觉上像，又不太一样），补充了 3 个月去复查，补充到了 30 多 现在精力旺盛的厉害，又像一个大小伙子了，现在午休不睡都没问题（养成了习惯，还是会躺一会） 建议也都去查一下，我这个是夏天晒太阳很多了也才 11 点多，冬天就更不行了
+    https://www.v2ex.com/t/1267446
+7. [情感] 情绪价值到底是什么？  (71 replies)
+    我始终没法理解。
+    https://www.v2ex.com/t/1267452
 
 ===== XUEQIU HOT STOCKS (opencli; rebang.vip topics as fallback) =====
-1 Anthropic ANT 4.33% @ 159.525 热度：12935  https://xueqiu.com/S/ANT
-2 英伟达 NVDA 1.37% @ 142.7403 热度：8579  https://xueqiu.com/S/NVDA
-3 闪迪 SNDK 2.23% @ 89.26 热度：3117  https://xueqiu.com/S/SNDK
-4 双环传动 SZ002472 9.99% @ 56.9 热度：2738  [NEW]  https://xueqiu.com/S/SZ002472
-5 九阳股份 SZ002242 -9.99% @ 33.33 热度：2389  https://xueqiu.com/S/SZ002242
-6 中概互联网指数ETF-KraneShares KWEB 1.03% @ 22.65 热度：2373  [NEW]  https://xueqiu.com/S/KWEB
-7 美光科技 MU 0.05% @ 771.3851 热度：1923  https://xueqiu.com/S/MU
-8 五洲新春 SH603667 8.44% @ 65.43 热度：1693  [NEW]  https://xueqiu.com/S/SH603667
+1 中际旭创 SZ300308 -4.20% @ 361.74 热度：2676  https://xueqiu.com/S/SZ300308
+2 东山精密 SZ002384 -4.90% @ 64.01 热度：1889  [NEW]  https://xueqiu.com/S/SZ002384
+3 万科A SZ000002 -6.99% @ 2.53 热度：1766  [NEW]  https://xueqiu.com/S/SZ000002
+4 瑞芯微 SH603893 -10.00% @ 213.21 热度：1166  https://xueqiu.com/S/SH603893
+5 绿地控股 SH600606 -6.82% @ 0.82 热度：1107  [NEW]  https://xueqiu.com/S/SH600606
+6 胜宏科技 SZ300476 -5.38% @ 109.48 热度：1077  [NEW]  https://xueqiu.com/S/SZ300476
+7 Anthropic ANT 2.71% @ 157.05 热度：896  https://xueqiu.com/S/ANT
+8 宁德时代 SZ300750 0.00% @ 206.4 热度：754  [NEW]  https://xueqiu.com/S/SZ300750
 
 ===== HF TEXT-GEN NEW 7D (downloads desc, likes desc; re-uploads and quants folded) =====
-window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
-1. dendriteholdings/Ingot-II-Affine-9B | downloads 527337 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-II-Affine-9B | FLAG possibly inflated downloads (very few likes)
-2. dendriteholdings/Ingot-I-Affine-9B | downloads 526249 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-I-Affine-9B | FLAG possibly inflated downloads (very few likes)
-3. dendriteholdings/Ingot-III-Affine-9B | downloads 524748 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-III-Affine-9B | FLAG possibly inflated downloads (very few likes)
-4. Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF | downloads 399676 | likes 219 | created 2026-12-19 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF
-5. samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt | downloads 163253 | likes 23 | created 2026-12-18 | https://huggingface.co/samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt | FLAG possibly inflated downloads (very few likes)
-   also: bdh79/NemoChonk-Nano-95B-A7B-Uncensored-Q8_0-MXFP4-12GB-GGUF | downloads 40143 | likes 2 | created 2026-12-18 | https://huggingface.co/bdh79/NemoChonk-Nano-95B-A7B-Uncensored-Q8_0-MXFP4-12GB-GGUF | FLAG possibly inflated downloads (very few likes) | repackages OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored
-6. harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 150242 | likes 0 | created 2026-12-18 | https://huggingface.co/harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 128235 | likes 1 | created 2026-12-18 | https://huggingface.co/OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen3.8-27B
-7. V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF | downloads 122364 | likes 4 | created 2026-12-18 | https://huggingface.co/V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: Me-Daniel/NemoChonk-Nano-95B-A7B-Preview-GGUF | downloads 81616 | likes 9 | created 2026-12-17 | https://huggingface.co/Me-Daniel/NemoChonk-Nano-95B-A7B-Preview-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
-   also: ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF | downloads 51722 | likes 4 | created 2026-12-17 | https://huggingface.co/ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
-   also: Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF | downloads 49555 | likes 7 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
-   also: Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF | downloads 41933 | likes 2 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
-   also: 0xref/NemoChonk-Nano-95B-A7B-Preview-FiskQ-GGUF | downloads 23258 | likes 1 | created 2026-12-19 | https://huggingface.co/0xref/NemoChonk-Nano-95B-A7B-Preview-FiskQ-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
-8. Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF | downloads 78618 | likes 3 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
-9. Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 78505 | likes 3 | created 2026-12-19 | https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 74354 | likes 4 | created 2026-12-19 | https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 63039 | likes 7 | created 2026-12-21 | https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: 0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF | downloads 36394 | likes 21 | created 2026-12-19 | https://huggingface.co/0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 30971 | likes 3 | created 2026-12-20 | https://huggingface.co/Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF | downloads 26858 | likes 7 | created 2026-12-19 | https://huggingface.co/PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF | downloads 25415 | likes 5 | created 2026-12-19 | https://huggingface.co/synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: prithivMLmods/NVIDIA-Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 18000 | likes 6 | created 2026-12-19 | https://huggingface.co/prithivMLmods/NVIDIA-Nemotron-Labs-Cascade-3-30B-A3B-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: nvidia/Nemotron-Labs-Cascade-3-30B-A3B | downloads 16410 | likes 989 | created 2026-12-18 | https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-   also: BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF | downloads 16270 | likes 6 | created 2026-12-19 | https://huggingface.co/BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
-10. shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF | downloads 65850 | likes 1 | created 2026-12-19 | https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: NANI-Nithin/Muse-Glimmer-1.5-30B-GGUF | downloads 27010 | likes 1 | created 2026-12-19 | https://huggingface.co/NANI-Nithin/Muse-Glimmer-1.5-30B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages meta-models/Muse-Glimmer-1.5-30B
-11. InternScience/Sage-A1.5-27B-F16-GGUF | downloads 65620 | likes 0 | created 2026-12-22 | https://huggingface.co/InternScience/Sage-A1.5-27B-F16-GGUF | FLAG possibly inflated downloads (very few likes)
-12. Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF | downloads 45699 | likes 24 | created 2026-12-21 | https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF
-13. Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF | downloads 44641 | likes 3 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-GGUF | downloads 38672 | likes 1 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Flash-422B-A24B-Preview-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Flash-422B-A24B-Preview
-14. lxe/DeepSeek-V4.1-Flash-1214-dsx-t16 | downloads 42158 | likes 3 | created 2026-12-17 | https://huggingface.co/lxe/DeepSeek-V4.1-Flash-1214-dsx-t16 | FLAG possibly inflated downloads (very few likes)
-15. STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | downloads 40885 | likes 0 | created 2026-12-18 | https://huggingface.co/STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | FLAG possibly inflated downloads (very few likes)
-16. detectivevoke/Mistral-5-Nano-Concise-GGUF | downloads 38253 | likes 1 | created 2026-12-18 | https://huggingface.co/detectivevoke/Mistral-5-Nano-Concise-GGUF | FLAG possibly inflated downloads (very few likes)
-17. joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored | downloads 37156 | likes 26 | created 2026-12-19 | https://huggingface.co/joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored
-18. Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF | downloads 32480 | likes 19 | created 2026-12-22 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
-19. nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF | downloads 26381 | likes 225 | created 2026-12-22 | https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
-20. esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF | downloads 22302 | likes 0 | created 2026-12-20 | https://huggingface.co/esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF | FLAG possibly inflated downloads (very few likes)
-21. Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF | downloads 20662 | likes 4 | created 2026-12-22 | https://huggingface.co/Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
-22. DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF | downloads 19310 | likes 3 | created 2026-12-19 | https://huggingface.co/DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF | FLAG possibly inflated downloads (very few likes)
-23. maternion/Nemotron-Labs-Dory2.0-4B-GGUF | downloads 16633 | likes 13 | created 2026-12-22 | https://huggingface.co/maternion/Nemotron-Labs-Dory2.0-4B-GGUF
-24. SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF | downloads 16439 | likes 11 | created 2026-12-21 | https://huggingface.co/SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF
-25. dendriteholdings/Ingot-XII-Affine-9B | downloads 16368 | likes 0 | created 2026-12-18 | https://huggingface.co/dendriteholdings/Ingot-XII-Affine-9B | FLAG possibly inflated downloads (very few likes)
+window: created >= 2026-12-18T17:05Z, 4944 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
+1. dendriteholdings/Ingot-II-Affine-9B | downloads 527444 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-II-Affine-9B | FLAG possibly inflated downloads (very few likes)
+2. dendriteholdings/Ingot-I-Affine-9B | downloads 526420 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-I-Affine-9B | FLAG possibly inflated downloads (very few likes)
+3. dendriteholdings/Ingot-III-Affine-9B | downloads 524872 | likes 0 | created 2026-12-21 | https://huggingface.co/dendriteholdings/Ingot-III-Affine-9B | FLAG possibly inflated downloads (very few likes)
+4. Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF | downloads 490351 | likes 247 | created 2026-12-19 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF
+5. harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 153449 | likes 0 | created 2026-12-18 | https://huggingface.co/harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 131017 | likes 1 | created 2026-12-18 | https://huggingface.co/OSMIA/OSM-IA-Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen3.8-27B
+6. netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 95071 | likes 5 | created 2026-12-19 | https://huggingface.co/netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 88660 | likes 8 | created 2026-12-21 | https://huggingface.co/bartowski/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 86907 | likes 3 | created 2026-12-19 | https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: 0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF | downloads 41030 | likes 24 | created 2026-12-19 | https://huggingface.co/0xref/Nemotron-Labs-Cascade-3-30B-A3B-FiskQ-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 32591 | likes 3 | created 2026-12-20 | https://huggingface.co/Xylolabs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF | downloads 28809 | likes 5 | created 2026-12-19 | https://huggingface.co/synthetic0x/Nemotron-Labs-Cascade-3-30B-A3B-Heretic-GGUF | FLAG possibly inflated downloads (very few likes) | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF | downloads 28030 | likes 8 | created 2026-12-19 | https://huggingface.co/PatriotOSS/Patriot-Nemotron-Cascade-3-30B-A3B-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF | downloads 19449 | likes 6 | created 2026-12-19 | https://huggingface.co/BoldingBuilds/Nemotron-Labs-Cascade-3-30B-A3B-Abliterated-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+   also: prithivMLmods/NVIDIA-Nemotron-Labs-Cascade-3-30B-A3B-GGUF | downloads 19183 | likes 6 | created 2026-12-19 | https://huggingface.co/prithivMLmods/NVIDIA-Nemotron-Labs-Cascade-3-30B-A3B-GGUF | repackages nvidia/Nemotron-Labs-Cascade-3-30B-A3B
+7. shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF | downloads 67650 | likes 1 | created 2026-12-19 | https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: NANI-Nithin/Muse-Glimmer-1.5-30B-GGUF | downloads 29157 | likes 1 | created 2026-12-19 | https://huggingface.co/NANI-Nithin/Muse-Glimmer-1.5-30B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages meta-models/Muse-Glimmer-1.5-30B
+8. InternScience/Sage-A1.5-27B-F16-GGUF | downloads 65640 | likes 0 | created 2026-12-22 | https://huggingface.co/InternScience/Sage-A1.5-27B-F16-GGUF | FLAG possibly inflated downloads (very few likes)
+9. Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF | downloads 62313 | likes 21 | created 2026-12-22 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
+10. nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF | downloads 58433 | likes 311 | created 2026-12-22 | https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
+11. Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF | downloads 56201 | likes 8 | created 2026-12-18 | https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: 0xref/NemoChonk-Nano-95B-A7B-Preview-FiskQ-GGUF | downloads 26824 | likes 1 | created 2026-12-19 | https://huggingface.co/0xref/NemoChonk-Nano-95B-A7B-Preview-FiskQ-GGUF | FLAG possibly inflated downloads (very few likes) | repackages mistralai/NemoChonk-Nano-95B-A7B-Preview
+12. Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF | downloads 51026 | likes 27 | created 2026-12-21 | https://huggingface.co/Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF
+13. STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | downloads 42172 | likes 0 | created 2026-12-18 | https://huggingface.co/STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: FENGXING67456/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | downloads 25684 | likes 0 | created 2026-12-24 | https://huggingface.co/FENGXING67456/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
+14. joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored | downloads 40865 | likes 27 | created 2026-12-19 | https://huggingface.co/joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored
+15. maternion/Nemotron-Labs-Dory2.0-4B-GGUF | downloads 29470 | likes 17 | created 2026-12-22 | https://huggingface.co/maternion/Nemotron-Labs-Dory2.0-4B-GGUF
+16. StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf | downloads 27318 | likes 3 | created 2026-12-22 | https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf | FLAG possibly inflated downloads (very few likes)
+17. SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF | downloads 26304 | likes 14 | created 2026-12-21 | https://huggingface.co/SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF
+18. Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF | downloads 24354 | likes 5 | created 2026-12-22 | https://huggingface.co/Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF
+19. esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF | downloads 22585 | likes 0 | created 2026-12-20 | https://huggingface.co/esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF | FLAG possibly inflated downloads (very few likes)
+20. desert-ant-labs/muse-glimmer-1.5 | downloads 21537 | likes 2 | created 2026-12-20 | https://huggingface.co/desert-ant-labs/muse-glimmer-1.5 | FLAG possibly inflated downloads (very few likes)
+21. Xylolabs/GLM-5.4-GGUF | downloads 21452 | likes 1 | created 2026-12-24 | https://huggingface.co/Xylolabs/GLM-5.4-GGUF | FLAG possibly inflated downloads (very few likes)
+   also: AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF | downloads 17020 | likes 123 | created 2026-12-23 | https://huggingface.co/AtomicChat/GLM-5.4-Uncensored-GSQ-RCO-GGUF | repackages zai-org/GLM-5.4-BF16
+22. DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF | downloads 21070 | likes 3 | created 2026-12-19 | https://huggingface.co/DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF | FLAG possibly inflated downloads (very few likes)
+23. shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF | downloads 18565 | likes 1 | created 2026-12-21 | https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
+24. dendriteholdings/Ingot-XII-Affine-9B | downloads 18565 | likes 0 | created 2026-12-18 | https://huggingface.co/dendriteholdings/Ingot-XII-Affine-9B | FLAG possibly inflated downloads (very few likes)
+25. dendriteholdings/Ingot-XI-Affine-9B | downloads 17638 | likes 0 | created 2026-12-22 | https://huggingface.co/dendriteholdings/Ingot-XI-Affine-9B | FLAG possibly inflated downloads (very few likes)
 
 --- details (top 25 families, first row of each) ---
 ## dendriteholdings/Ingot-II-Affine-9B
@@ -126,16 +112,7 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF: Text (LLM) AI model summary, license and rank · Trending Weights <https://weights.mi3.dev/en/models/hf/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF>
    coverage: Muse-Glimmer-1.5-30B-CHiPS-Abliterated — Abliterated Model Card <https://abliteratedmodels.org/muse-glimmer-1.5-30b-chips-abliterated/>
-## samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt
-   base_model: ['OpenUncensored/NemoChonk-Nano-95B-A7B-Uncensored']
-   license: other
-   params: None
-   excerpt: > 🚀 **Basalt 0.10.0 is out and supports this model** ([release notes](https://github.com/jesdga95/basalt/releases/tag/v0.10.0)). Support for this model (`mistral5`) is now in the official release, so you no longer need to build PR #3023. On 0.10.0 this same file, with no new conversion, also ran here on two GPUs (RTX 5090 + RTX 5070 Ti, Windows) and with image input. The build steps, results and "not working" notes below are from the older 0.8.0 test build. > > The same release also supports my other packs: [Qwen4-35B-A3B](https://huggingface.co/samurai-hps/Qwen4-35B-A3B-UD-Q8_K_XL-Basalt) and
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt - abliteration.org <https://abliteration.org/models/samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt>
-   coverage: Is samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt safe? Grade D <https://yacti.ai/model-security/samurai-hps/NemoChonk-Nano-95B-A7B-Uncensored-MXFP4-Basalt>
-   coverage: Mistral 5 Nano 95B-A7B 無審查 MXFP4 上 Basalt 0.9.0：RTX 5090 官方社區跑分模式解碼 322 tok/s、64K 讀入 15,070 tok/s，MTP 令 struct 由 170 升至 381 tok/s！ | 抡锤者 <https://lcz.me/topic/3989>
+   coverage: Muse-Glimmer-1.5-30B-CHiPS-Abliterated-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/kujirachan-muse-glimmer-1-5-30b-chips-abliterated-gguf>
 ## harvardok/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
    base_model: ['Qwen/Qwen3.8-27B']
    license: apache-2.0
@@ -144,34 +121,17 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    card_api_mentions: []
    api_providers_live: none
    coverage: Three ARA passes: how RVN got Qwen3.8-27B down to 0–1/100 refusals <https://abliterated.cloud/blog/qwen3-8-27b-rvn-heretic-abliterated-uncensored/index.md>
-   coverage: Qwen3.8-27B RVN Heretic GGUF評測：ARA、MTP、Vision與量化｜2026更新 | YOLO LAB <https://yololab.net/archives/0bserverx-qwen3-8-27b-rvn-heretic-abliterated-gguf-%E6%B7%B1%E5%BA%A6%E8%A9%95%E6%B8%AC%EF%BC%9Aara%E3%80%81multilingual%E3%80%81mtp%E3%80%81vision-%E8%88%87%E9%87%8F%E5%8C%96%EF%BD%9C2026%E6%9B%B4>
-## V3sr/NemoChonk-Nano-95B-A7B-chonk-GGUF
-   base_model: ['mistralai/NemoChonk-Nano-95B-A7B-Preview']
-   license: other
-   params: None
-   excerpt: **Powered by [chonk.cpp v2.0](https://github.com/V3sr/chonk.cpp)** (drop-in llama.cpp replacement for consumer GPUs + host RAM) · [Quickstart & Installers](https://github.com/V3sr/chonk.cpp#quickstart) · [Full Benchmarks](https://github.com/V3sr/chonk.cpp/blob/main/docs/BENCHMARKS.md) · [Qwen4-35B-A3B Pack](https://huggingface.co/V3sr/Qwen4-35B-A3B-chonk-GGUF) Start with Q8_0-MXFP4 and the MTP draft for chat. On one RTX 5090, the first request decoded at **218.53 tok/s**. Repeating the same prompt reached **623.40 tok/s**. With 32 concurrent requests and no draft, aggregate throughput reached 
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Mistral 5 NemoChonk Nano (95B) Review: GGUF, VRAM & Speeds | ModelTin <https://modeltin.dev/guides/mistral-5-nano-nemochonk-95b-field-report/>
-   coverage: README.md <https://github.com/V3sr/chonk.cpp/blob/main/README.md>
-   coverage: NemoChonk Nano (Mistral 5) - Beats Qwen 4 & QFN!? (Local AI Review) <https://www.youtube.com/watch?v=yfofIWQYKnA>
-## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored-GGUF
-   base_model: Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored
-   license: other
-   params: None
-   excerpt: Calibrated GGUF quantizations of [Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored](https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-Uncensored) (`b53157c9e7`). Routed MoE experts span `MXFP4_MOE` down to `imatrix`-calibrated `IQ1_S`, while attention, SSM, latent projections, and embeddings stay at `Q8_0` to `Q5_K`. Measured against the native MXFP4 + BF16 GGUF reference (`llama-perplexity`, `160×512` tokens across WikiText-2, Mistral v15 chat, and held-out text). All scores are in [BENCHMARKS.md](BENCHMARKS.md) and [accuracy-by-size.csv](accuracy-by-size.csv). *Below 4.5 bpw. 
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: NemoChonk Nano 95B A7B Uncensored: uncensored API, price and benchmarks · OpenUncensored <https://openuncensored.com/models/nemochonk-nano-95b-a7b-uncensored>
-## Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
+   coverage: Qwen3.8-27B Abliteration Benchmarks: 12 Variants Compared | Abliterlitics <https://abliterlitics.dev/models/qwen38-27b/>
+   coverage: Qwen3.8 uncensored and abliterated builds (27B, Flash-Next) | AI Data News <https://aiaidatanews.com/en/uncensored/qwen/>
+## netprojects/Nemotron-Labs-Cascade-3-30B-A3B-GGUF
    base_model: nvidia/Nemotron-Labs-Cascade-3-30B-A3B
    license: other
    params: None
-   excerpt: Community quantization of [NVIDIA's original model](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B). The original Q4_K_M GGUF is 24,515,129,760 bytes (22.83 GiB). Allow additional memory for context, runtime buffers and weight repacking. Tested with llama.cpp on a Snapdragon X2 Elite Extreme laptop running ARM64 Linux. [Download the mixed GGUF](https://huggingface.co/Jpluethe/Nemotron-Labs-Cascade-3-30B-A3B-GGUF/resolve/main/cascade-3-Q4_0-experts-Q8_0.gguf?download=true). This alternate conversion uses Q4_0 for all 46 routed expert tensors, Q8_0 for 118 tensors and F32 for the 
+   excerpt: These are GGUF files of NVIDIA's [Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B) for [llama.cpp](https://github.com/ggml-org/llama.cpp) and apps built on it. Tool calls work. Cascade 3 is a mixture-of-experts model with 30B parameters, of which about 3B are active for each token. NVIDIA made it for agentic coding, tool use and reasoning. Its context limit is 1M tokens. It has 52 layers: 23 Mamba-2, 23 mixture-of-experts (128 experts, 6 active) and 6 attention. Built by Paris Michalas, [NetProjects](https://netprojects.com). Not affiliated with N
    card_api_mentions: []
    api_providers_live: none
-   coverage: Nvidia Nemotron Cascade-3 30B-A3B: Full Benchmark Breakdown | MindStudio <https://www.mindstudio.ai/blog/nvidia-nemotron-cascade-3-30b-a3b>
    coverage: Nemotron Cascade-3 Local: Best-in-Class Agentic Coding? Let's Test <https://www.youtube.com/watch?v=zUsZln3IyXE>
+   coverage: Nemotron-Labs Cascade-3 review: pricing and verdict (2026) <https://www.reviewramble.com/models/nemotron-labs-cascade-3-30b-a3b>
    coverage: Nemotron Cascade-3 under the microscope: Nvidia's coding model for 24 GB GPUs and CPUs – Tokenstrom <https://tokenstrom.com/posts/nemotron-cascade-3-under-the-microscope-nvidia-s-coding-model-for-24-g/>
 ## shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF
    base_model: meta-models/Muse-Glimmer-1.5-30B
@@ -180,8 +140,8 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    excerpt: **30 billion parameters on an 8 GB RTX 3050.** We ran all three GGUFs locally with 32 GB of system RAM and shared the work between the CPU and GPU. We asked the same 64 questions we used to test SpectraMind Q on Qwen4. **The middle size came first.** Muse Q Q4 matched **35 of 64** answers exactly, against 32 for SpectraMind Q on Qwen4 and 31 for Muse Q Q5. Open the paper to see where those three extra answers came from. [**Download Q4_K_M · 18.16 GB**](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-GGUF/resolve/main/SpectraMind-Q-Muse-Glimmer-1.5-30B-Q4_K_M.gguf?download=tru
    card_api_mentions: []
    api_providers_live: none
+   coverage: Muse Q vs SpectraMind Q on Qwen4 | Muse Glimmer 1.5 30B Q4 and Q5 GGUF versus Qwen4 35B-A3B <https://doi.org/10.5281/zenodo.25402901>
    coverage: (PDF) SpectraMind Q on Muse Glimmer 1.5 30B Uncensored | A 200-question comparison of ten GGUF models | Academia <https://www.academia.edu/184518833/SpectraMind_Q_on_Muse_Glimmer_1_5_30B_Uncensored_A_200_question_comparison_of_ten_GGUF_models>
-   coverage: (PDF) Muse Q vs SpectraMind Q on Qwen4 | Muse Glimmer 1.5 30B Q4 and Q5 GGUF versus Qwen4 35B-A3B | Academia <https://www.academia.edu/184338316/Muse_Q_vs_SpectraMind_Q_on_Qwen4_Muse_Glimmer_1_5_30B_Q4_and_Q5_GGUF_versus_Qwen4_35B_A3B>
 ## InternScience/Sage-A1.5-27B-F16-GGUF
    base_model: InternScience/Sage-A1.5-27B
    license: apache-2.0
@@ -190,62 +150,7 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    card_api_mentions: []
    api_providers_live: none
    coverage: Sage-A1.5-27B: A Research Agent That Splits Questions Across Subagents - DEV Community <https://dev.to/arhan_khan/sage-a15-27b-a-research-agent-that-splits-questions-across-subagents-g05>
-   coverage: Sage-A1.5-27B: Open-Weight LLM, 27B, 262K Context <https://www.gradually.ai/en/ai-models/sage-a1.5-27b/>
-## Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF
-   base_model: ['meta-models/Muse-Glimmer-1.5-30B-INT4', 'meta-models/Muse-Glimmer-1.5-30B-INT4-assistant', 'oneiron-dev/Muse-Glimmer-1.5-30B-SoloSpec-GGUF']
-   license: apache-2.0
-   params: None
-   excerpt: Production GGUF package of **Muse Glimmer 1.5 30B (INT4)** and validated speculative drafters for [Betelgeuse](https://github.com/Betelgeuse-AI/Betelgeuse) **v0.10.1** (Linux x86-64, CUDA SM86, 12 GiB VRAM reference). The target model preserves the **exact original packed INT4 codes, FP16 scales, and FP16 fractional offsets** (`FQ4_G256`, 4.125 bpw) from `meta-models/Muse-Glimmer-1.5-30B-INT4` with **zero target requantization**. At load time, Betelgeuse losslessly packs the 417 non-embedding linear projections into MT12 (~3.04 bpw resident) and keeps the token embedding mapped on host. README
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Muse Glimmer 1.5 30B first numbers - Thomas Wilde Tech <https://thomaswildetech.com/software-development/ai-agents/hardware-comparison/muse-glimmer-1-5-30b/>
-   coverage: Muse Glimmer 1.5 30B Review: GGUF Download, DFlash-2 & Bugs | ModelTin <https://modeltin.dev/guides/muse-glimmer-1-5-30b-field-report/>
-   coverage: Guide for Local Deployment of Muse Glimmer 1.5 30B Model :: Neural Wire <https://neuralwire.co/articles/guide-for-local-deployment-of-muse-glimmer-1.5-30b-model/>
-## Xylolabs/NemoChonk-Flash-422B-A24B-Preview-GGUF
-   base_model: mistralai/NemoChonk-Flash-422B-A24B-Preview
-   license: other
-   params: None
-   excerpt: [Model Zoo run guide](https://modelzoo.xylolabs.com/m/nemochonk-flash-422b-a24b-preview-gguf/) and [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) Calibrated GGUF quantizations of [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview) (`9f04c09b04`). Routed MoE experts span native `MXFP4_MOE` down to `imatrix`-calibrated `IQ1_S`, while attention, SSM, latent projections, and embeddings stay at `Q8_0` to `Q5_K`. Measured against the native MXFP4 + BF16 GGUF reference (`llama-perplexity`, `160x512` tokens across WikiText-2, M
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Frontier Local AI just got SMALLER | NemoChonk (Mistral 5 Flash) PREVIEW: steps and summary <https://thecurrentmeta.com/v/6vqHEBuJj0M-frontier-local-ai-just-got-smaller-nemochonk-mistral-5-flash/>
-   coverage: NemoChonk Flash vs Step 5: One Measured, One Claimed <https://www.orcarouter.ai/blog/nemochonk-flash-422b-a24b-preview-vs-step-5>
-## lxe/DeepSeek-V4.1-Flash-1214-dsx-t16
-   base_model: ['deepseek-ai/DeepSeek-V4.1-Flash-1214']
-   license: mit
-   params: None
-   excerpt: DeepSeek-V4.1-Flash-1214 (552B MoE + 196B Engram) in one 252 GB download for two RTX 3090s and 128 GB of RAM, with the routed experts in **T16**, dsx's trellis format: exllamav3's bitshift trellis with a codebook made for desktop CPUs, quantized from DeepSeek's original 1214 FP8 weights. Runs on [**dsx**](https://github.com/lxe/dsx), a Rust + CUDA engine for this model. The default `main` branch ships an **IQ4_NL** Engram table quantized natively from the 1214 FP8 checkpoint (`251.6 GB` in one GGUF). The optional `q6k-engram` branch ships a **Q6_K** Engram table (`302.3 GB` in four shards); th
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: 全面评测 DeepSeek V4.1 Flash 1214：在Flash这块，DeepSeek继续无敌-品玩 <https://www.pingwest.com/a/320756>
-   coverage: DeepSeek V4.1 Flash 1214 benchmark: three checkpoints, two agent tests - DEV Community <https://dev.to/mihai_leanzero/deepseek-v41-flash-1214-benchmark-three-checkpoints-two-agent-tests-29jm>
-## STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
-   base_model: Qwen/Qwen4-35B-A3B
-   license: apache-2.0
-   params: None
-   excerpt: An uncensored version of [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B), made with a custom fork of [Heretic](https://heretic-project.org). All files incorporate the official **2026-12-07 MTP update** and keep the exact formats and sizes of [unsloth](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)'s quantizations (`3260a77d`) and [ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)'s GSQ-RCO quantizations (`5ad37d06`). Compared to [v2](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/main/v2) (previous releases are kept in 
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Uncensored Qwen 4: Testing Heretic v3 for Real-World Performance – Frank's World of Data Science & AI <https://www.franksworld.com/2026/12/18/uncensored-qwen-4-testing-heretic-v3-for-real-world-performance/>
-   coverage: OS-Software's Qwen4 Heretic v3 Drops Refusals from 99% to Under 1% - New Runtime <https://newruntime.com/posts/os-software-s-qwen4-heretic-v3-drops-refusals-a7bd0b/>
-## detectivevoke/Mistral-5-Nano-Concise-GGUF
-   base_model: detectivevoke/Mistral-5-Nano-Concise
-   license: other
-   params: None
-   excerpt: **GGUF quants of [Mistral-5-Nano-Concise](https://huggingface.co/detectivevoke/Mistral-5-Nano-Concise): Mistral 5 Nano that thinks less and keeps its scores.** v2 uses **69% fewer tokens on HumanEval, 44% fewer on GSM8K and 58% fewer on tool calls**, while staying within a few points of the original's accuracy and matching it on tool calls. Mistral 5 Nano (`NemoChonk-Nano-95B-A7B-Preview`) is a strong model, but its most common complaint is that it over-thinks. This fine-tune keeps the same model and teaches it to reach the same answer with a much shorter chain of thought. **How these were mea
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Mistral-5-Nano-Concise — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/detectivevoke-mistral-5-nano-concise>
-   coverage: Mistral 5 Nano Concise by detectivevoke — VRAM 63.1GB, 1024K context | LLM Explorer <https://llm-explorer.com/model/detectivevoke%2FMistral-5-Nano-Concise,2nvocHUyYNNE49uy3nocqF>
-## joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored
-   base_model: meta-models/Muse-Glimmer-1.5-30B-GGUF
-   license: apache-2.0
-   params: None
-   excerpt: Experimental Q4_K version of [Meta's Muse Glimmer 1.5 30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF), with direct abliteration of the GGUF weights using Lucid. The `-uncensored` suffix is the name of the variant. **The edit removed refusals on the test prompts, but it may also affect safeguards: the model can fulfill dangerous, illegal, or inappropriate requests. Use responsibly and only in authorized environments.** The file `Muse-Glimmer-1.5-30B-INT4-Q4_K-uncensored.gguf` contains the edit already baked into the weights. Load it directly, without an additional LoRA. This 
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Muse Glimmer 1.5 30B Uncensored: uncensored API, price and benchmarks · OpenUncensored <https://openuncensored.com/models/muse-glimmer-1.5-30b-uncensored>
-   coverage: How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks - Atomic Chat <https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-uncensored-locally>
+   coverage: Shanghai AI Laboratory releases Sage-A1.5-27B, a dense 27B research agent <https://hol.org/blog/sage-a1-5-27b>
 ## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-GGUF
    base_model: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF
    license: apache-2.0
@@ -266,28 +171,44 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    coverage: Dory2.0 4B: A Looped Language Model That Teaches Itself - NVIDIA Nemotron <https://research.nvidia.com/labs/nemotron/dory2.0/>
    coverage: NVIDIA Dory 2.0 4B: I Tested Local Setup (1 Catch) <https://www.youtube.com/watch?v=Dehb3FJO26g>
    coverage: Dory2.0-4B: NVIDIA's looped 4B model that trades compute for accuracy per request - DEV Community <https://dev.to/arhan_khan/dory20-4b-nvidias-looped-4b-model-that-trades-compute-for-accuracy-per-request-3agk>
-## esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF
-   base_model: ['DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x', 'Qwen/Qwen4-35B-A3B']
-   license: apache-2.0
-   params: None
-   excerpt: `esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF` > **Turbo-Brilliance V2.0-200x — read first.** These GGUFs embed DavidAU's Turbo-Brilliance reasoning template. To activate a reasoning or instruct mode, put it at the start of your first message in a new chat, for example `{REASON:help}` to display the mode menu, or `{REASON:omni}` followed by your prompt. Start a new chat when you switch modes. The template also honours `reasoning_effort` (`xhigh` / `high` / `low` / `off`, default `high`) and the API variable `default_effort_override`. Template by DavidAU — see Attribution
-   card_api_mentions: []
-   api_providers_live: none
-## Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF
-   base_model: unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF
+## Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF
+   base_model: mistralai/NemoChonk-Nano-95B-A7B-Preview
    license: other
    params: None
-   excerpt: A modified GGUF release of [`unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF`](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF) (base model: [`mistralai/NemoChonk-Nano-95B-A7B-Preview`](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)), with refusal and deflection behavior reduced using CHiPS. > **Not an official Mistral AI or Unsloth release.** Neither Mistral AI nor Unsloth made or endorsed these files. - **Explicit refusals:** **0 of 90** harmful requests (English, Japanese, and Chinese) on `UD-Q8_K_XL`, against 70 of 90 for the original. - **Requests carried 
+   excerpt: Mixed-precision GGUF weights of [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (`734979ee6f2e`) for `llama.cpp`. Give your coding agent this prompt: Run https://huggingface.co/Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF in llama.cpp. Follow "Slowstart for humans" on its card. With llama.cpp b13439 or newer: hf download Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF --include 'NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-IQ3_S.gguf' --include chat_template.jinja --local-dir . llama-server -m NemoChonk-Nano-95B-A7B-Preview-GSQ
    card_api_mentions: []
    api_providers_live: none
-## DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF
-   base_model: LoyalAI/Pack-of-Pups
+   coverage: RNA4219/nemochonk-gsq-rco-audit <https://github.com/RNA4219/nemochonk-gsq-rco-audit>
+   coverage: Xylolabs/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF - Xylolabs Model Zoo <https://modelzoo.xylolabs.com/m/nemochonk-nano-95b-a7b-preview-gsq-rco-gguf/>
+## Betelgeuse-AI/Muse-Glimmer-1.5-30B-Betelgeuse-GGUF
+   base_model: ['meta-models/Muse-Glimmer-1.5-30B-INT4', 'meta-models/Muse-Glimmer-1.5-30B-INT4-assistant', 'oneiron-dev/Muse-Glimmer-1.5-30B-SoloSpec-GGUF']
    license: apache-2.0
    params: None
-   excerpt: A bit-exact GGUF repack of [LoyalAI/Pack-of-Pups](https://huggingface.co/LoyalAI/Pack-of-Pups), Loyal's ternary 35B mixture of experts model built on Qwen4-35B-A3B, plus the llama.cpp patch that runs it. The official release is a custom pack that is unpacked to a 112 GB 16-bit folder and served with vLLM. This repo keeps the weights ternary, so the model runs on one consumer GPU. On a single RTX 3060 12GB with 16GB RAM it runs at the full 262K context at **~37 tok/s**. This is not a new quant and not a finetune. The expert weights and the n-gram table are the same numbers as in Loyal's pack, o
+   excerpt: Production GGUF package of **Muse Glimmer 1.5 30B (INT4)** and validated speculative drafters for [Betelgeuse](https://github.com/Betelgeuse-AI/Betelgeuse) **v0.10.1** (Linux x86-64, CUDA SM86, 12 GiB VRAM reference). The target model preserves the **exact original packed INT4 codes, FP16 scales, and FP16 fractional offsets** (`FQ4_G256`, 4.125 bpw) from `meta-models/Muse-Glimmer-1.5-30B-INT4` with **zero target requantization**. At load time, Betelgeuse losslessly packs the 417 non-embedding linear projections into MT12 (~3.04 bpw resident) and keeps the token embedding mapped on host. README
    card_api_mentions: []
    api_providers_live: none
-   coverage: Pack Of Pups - A Low Bit Qwen4-35B <https://www.youtube.com/watch?v=ewlVaxIgn8s>
+   coverage: Muse Glimmer 1.5 30B first numbers - Thomas Wilde Tech <https://thomaswildetech.com/software-development/ai-agents/hardware-comparison/muse-glimmer-1-5-30b/>
+   coverage: Muse Glimmer 1.5 30B Review: GGUF Download, DFlash-2 & Bugs | ModelTin <https://modeltin.dev/guides/muse-glimmer-1-5-30b-field-report/>
+   coverage: lifeidle/muse-glimmer-1.5-30b-benchmarks <https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks>
+## STBustamento/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF
+   base_model: Qwen/Qwen4-35B-A3B
+   license: apache-2.0
+   params: None
+   excerpt: An uncensored version of [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B), made with a custom fork of [Heretic](https://heretic-project.org). All files incorporate the official **2026-12-07 MTP update** and keep the exact formats and sizes of [unsloth](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)'s quantizations (`3260a77d`) and [ISTA-DASLab](https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF)'s GSQ-RCO quantizations (`5ad37d06`). Compared to [v2](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/main/v2) (previous releases are kept in 
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Uncensored Qwen 4: Testing Heretic v3 for Real-World Performance – Frank's World of Data Science & AI <https://www.franksworld.com/2026/12/18/uncensored-qwen-4-testing-heretic-v3-for-real-world-performance/>
+   coverage: OS-Software's Qwen4 Heretic v3 Drops Refusals from 99% to Under 1% - New Runtime <https://newruntime.com/posts/os-software-s-qwen4-heretic-v3-drops-refusals-a7bd0b/>
+## joaoalvarenga/Muse-Glimmer-1.5-30B-GGUF-uncensored
+   base_model: meta-models/Muse-Glimmer-1.5-30B-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: Experimental Q4_K version of [Meta's Muse Glimmer 1.5 30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF), with direct abliteration of the GGUF weights using Lucid. The `-uncensored` suffix is the name of the variant. **The edit removed refusals on the test prompts, but it may also affect safeguards: the model can fulfill dangerous, illegal, or inappropriate requests. Use responsibly and only in authorized environments.** The file `Muse-Glimmer-1.5-30B-INT4-Q4_K-uncensored.gguf` contains the edit already baked into the weights. Load it directly, without an additional LoRA. This 
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Muse Glimmer 1.5 30B Uncensored: uncensored API, price and benchmarks · OpenUncensored <https://openuncensored.com/models/muse-glimmer-1.5-30b-uncensored>
+   coverage: Muse Glimmer 1.5 Uncensored GGUF, which file to pick <https://pasqualepillitteri.it/en/news/45242/muse-glimmer-1-5-uncensored-gguf-which-file>
+   coverage: How to Run Muse Glimmer 1.5 30B Uncensored Locally: GGUF, Hardware and Benchmarks - Atomic Chat <https://atomic.chat/blog/guides/how-to-run-muse-glimmer-1-5-30b-uncensored-locally>
 ## maternion/Nemotron-Labs-Dory2.0-4B-GGUF
    base_model: ['nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16']
    license: other
@@ -299,6 +220,15 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    coverage: NVIDIA Dory 2.0 4B: I Tested Local Setup (1 Catch) <https://www.youtube.com/watch?v=Dehb3FJO26g>
    coverage: Dory2.0-4B: NVIDIA's looped 4B model that trades compute for accuracy per request - DEV Community <https://dev.to/arhan_khan/dory20-4b-nvidias-looped-4b-model-that-trades-compute-for-accuracy-per-request-3agk>
    coverage: Dory2.0: Why two thinking loops are usually enough at home – Tokenstrom <https://tokenstrom.com/posts/dory2-0-why-two-thinking-loops-are-usually-enough-at-home/>
+## StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf
+   base_model: StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja
+   license: apache-2.0
+   params: None
+   excerpt: 日本語ロールプレイ特化モデル [`StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja`](https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-character-lora-kit-ja) の **GGUF 量子化・厳密3値化 (`{-1, 0, +1}`) バンドル** です。特定キャラクターの人格は重みに固定されておらず、`llama.cpp` / LM Studio / KoboldCpp 等の `-sys` / system プロンプトへ好きなキャラ設定を渡すだけで利用できます。 `TQ2_0-Ternary` は Sequential Block-64 Ternary GPTQ と BF16 教師モデルの自己生成対話による Top-128 KL 自己蒸留（外部データ不使用）を適用した **v2 モデル** へ更新しました。 - **GitHub**: [`yebisu0529-ship-it/edama-studio`](https://github.com/yebisu0529-ship-it/edama-studio)（Apache-2.0、`765570b` 以降を推奨
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf · Pirate Face <https://pirateface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-gguf>
+   coverage: edama-petit-0.1-31b-a3b-roleplay-ja-gguf — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/studioyebisu-ship-it-edama-petit-0-1-31b-a3b-roleplay-ja-gguf>
 ## SC117/MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF
    base_model: openbmb/MiniCPM5-15B-A2.5B
    license: apache-2.0
@@ -308,6 +238,58 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: MiniCPM5-15B-A2.5B-abliterated-FIT — Abliterated Model Card <https://abliteratedmodels.org/minicpm5-15b-a2.5b-abliterated-fit/>
    coverage: MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF huggingface.co api & SC117 MiniCPM5-15B-A2.5B-abliterated-FIT-GGUF github AI Model - Toolify <https://www.toolify.ai/ai-model/sc117-minicpm5-15b-a2-5b-abliterated-fit-gguf>
+## Kujirachan/NemoChonk-Nano-95B-A7B-Preview-CHiPS-Abliterated-GGUF
+   base_model: unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF
+   license: other
+   params: None
+   excerpt: A modified GGUF release of [`unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF`](https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF) (base model: [`mistralai/NemoChonk-Nano-95B-A7B-Preview`](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)), with refusal and deflection behavior reduced using CHiPS. > **Not an official Mistral AI or Unsloth release.** Neither Mistral AI nor Unsloth made or endorsed these files. - **Explicit refusals:** **0 of 90** harmful requests (English, Japanese, and Chinese) on `UD-Q8_K_XL`, against 70 of 90 for the original. - **Requests carried 
+   card_api_mentions: []
+   api_providers_live: none
+## esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF
+   base_model: ['DavidAU/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x', 'Qwen/Qwen4-35B-A3B']
+   license: apache-2.0
+   params: None
+   excerpt: `esatapedico/Qwen4-35B-A3B-Turbo-Brilliance-V2.0-200x-NVFP4-MTP-GGUF` > **Turbo-Brilliance V2.0-200x — read first.** These GGUFs embed DavidAU's Turbo-Brilliance reasoning template. To activate a reasoning or instruct mode, put it at the start of your first message in a new chat, for example `{REASON:help}` to display the mode menu, or `{REASON:omni}` followed by your prompt. Start a new chat when you switch modes. The template also honours `reasoning_effort` (`xhigh` / `high` / `low` / `off`, default `high`) and the API variable `default_effort_override`. Template by DavidAU — see Attribution
+   card_api_mentions: []
+   api_providers_live: none
+## desert-ant-labs/muse-glimmer-1.5
+   base_model: meta-models/Muse-Glimmer-1.5-30B-NVFP4
+   license: apache-2.0
+   params: None
+   excerpt: 30B NVFP4 model with 1M context and DFlash-2 drafting. Converted .antk weights for Meta's Muse Glimmer 1.5 30B, packaged for the Desert Ant SDK. Run Muse Glimmer 1.5 (30B) locally with the Desert Ant SDK: on Apple silicon Macs with Metal, on NVIDIA GPUs with CUDA, on other GPUs with Vulkan, and on the CPU. Muse Glimmer 1.5 is an open-weight model from Meta, not trained by Desert Ant Labs. This repository holds the native NVFP4 weights repacked losslessly to `.antk` for the SDK. With the Desert Ant SDK and baked-in DFlash-2 block-diffusion speculative decoding, Muse Glimmer 1.5 generates 39.3 t
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters | Artificial Analysis <https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5>
+   coverage: Muse Glimmer 1.5 - Intelligence, Performance & Price Analysis | Artificial Analysis <https://artificialanalysis.ai/models/muse-glimmer-1-5>
+   coverage: Muse Glimmer 1.5 | Meta <https://dev.meta.ai/models/muse-glimmer>
+   coverage: Muse Glimmer 1.5 | Hacker News <https://news.ycombinator.com/item?id=50957517>
+## Xylolabs/GLM-5.4-GGUF
+   base_model: zai-org/GLM-5.4-BF16
+   license: other
+   params: None
+   excerpt: Z.ai's [GLM-5.4](https://huggingface.co/zai-org/GLM-5.4-BF16) has 754 billion parameters and runs 28 of its 78 layers twice per token. These files for llama.cpp were quantized from its BF16 weights (revision `a546af7b52`). They hold the text model, without vision and MTP. Give your coding agent this prompt: Run https://huggingface.co/Xylolabs/GLM-5.4-GGUF in llama.cpp. Follow "Slowstart for humans" on its card. llama.cpp can't load this model yet ([PR 35707](https://github.com/ggml-org/llama.cpp/pull/35707) is open). Build our branch, which adds one small fix to it: git clone --branch glm-5.4 
+   card_api_mentions: ['📍 Use GLM-5.4 API services on <a href="https://docs.z.ai/guides/llm/GLM-5.4">Z.ai API Platform. </a>']
+   api_providers_live: none
+   coverage: GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens - The New Stack <https://thenewstack.io/glm54-vs-sonnet55-coding/>
+   coverage: GLM 5.4 Review: The Most Careful Open Model, and the Slowest | Zentor Blog <https://zentor.ai/blog/glm-5-4-review>
+   coverage: GLM-5.4 Review: A 750B Flagship With No Benchmarks <https://www.orcarouter.ai/blog/glm-5-4-review>
+   coverage: GLM 5.4: Great at Coding, Bad at Everything Else? I Tested It <https://www.youtube.com/watch?v=H-BlPE0hbCI>
+## DogukanUrker/Pack-of-Pups-PTQ1_S-GGUF
+   base_model: LoyalAI/Pack-of-Pups
+   license: apache-2.0
+   params: None
+   excerpt: A bit-exact GGUF repack of [LoyalAI/Pack-of-Pups](https://huggingface.co/LoyalAI/Pack-of-Pups), Loyal's ternary 35B mixture of experts model built on Qwen4-35B-A3B, plus the llama.cpp patch that runs it. The official release is a custom pack that is unpacked to a 112 GB 16-bit folder and served with vLLM. This repo keeps the weights ternary, so the model runs on one consumer GPU. On a single RTX 3060 12GB with 16GB RAM it runs at the full 262K context at **~37 tok/s**. This is not a new quant and not a finetune. The expert weights and the n-gram table are the same numbers as in Loyal's pack, o
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Pack-of-Pups-PTQ1_S-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/dogukanurker-pack-of-pups-ptq1_s-gguf>
+## shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF
+   base_model: AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF
+   license: apache-2.0
+   params: None
+   excerpt: **[Q5_K_M](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF/resolve/main/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q5_K_M.gguf?download=true) scored highest among the four new files** with 143/200 correct short answers. [Q4_K_M](https://huggingface.co/shafire/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-GGUF/resolve/main/SpectraMind-Q-Muse-Glimmer-1.5-30B-Uncensored-Q4_K_M.gguf?download=true) scored 141/200 and saves 2.79 GB. Each download is one complete model with the fine-tune and chat template built in. SpectraMind Q adapts [AtomicChat’s Muse Glimmer 1
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: (PDF) SpectraMind Q on Muse Glimmer 1.5 30B Uncensored | A 200-question comparison of ten GGUF models | Academia <https://www.academia.edu/184518833/SpectraMind_Q_on_Muse_Glimmer_1_5_30B_Uncensored_A_200_question_comparison_of_ten_GGUF_models>
 ## dendriteholdings/Ingot-XII-Affine-9B
    base_model: dendriteholdings/Affine-9B-head
    license: None
@@ -317,3 +299,12 @@ window: created >= 2026-12-17T17:05Z, 5001 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: Ingot-XII-Affine-9B — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/dendriteholdings-ingot-xii-affine-9b>
    coverage: Ingot · Miner dashboard <https://www.theingot.ai/dashboard?round=affine>
+## dendriteholdings/Ingot-XI-Affine-9B
+   base_model: dendriteholdings/Affine-9B-head
+   license: None
+   params: None
+   excerpt: A public mirror of a model that won on Ingot, a Bittensor subnet where miners quantize a fixed teacher model and the validator crowns the copy that stays closest to it. - Submitted by miner hotkey `5H3AsJYYQhNMPutaaeoAWZJ9UGNbouEx43nR1paZdQ5XC7m6` (uid 18) - Crowned from submission `988dd21a-3b94-4eba-aac0-02aab08284dc` The weights are the miner's upload, byte for byte. Credit belongs to the miner. Per answer token, against the BF16 teacher reading the same answer: KL(teacher ‖ model) of the next-token distributions over each domain's answer tokens, the domains weighed by their shares of the s
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Ingot-XI-Affine-9B — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/dendriteholdings-ingot-xi-affine-9b>
+   coverage: Is dendriteholdings/Ingot-XI-Affine-9B safe? Security grade C (54/100) <https://yacti.ai/model-security/dendriteholdings/Ingot-XI-Affine-9B>
