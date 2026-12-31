@@ -1,81 +1,77 @@
 ===== V2EX HOT =====
-1. [生活] 小孩和谁姓的问题  (238 replies)
-    最近和女朋友聊到结婚后的小孩问题。  她家里那边坚持的是：如果生一个就随爸爸姓，如果生两个，就老大随爸爸姓，老二随妈妈姓。  我父母大部分同意。生一个是 ok 的。如果生两个（两儿子 or 两女儿）的情况，老二可以随妈妈姓。但是如果一儿一女的情况，儿子必须随爸爸姓。  女朋友那边好像有些芥蒂，说只能按顺序来，说如果儿子就要随爸爸姓，就有“重男轻女”的嫌疑。  可是我觉得“重男轻女”是在养育上有差别才算。我是绝对不会区别对待儿子和女儿。  如果真出现了老大女儿和爸爸姓，老二儿子和妈妈姓，那也太奇怪太小众了，以后会有很大的误会和解释成本。
-    https://www.v2ex.com/t/1268790
-2. [职场话题] 分享点好消息：要涨工资了！  (153 replies)
-    最近在 v 站刷到太多负面情绪的帖子了，都是裁员、失业、焦虑，所以分享点个人的好消息：本人马上要涨工资了！  其实前几天就收到邮件要调薪，本来以为我没机会，因为今年年初我已经涨过一次了，那次是针对我个人的，只有 10%不到。这次调薪是普涨，大部分人都有份，幅度会更大。没想到今天老板说我也在涨薪名单里，真是意外之喜。先来 v 站分享一下 ヾ(＾ ∇ ＾)、
-    https://www.v2ex.com/t/1268757
-3. [生活] 有孩子的家庭，今年冬天你们家仔生病了吗  (147 replies)
-    孩子不到三岁，因为今年上了小小班，幼儿园里交叉感染特别严重，之前基本不去医院的，下半年光发烧就三次。这不最近又来了一次，算上今天已经烧了第五天了，说说经历： 周五晚上睡觉之前情绪不太好，根据经验拿出了耳温枪，果然中招了，晚上烧到 38.5 以上直接上美林 周六下午就带着去查血了，提示 C 反应蛋白高，预测细菌感染，回家用药阿奇霉素 周六周天 这两天基本上靠美林熬过来的 周一咳嗽加重，因为怕影响到肺部 遂去医院要求拍片，果不其然轻微肺炎，建议住院，因为考虑到现在生病的太多害怕交叉感染，遂要求把针开出来自行去门诊打 周一周二 打了两天针，其实还是阿
-    https://www.v2ex.com/t/1268656
-4. [iPhone] 老婆的 iphone15 pro max 512 只剩下 10g 了  (140 replies)
-    老婆的 iphone15 pro max 512 只剩下 10g 了，想删点东西，又怕删除，各位老哥们，有什么好的工具吗？ 爱思助手 整机备份 提示要 14 个小时， orz...
-    https://www.v2ex.com/t/1268677
-5. [问与答] 小米 YU7，理想 i6，mode Y，最低配三款车怎么选？  (103 replies)
-    嗯，美系油车开了 11 年多了，实在撑不住了。  后期经历了发动机漏油，水壶漏，皮带凸轮轴更换，等都换过了，那种机脚老化我都懒得修了。  关键今冬又开始漏油了，开去修理厂维修师傅直接说不建议修了，因为不止发动机漏变速箱也漏，要大修且维修成本大于残值，建议我常备一瓶机油开开算了，半年保养一次。一年用车成本蛮高的，油费 8K+  好在 12 月底年审过了，打算再坚持一年算了。本来打算年审过不了年底最后几天置换个卡罗拉双擎算了，油耗也低，后期成本也不高，关键 10w 就搞定了，但是时间来不及了，现在看到 27 年置换油车政策已经没了，那基本上明年还
-    https://www.v2ex.com/t/1268725
-6. [职场话题] 一年一度，私企老登的服从性测试，公司群里的信息  (71 replies)
-    所有人 [跨年欢聚学习邀约] 各位同事：           岁末收官，聚力迎新。诚邀办公室全体成员及管理层，于 2026 年 12 月 31 日（周四）晚上 20:00，齐聚会议室共同观看跨年演讲。 一场年末思想盛宴，搭配零食饮品，在松弛的氛围里一起学习、互通想法，告别过往，奔赴新一年。 期待大家准时到场，共度这场有收获、有温度的跨年时光                    去年哥们提前溜了，跑去人挤人的地方跨了个年，虽说不咋地，也比这强 员工福利越来越穷酸不说，你还支配上了。。
-    https://www.v2ex.com/t/1268651
-7. [问与答] 2027 电摩求推荐  (63 replies)
-    坐标长沙，两年前提问后买了台铃菲畅电自，冬天基本 20 公里左右就要充电，打算换电摩，预算 6K 左右，求大佬们推荐性价比高一些的。 1、来回通勤 40km，单程 20KM，公司免费充电，如果天气好我想骑着通勤。 2、昨天去门店看了九号的 M3 95C 闪骑，实体门店说带闪骑的车铅酸都带不动，退 900 然后换 4000 元的锂电池，一起下来要 1 万多，是不是所有品牌电摩基本都是这样，感觉成本太高，怕过一两年又要换。 3、是否必须要考驾照和上牌？没有上牌是否会有风险？ 4、上牌后路过红绿灯是否会电子抓拍罚钱？因为长沙禁摩托车，如果电摩还罚钱的话
-    https://www.v2ex.com/t/1268639
-8. [OpenAI] 平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多  (61 replies)
-    你们平常用 codex 的时候会开启梯子的 tun 模式吗？  担心 ChatGPT 封号，所以我每次都是用 tun 模式，但我发现用 tun 模式问题很大，网络时不时会连接不上，微信有时候也会加载不出图片、发不出消息（即使我在全局扩展脚本中已经把相关的域名设置为直连），改成系统代理模式就完全正常。  最关键是即使开了 tun 模式，codex 也经常出现“正在重新连接”的情况，我以为是被降智了，测了一下，又没被降智。
-    https://www.v2ex.com/t/1268683
-9. [问与答] 北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？]  (58 replies)
-    讲个故事吧。  我呢，前前后后北漂了差不多十年，中间也离开过几年。2023 年，随着家庭发生了一些变故，我选择离开北京，回到了东北老家，一个五线小城市。  回去之后开了个洗车场，有车、有房、有存款。日子过得倒也挺舒服，没有那么大的生活压力，也不用每天为了生计奔波。按照正常的生活轨迹，我想我可能这辈子也就这样了。  直到 2025 年，发生了一件让我至今想起来都后怕的事情。 一、那场大雪，让我决定离开东北 当时我家娃娃一岁半，刚刚学会走路。因为我的一时大意，我去阳台抽完烟，随手把烟盒放在了沙发上。我甚至到现在都记得，那盒烟是细荷花。孩子自己
-    https://www.v2ex.com/t/1268742
-10. [生活] 新时代乞丐  (58 replies)
-    OP 每天开车上班都遇到的奇葩事,不吐不快.  ``` 一个大十字路口,总有一排违停车把右转车道堵住,很多车本来不用等红绿灯,可以直接右转的,被这些违停车堵住,要跟在直行车后面等一个甚至两个红绿灯.贼恶心. ```  打过122举报,并没有什么卵用,甚至有一辆车每天都能看见.  我给这种行为起了个名:*新时代乞丐*.  **通过牺牲每一个路人/车的微小利益(不就多等一两个红绿灯嘛),来换取他自己的便利(省停车费).**  以前路边乞讨的**乞丐**也是一样,每个人给你一点钱,换你一日生计.
-    https://www.v2ex.com/t/1268635
+1. [生活] 应该怎么样和低认知父母相处？  (196 replies)
+    目前经济未独立，当前大环境下感觉要想取得经济独立还不知道要多久。  父母认知很低，信中医，信玄学，信奉人情世故的同时还没从里面获得任何好处，世界观就是标准的基本盘世界观，拒绝新事物的同时还容易被人拿新瓶装旧酒忽悠。 （总之就是各种你们能想到的 debuff）  这种情况下要怎么样和他们相处。  在自己有认知有想法的前提下要怎么样实现自己的人生目标？
+    https://www.v2ex.com/t/1268918
+2. [分享创造] 什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]  (153 replies)
+    9 月发过一次（ https://www.v2ex.com/t/1239997 ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看：  - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：https://smzdk.top/daily-brief?utm_source=v2ex&utm_medium=post&utm_campaign=v2_update - 跨天事件时间线（把连续几天的热点串起来看新进展）：https://smzdk.top/daily-
+    https://www.v2ex.com/t/1268921
+3. [职场话题] 尼玛 地铁上有人看 H 片......  (132 replies)
+    就在一个普通下班时间，首发站地铁。  等车的时候我注意到一个男子，40 来岁，身材中等，个子不高，带着一副金属边框的眼镜，面带口罩。大体上没什么惹人注目的。  让我注意到的原因是他 横屏拿着手机，明明应该排队等车，他却在后面游走，横屏看着手机，神色左顾右盼。  我看向他的时候，他还和我对视，我赶紧移开视，我也没想那么多，车来了我就上车了。  首发站人不多，都有座位，他就坐在了我左边，我刚要掏出手机玩会，往左一看，都是肉体碰撞的画面。   吓得我从坐上位弹射起来，赶紧离开了这个车厢，同时我还感觉到一阵恶心。   说实话我平时偶尔
+    https://www.v2ex.com/t/1268951
+4. [硬件] 大家都用的什么键盘？  (122 replies)
+    年底了，想换个键盘。我先来，ikbc 红轴
+    https://www.v2ex.com/t/1268935
+5. [生活] 家人不幸在电信营业厅内滑倒摔伤住院，要求电信赔偿终身免费 2000 兆宽带过分吧。  (117 replies)
+    前几天，我家人打算买手机，在当地的电信大楼看手机，（一楼是当地最大的自有营业厅，楼上是政企部门），当时他因为地上有水，地滑，在电信营业厅内不慎滑倒造成多处骨折，因为他年龄比较大，快 50 多岁了，多次手术加上后续治疗住院大概要花 6-10 万左右。我打算去和店里的店长协商赔偿方案，我要求电信营业厅的店长或者客服经理给我的电信五元无忧卡加一条永久免费的 2000 兆宽带加上 fttr，终身减免电信的 fttr 的宽带费用，请问这样子不过分吧。
+    https://www.v2ex.com/t/1268960
+6. [Claude] 收了几天 claude 解封号了，揭秘下收这个是做什么  (115 replies)
+    已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。  先说答案，给国内大厂跑蒸馏。   由于目前 claude 的额度翻倍 一月四号结束，现在 max 5h 能出 300$额度，ultra 7d 能出 4000 刀额度，按照 3 元一刀算那就是一万二，所以我都是升级 ultra，跑一个 7d 就回本并且血赚。  翻倍活动结束后额度砍半。   还有就是为什么要收解封号   新号跑蒸馏基本上 5h 刷一半就会封或者跳 kyc，封过的解封了的号权重很高，目前我遇到的顶多是把我踢下线（凭证失
+    https://www.v2ex.com/t/1268945
+7. [剧集] 有人看剧版哈利波特吗？  (91 replies)
+    我是影版和原著迷，都看过几遍。但是剧版切片一出来，我对这个选角难以忍受。我的审美不允许。 朋友们觉得值得看吗？这事不能在小红书讨论，要被喷惨。
+    https://www.v2ex.com/t/1268929
+8. [职场话题] 2026 最后一天了，给 2027 的自己定个目标吧  (89 replies)
+    明天元旦了，估计大家也不会逛 V2 了，趁着今天上班摸鱼的时间，想想后面的路怎么走  愿 2027 年的你，依然有探索世界的好奇，有重新开始的勇气，也有享受平凡生活的能力。  **2026，落笔无悔。** *2027，执笔从容。*
+    https://www.v2ex.com/t/1268957
+9. [生活] 观“小孩和谁姓的问题”有感  (83 replies)
+    刚爬完“小孩和谁姓的问题”的跟帖，想说说我跟我老婆遇到的那点破事      男方(我)：老家河南信阳农村，父亲外出建筑工，母亲在家务农，家里兄弟 3 个都已婚，我老三   女方：老家杭州千岛湖镇上，父亲自营牙医门诊刚退休，母亲在家做饭，家里姐妹 2 个，她老大，家境比我家好很多      之前怀孕时，女方母亲跟我商量说：孩子随女方姓，奶粉钱他们出，孩子他们照顾，我不同意作罢。2020 年有一女儿，女方父亲执意给孩子学名中加上女方的姓，本着尊重对方的意思就起了三个字的学名，第一个字是我的姓，第二个字是女方的姓，然后喊我妈来杭州帮衬照顾孩子。  
+    https://www.v2ex.com/t/1268996
+10. [情感问题] 怎么追一个刚失恋的女生 or 能去追吗？  (76 replies)
+    本人 30 岁，目前在上海工作，传统行业后端，工资不算高。平时比较宅，周末没什么特别的爱好，通常就是在家打游戏。 今年 6 月，我因为一场线下小麻将认识了一个女生。她 26 岁，来自中原地区，我是云贵川的。 刚开始认识她的时候，我没有追她的想法，就是觉得多了一个麻将搭子。后来我们周末经常一起打麻将，基本上都是我主动约她，但只要有时间，她一般都会出来。 认识一个多月的时候，有次我们打线上麻将，开了群语音。我听到她旁边有男生的声音，才知道她当时有对象。 [我是什么时候开始对她有想法的] 有一次偶然闻到她身上的香味，觉得挺好闻的。从那以后，我才开始慢
+    https://www.v2ex.com/t/1269072
 
 ===== XUEQIU HOT STOCKS (opencli; rebang.vip topics as fallback) =====
-1 英伟达 NVDA -2.36% @ 136.81 热度：8860  [RISING 5680→8860 since 2026-12-30]  https://xueqiu.com/S/NVDA
-2 Anthropic ANT 1.00% @ 151.845 热度：6687  https://xueqiu.com/S/ANT
-3 SpaceX SPCX -3.20% @ 149.562 热度：4760  [RISING 3144→4760 since 2026-12-30]  https://xueqiu.com/S/SPCX
-4 Palo Alto网络 PANW 4.48% @ 530.4648 热度：3079  [NEW]  https://xueqiu.com/S/PANW
-5 Moderna MRNA 2.39% @ 256.991 热度：2576  https://xueqiu.com/S/MRNA
-6 MINIMAX-W 00100 -16.01% @ 191 热度：2419  [RISING 530→2419 since 2026-12-27]  https://xueqiu.com/S/00100
-7 闪迪 SNDK -0.70% @ 85.91 热度：2209  https://xueqiu.com/S/SNDK
-8 宇信科技 SZ300674 10.65% @ 22.85 热度：1797  [RISING 648→1797 since 2026-12-28]  https://xueqiu.com/S/SZ300674
+1 Anthropic ANT -6.74% @ 143.04 热度：10100  [RISING 6687→10100 since 2026-12-31]  https://xueqiu.com/S/ANT
+2 英伟达 NVDA -1.36% @ 134.805 热度：6253  https://xueqiu.com/S/NVDA
+3 山鹰国际 SH600567 -10.53% @ 0.34 热度：2857  [NEW]  https://xueqiu.com/S/SH600567
+4 美光科技 MU -2.29% @ 682.2 热度：2793  https://xueqiu.com/S/MU
+5 紫金矿业 SH601899 8.90% @ 27.05 热度：2142  [NEW]  https://xueqiu.com/S/SH601899
+6 万科A SZ000002 -2.94% @ 2.31 热度：1779  https://xueqiu.com/S/SZ000002
+7 阿里巴巴 BABA 0.12% @ 81.675 热度：1492  https://xueqiu.com/S/BABA
+8 深信服 SZ300454 15.66% @ 205.99 热度：1419  https://xueqiu.com/S/SZ300454
 
 ===== HF TEXT-GEN NEW 7D (downloads desc, likes desc; re-uploads and quants folded) =====
-window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
-1. Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF | downloads 253743 | likes 211 | created 2026-12-27 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
-   also: OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF | downloads 46597 | likes 4 | created 2026-12-24 | https://huggingface.co/OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF | FLAG possibly inflated downloads (very few likes) | repackages unsloth/Muse-Glimmer-1.5-30B-GGUF
-2. pengsonal/DeepSeek-V4-All-Devices-GGUF | downloads 170680 | likes 214 | created 2026-12-24 | https://huggingface.co/pengsonal/DeepSeek-V4-All-Devices-GGUF
-3. AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA | downloads 98106 | likes 51 | created 2026-12-24 | https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA
-4. Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF | downloads 76656 | likes 9 | created 2026-12-28 | https://huggingface.co/Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
-5. orcarouter/Hy4.1-flash-abliterated-GGUF | downloads 74825 | likes 20 | created 2026-12-24 | https://huggingface.co/orcarouter/Hy4.1-flash-abliterated-GGUF
-   also: AtomicChat/Hy4.1-flash-Uncensored-GGUF | downloads 52073 | likes 52 | created 2026-12-25 | https://huggingface.co/AtomicChat/Hy4.1-flash-Uncensored-GGUF | repackages tencent/Hy4.1-flash
-   also: AtomicChat/Hy4.1-flash-GGUF | downloads 22919 | likes 32 | created 2026-12-24 | https://huggingface.co/AtomicChat/Hy4.1-flash-GGUF | repackages tencent/Hy4.1-flash
+window: created >= 2026-12-24T17:05Z, 4824 models; top 25 distinct families, quants/re-uploads of a listed model shown as 'also:' under it
+1. Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF | downloads 253743 | likes 272 | created 2026-12-27 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
+   also: OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF | downloads 46597 | likes 6 | created 2026-12-24 | https://huggingface.co/OS-Software/Muse-Glimmer-1.5-30B-Uncensored-Heretic-GGUF | FLAG possibly inflated downloads (very few likes) | repackages unsloth/Muse-Glimmer-1.5-30B-GGUF
+2. Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF | downloads 76656 | likes 12 | created 2026-12-28 | https://huggingface.co/Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
+3. Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF | downloads 64931 | likes 4 | created 2026-12-25 | https://huggingface.co/Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
+4. AtomicChat/Hy4.1-flash-Uncensored-GGUF | downloads 52073 | likes 53 | created 2026-12-25 | https://huggingface.co/AtomicChat/Hy4.1-flash-Uncensored-GGUF
+   also: AtomicChat/Hy4.1-flash-GGUF | downloads 22919 | likes 34 | created 2026-12-24 | https://huggingface.co/AtomicChat/Hy4.1-flash-GGUF | repackages tencent/Hy4.1-flash
    also: MouseWurX/Wicked-Hy4.1-Flash-220B-A12B-GGUF | downloads 22760 | likes 1 | created 2026-12-26 | https://huggingface.co/MouseWurX/Wicked-Hy4.1-Flash-220B-A12B-GGUF | FLAG possibly inflated downloads (very few likes) | repackages tencent/Hy4.1-flash
-6. Xylolabs/GLM-5.4-GGUF | downloads 70230 | likes 3 | created 2026-12-24 | https://huggingface.co/Xylolabs/GLM-5.4-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: AtomicChat/GLM-5.4-GSQ-RCO-GGUF | downloads 14551 | likes 32 | created 2026-12-23 | https://huggingface.co/AtomicChat/GLM-5.4-GSQ-RCO-GGUF | repackages zai-org/GLM-5.4-BF16
-7. Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF | downloads 64931 | likes 3 | created 2026-12-25 | https://huggingface.co/Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF | FLAG possibly inflated downloads (very few likes)
-8. LoyalAI/Loyal-Puli-1.5-30B-GGUF | downloads 52682 | likes 27 | created 2026-12-24 | https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B-GGUF
-9. MABA-Studios-AI/Affan-AI-Engine-4 | downloads 40199 | likes 1 | created 2026-12-29 | https://huggingface.co/MABA-Studios-AI/Affan-AI-Engine-4 | FLAG possibly inflated downloads (very few likes)
-10. dschauhan08/Nanbeige4.3-3B-ACOER-GGUF | downloads 37867 | likes 1 | created 2026-12-26 | https://huggingface.co/dschauhan08/Nanbeige4.3-3B-ACOER-GGUF | FLAG possibly inflated downloads (very few likes)
-11. feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel | downloads 34605 | likes 9 | created 2026-12-25 | https://huggingface.co/feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel
-12. MouseWurX/Wicked-Dory2.0-4B-GGUF | downloads 31827 | likes 1 | created 2026-12-26 | https://huggingface.co/MouseWurX/Wicked-Dory2.0-4B-GGUF | FLAG possibly inflated downloads (very few likes)
-13. shafire/SpectraMind-Q-ZChip-GGUF | downloads 31100 | likes 1 | created 2026-12-27 | https://huggingface.co/shafire/SpectraMind-Q-ZChip-GGUF | FLAG possibly inflated downloads (very few likes)
-14. FENGXING67456/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | downloads 30935 | likes 0 | created 2026-12-24 | https://huggingface.co/FENGXING67456/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF | FLAG possibly inflated downloads (very few likes)
-   also: mhndayesh/Qwen4-35B-A3B-OctaQuanta-GGUF | downloads 25065 | likes 5 | created 2026-12-25 | https://huggingface.co/mhndayesh/Qwen4-35B-A3B-OctaQuanta-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-   also: executionakata/Qwen4-35B-A3B-JA-SelfCleanV2-u65-GGUF | downloads 15798 | likes 0 | created 2026-12-24 | https://huggingface.co/executionakata/Qwen4-35B-A3B-JA-SelfCleanV2-u65-GGUF | FLAG possibly inflated downloads (very few likes) | repackages Qwen/Qwen4-35B-A3B
-15. Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF | downloads 30312 | likes 17 | created 2026-12-27 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF
-16. realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF | downloads 24451 | likes 4 | created 2026-12-25 | https://huggingface.co/realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF | FLAG possibly inflated downloads (very few likes)
-17. Baekpica/GLM-5.4-VQ-GGUF | downloads 21725 | likes 4 | created 2026-12-24 | https://huggingface.co/Baekpica/GLM-5.4-VQ-GGUF | FLAG possibly inflated downloads (very few likes)
-18. StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf | downloads 20351 | likes 2 | created 2026-12-25 | https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf | FLAG possibly inflated downloads (very few likes)
+5. MABA-Studios-AI/Affan-AI-Engine-4 | downloads 40199 | likes 5 | created 2026-12-29 | https://huggingface.co/MABA-Studios-AI/Affan-AI-Engine-4 | FLAG possibly inflated downloads (very few likes)
+6. dschauhan08/Nanbeige4.3-3B-ACOER-GGUF | downloads 37867 | likes 3 | created 2026-12-26 | https://huggingface.co/dschauhan08/Nanbeige4.3-3B-ACOER-GGUF | FLAG possibly inflated downloads (very few likes)
+7. feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel | downloads 34605 | likes 10 | created 2026-12-25 | https://huggingface.co/feng-ai-1022/Qwen4-35B-A3B-Uncensored-Abliterated-NSFW-Novel
+8. MouseWurX/Wicked-Dory2.0-4B-GGUF | downloads 31827 | likes 2 | created 2026-12-26 | https://huggingface.co/MouseWurX/Wicked-Dory2.0-4B-GGUF | FLAG possibly inflated downloads (very few likes)
+9. shafire/SpectraMind-Q-ZChip-GGUF | downloads 31100 | likes 2 | created 2026-12-27 | https://huggingface.co/shafire/SpectraMind-Q-ZChip-GGUF | FLAG possibly inflated downloads (very few likes)
+10. Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF | downloads 30312 | likes 18 | created 2026-12-27 | https://huggingface.co/Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF
+11. mhndayesh/Qwen4-35B-A3B-OctaQuanta-GGUF | downloads 25065 | likes 6 | created 2026-12-25 | https://huggingface.co/mhndayesh/Qwen4-35B-A3B-OctaQuanta-GGUF
+12. realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF | downloads 24451 | likes 5 | created 2026-12-25 | https://huggingface.co/realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF
+13. StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf | downloads 20351 | likes 3 | created 2026-12-25 | https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf | FLAG possibly inflated downloads (very few likes)
    also: StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf | downloads 15686 | likes 1 | created 2026-12-25 | https://huggingface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-roleplay-ja-abliterated-gguf | FLAG possibly inflated downloads (very few likes) | repackages third-intelligence/edama-petit-0.1-31b-a3b
-19. shurenberg23/Neutrino-2-GGUF | downloads 19533 | likes 21 | created 2026-12-25 | https://huggingface.co/shurenberg23/Neutrino-2-GGUF
+14. shurenberg23/Neutrino-2-GGUF | downloads 19533 | likes 27 | created 2026-12-25 | https://huggingface.co/shurenberg23/Neutrino-2-GGUF
    also: paulccg/Neutrino-2-GGUF | downloads 15530 | likes 3 | created 2026-12-25 | https://huggingface.co/paulccg/Neutrino-2-GGUF | FLAG possibly inflated downloads (very few likes) | repackages FermionResearch/Neutrino-2
-20. Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF | downloads 19098 | likes 16 | created 2026-12-23 | https://huggingface.co/Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF
-21. shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF | downloads 17604 | likes 29 | created 2026-12-26 | https://huggingface.co/shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF
-22. mudler/Agent-Venus-125BA6B-APEX-GGUF | downloads 17149 | likes 2 | created 2026-12-26 | https://huggingface.co/mudler/Agent-Venus-125BA6B-APEX-GGUF | FLAG possibly inflated downloads (very few likes)
-23. FP8Enjoyer/Agent-Venus-35B-A3B-Basalt | downloads 16637 | likes 4 | created 2026-12-27 | https://huggingface.co/FP8Enjoyer/Agent-Venus-35B-A3B-Basalt
-24. executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GGUF | downloads 14691 | likes 0 | created 2026-12-24 | https://huggingface.co/executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GGUF | FLAG possibly inflated downloads (very few likes)
-25. olnnn/NemoChonk-Nano-95B-EMEANS | downloads 14086 | likes 0 | created 2026-12-27 | https://huggingface.co/olnnn/NemoChonk-Nano-95B-EMEANS | FLAG possibly inflated downloads (very few likes)
+15. shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF | downloads 17604 | likes 31 | created 2026-12-26 | https://huggingface.co/shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF
+16. mudler/Agent-Venus-125BA6B-APEX-GGUF | downloads 17149 | likes 2 | created 2026-12-26 | https://huggingface.co/mudler/Agent-Venus-125BA6B-APEX-GGUF | FLAG possibly inflated downloads (very few likes)
+17. FP8Enjoyer/Agent-Venus-35B-A3B-Basalt | downloads 16637 | likes 4 | created 2026-12-27 | https://huggingface.co/FP8Enjoyer/Agent-Venus-35B-A3B-Basalt
+18. olnnn/NemoChonk-Nano-95B-EMEANS | downloads 14086 | likes 0 | created 2026-12-27 | https://huggingface.co/olnnn/NemoChonk-Nano-95B-EMEANS | FLAG possibly inflated downloads (very few likes)
+19. dendriteholdings/Ingot-VII-35B | downloads 13804 | likes 0 | created 2026-12-25 | https://huggingface.co/dendriteholdings/Ingot-VII-35B | FLAG possibly inflated downloads (very few likes)
+20. Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | downloads 13695 | likes 1 | created 2026-12-27 | https://huggingface.co/Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF | FLAG possibly inflated downloads (very few likes)
+21. dendriteholdings/Ingot-XV-Affine-9B | downloads 11474 | likes 0 | created 2026-12-26 | https://huggingface.co/dendriteholdings/Ingot-XV-Affine-9B | FLAG possibly inflated downloads (very few likes)
+22. GMAX-MINI/gmax-mini-2b | downloads 11184 | likes 0 | created 2026-12-26 | https://huggingface.co/GMAX-MINI/gmax-mini-2b | FLAG possibly inflated downloads (very few likes)
+23. Aisaieve/RP-MoE-Pruned-ZH-GGUF | downloads 11141 | likes 7 | created 2026-12-27 | https://huggingface.co/Aisaieve/RP-MoE-Pruned-ZH-GGUF
+24. executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GSQ-RCO-GGUF | downloads 11072 | likes 0 | created 2026-12-25 | https://huggingface.co/executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GSQ-RCO-GGUF | FLAG possibly inflated downloads (very few likes)
+25. dendriteholdings/Ingot-VIII-35B | downloads 10582 | likes 0 | created 2026-12-25 | https://huggingface.co/dendriteholdings/Ingot-VIII-35B | FLAG possibly inflated downloads (very few likes)
 
 --- details (top 25 families, first row of each) ---
 ## Kujirachan/Muse-Glimmer-1.5-30B-CHiPS-Abliterated-V2-GGUF
@@ -86,25 +82,8 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    card_api_mentions: ['We ran [gne eval](https://github.com/balaena01/gguf-neuron-explorer) through its Python API with [llama.cpp 96585a55b](https://github.com/ggml-org/llama.cpp/commit/96585a55b40f7262bffabb0093e13ed3de24']
    api_providers_live: none
    coverage: Muse-Glimmer V2 Runs in 9.94 GB GPU With Refusals Removed <https://alphasignal.ai/model/kujirachan-s-muse-glimmer-v2-cuts-refusal-removal-quality-loss-by-73>
+   coverage: CHiPS Edit Muse Glimmer 1.5 Drops Refusals, Keeps 13 Tensors <https://alphasignal.ai/model/chips-edit-strips-muse-glimmer-1-5-s-refusals-by-changing-just-13-tensors>
    coverage: How Far Were the Side Effects of Uncensoring Suppressed—How to Read Muse Glimmer 1.5 CHiPS V2 | AI PC Lab <https://aipclab.com/en/news-x-balaena01-430022>
-## pengsonal/DeepSeek-V4-All-Devices-GGUF
-   base_model: ['xtools-at/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic', 'xtools-at/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic', 'mradermacher/DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic-GGUF', 'mradermacher/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic-GGUF']
-   license: other
-   params: None
-   excerpt: Official and uncensored DeepSeek V4 and V4.1 models sorted by device. Match your RAM or VRAM, then click download. > **Note:** The 4B and 9B files are **Qwen3.5 distills** trained on DeepSeek V4 outputs, not the full model. Full V4-Flash (284B, 13B active) and V4.1-Flash (552B + 196B Engram) need 128 GB+ workstations or servers. Uncensored versions reduce refusals (not guaranteed zero). No R1 distills included. Rule of thumb: you need **file size + 1-2 GB free RAM/VRAM**. On 8 GB total RAM, 9B Q3_K_M (4.74 GB) is tight, so pick 4B Q4_K_M if it runs out of memory. Repo links open a file list; d
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: DeepSeek V4 GGUF en tu teléfono es un destilado Qwen3.5 - OneDigital <https://onedigital.mx/2026/12/24/deepseek-v4-gguf-telefono-destilado-qwen35/>
-   coverage: DeepSeek-V4-All-Devices — Abliterated Model Card <https://abliteratedmodels.org/deepseek-v4-all-devices/>
-   coverage: Is pengsonal/DeepSeek-V4-All-Devices-GGUF safe? Grade D (50/100) <https://yacti.ai/model-security/pengsonal/DeepSeek-V4-All-Devices-GGUF>
-## AtomicChat/Muse-Glimmer-1.5-30B-Hermes-Agent-LoRA
-   base_model: meta-models/Muse-Glimmer-1.5-30B
-   license: apache-2.0
-   params: None
-   excerpt: Atomic Chat trained Agent-LoRA v5 to help [Hermes Agent](https://github.com/NousResearch/hermes-agent) make focused code edits, recover from failed tests and finish once it has verified a fix. Choose the **standalone GGUF** for a one-file setup or the **separate adapter** if you already have the base model. With Hermes Agent, the **standalone v5 GGUF with gateway cancellation** used **19.49% fewer server output tokens** than the **Standard base without cancellation**. Across 24 attempts per setup, timeouts fell from **11 to 4** (63.6% fewer). Base produced **16 passing patches** and solved **9
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Muse Glimmer 1.5 Hermes Agent LoRA: Token Savings and Quality Trade-off - i10X News <https://i10x.ai/news/muse-glimmer-1-5-hermes-agent-lora-atomic-chat-token-savings-checked>
 ## Kujirachan/Hy4.1-flash-GSQ-RCO-CHiPS-Abliterated-GGUF
    base_model: ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF
    license: other
@@ -112,26 +91,6 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    excerpt: Kujirachan modified the [ISTA-DASLab GSQ-RCO builds](https://huggingface.co/ISTA-DASLab/Hy4.1-flash-GSQ-RCO-GGUF) of [Tencent Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash) with the same CHiPS edit used in the [earlier Hy4.1-flash release](https://huggingface.co/Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF). The edit aims to reduce refusals. The weights are baked in, so no runtime adapter is needed. **You need two files.** Download one backbone from the table and the shared `Hy4.1-flash-Engram-BF16.gguf` (126.72 GB). If you already have the BF16 Engram from ISTA-DASLab, reuse it wit
    card_api_mentions: []
    api_providers_live: none
-   coverage: Hy4.1-flash-CHiPS-Abliterated — Abliterated Model Card <https://abliteratedmodels.org/hy4.1-flash-chips-abliterated/>
-   coverage: Atomic Chat has modified a version of DeepSeek V4.1 Flash. What are the consequences for AI and for people? <https://doi.org/10.21428/36973002.e2b9d055>
-## orcarouter/Hy4.1-flash-abliterated-GGUF
-   base_model: tencent/Hy4.1-flash
-   license: other
-   params: None
-   excerpt: 
-   card_api_mentions: []
-   api_providers_live: none
-## Xylolabs/GLM-5.4-GGUF
-   base_model: zai-org/GLM-5.4-BF16
-   license: other
-   params: None
-   excerpt: [Model Zoo run guide](https://modelzoo.xylolabs.com/m/glm-5.4-gguf/) and [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) GGUF text-only weights of [zai-org/GLM-5.4-BF16](https://huggingface.co/zai-org/GLM-5.4-BF16) (`a546af7b525aac32187222e5fcff6a67ed960a08`) for llama.cpp, in four sizes from 183.8 to 427.6 GB. Give your coding agent this prompt: Run https://huggingface.co/Xylolabs/GLM-5.4-GGUF in llama.cpp. Follow "Slowstart for humans" on its card. Build the pinned GLM-5.4 branch below. git clone --branch glm-5.4 https://github.com/XylolabsInc/llama.cpp.git llama.cpp-glm cd llama
-   card_api_mentions: ['📍 Use GLM-5.4 API services on <a href="https://docs.z.ai/guides/llm/GLM-5.4">Z.ai API Platform. </a>']
-   api_providers_live: none
-   coverage: GLM-5.4 vs. Claude Sonnet 5.5: Similar results on small jobs, paid for in time and tokens - The New Stack <https://thenewstack.io/glm54-vs-sonnet55-coding/>
-   coverage: GLM-5.4 Review: A 750B Flagship With No Benchmarks <https://www.orcarouter.ai/blog/glm-5-4-review>
-   coverage: GLM-5.4 Hands-On: Six Coding Projects Reveal Its Strengths And Limits | SiAPI.ai <https://siapi.ai/discover/glm-5-4-loop-transformer-review>
-   coverage: GLM 5.4 Review: The Most Careful Open Model, and the Slowest | Zentor Blog <https://zentor.ai/blog/glm-5-4-review>
 ## Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF
    base_model: AngelSlim/Hy4.1-flash-GGUF
    license: other
@@ -142,16 +101,13 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    coverage: Hy4.1-flash-CHiPS-Abliterated — Abliterated Model Card <https://abliteratedmodels.org/hy4.1-flash-chips-abliterated/>
    coverage: Setup guides · wahloon.net <https://www.wahloon.net/guides>
    coverage: Is Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF safe? Grade D <https://yacti.ai/model-security/Kujirachan/Hy4.1-flash-CHiPS-Abliterated-GGUF>
-## LoyalAI/Loyal-Puli-1.5-30B-GGUF
-   base_model: LoyalAI/Loyal-Puli-1.5-30B
+## AtomicChat/Hy4.1-flash-Uncensored-GGUF
+   base_model: tencent/Hy4.1-flash
    license: other
    params: None
-   excerpt: GGUF files of [Loyal Puli 1.5](https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B), our ternary build of Meta's Muse Glimmer 1.5 30B, for llama.cpp and the apps built on it. They think before they answer and call tools through the built-in chat template. The TQ1_G file keeps Puli 1.5 in its packed ternary format, so it is 7.6 GB and matches the 16-bit weights more closely than Q8_0 does. It needs our llama.cpp patch, included here as `llama.cpp-puli-tq1g.patch`; stock llama.cpp can't read it. The other four files are ordinary GGUF types that run on any recent llama.cpp. Each file was measured a
+   excerpt: **Experimental · Use `no_think` for direct answers.** The edit did not reliably reduce refusals in the default Thinking mode (`high`). In our extended check, the model still refused **23 of 30 English prompts**. We’re working on improving this mode. Refusals are possible in both modes. [Atomic Chat](https://atomic.chat/?utm_source=huggingface&utm_medium=referral&utm_campaign=hf_hy4_1_flash_uncensored&utm_content=bullet_app) applied a rank-one refusal edit to our [text-only GGUF](https://huggingface.co/AtomicChat/Hy4.1-flash-GGUF/tree/b22a1aaad92116643b0030d05df921f334f6b49b) of [Tencent’s 220B
    card_api_mentions: []
    api_providers_live: none
-   coverage: Loyal Puli 1.5 Review: 30B Model in 6.9GB, License Catch | AI Core Updates <https://aicoreupdates.com/article/loyal-puli-1-5-review-30b-model-in-6-9gb-license-catch>
-   coverage: 12 of 27 tasks, 0 ternary weights: Puli 1.5 audited - DEV Community <https://dev.to/frankchu/12-of-27-tasks-0-ternary-weights-puli-15-audited-2n87>
-   coverage: Loyal AI Loyal Puli 1.5 (LoyalAI/Loyal-Puli-1.5-30B) booking test | Dasha <https://dasha.ai/blog/loyal-ai-loyal-puli-1-5-30b-voice-agent-test>
 ## MABA-Studios-AI/Affan-AI-Engine-4
    base_model: None
    license: apache-2.0
@@ -198,16 +154,6 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: (PDF) SpectraMind-Q ZChip Fit 3 <https://www.academia.edu/184978476/SpectraMind_Q_ZChip_Fit_3>
    coverage: SpectraMind-Q ZChip Fit 3 | PostPrint <https://postprint.net/sources/01a2b66d-5234-72a0-af17-05a3a1730247>
-## FENGXING67456/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF
-   base_model: Qwen/Qwen4-35B-A3B
-   license: apache-2.0
-   params: None
-   excerpt: **Fable 5's coding & debugging workflow distilled into a local 35B-A3B MoE — only 3B active parameters per token.** [All Collections](https://huggingface.co/banyohavlusu23/collections) · [Qwen4 Frontier Distills](https://huggingface.co/collections/banyohavlusu23/qwen4-35b-a3b-frontier-distills-6b1f26816175265f257bf82c) · [Coder Models](https://huggingface.co/collections/banyohavlusu23/coder-models-6b1f26847b76066ab7e6f5fa) · [Agents & Tool Callers](https://huggingface.co/collections/banyohavlusu23/agents-and-tool-callers-6b1f2686d5c4f52b0256b6cc) --- 1-epoch native BF16 LoRA fine-tune of [`Qwe
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: Qwen4-35B-A3B-Fable-5-Coding-Distilled halves output tokens: -11.5 pts on LiveBench, +10.1 on Terminal-Bench · Tenten AI <https://tentenai.com/en/blog/qwen4-35b-a3b-fable-5-coding-distilled-review>
-   coverage: Fifty training steps on "Fable 5" traces made Qwen4 obey prompt injections 5x more often <https://maslennikov.substack.com/p/fifty-training-steps-on-fable-5-traces>
-   coverage: Fable 5 Distilled Into Open-Weight Qwen4 Lands on Hugging Face <https://www.davidborish.com/post/fable-5-distilled-into-open-weight-qwen4-lands-on-hugging-face>
 ## Kujirachan/Muse-Glimmer-1.5-30B-GSQ-RCO-CHiPS-Abliterated-V2-GGUF
    base_model: ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF
    license: apache-2.0
@@ -217,6 +163,15 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    api_providers_live: none
    coverage: Muse-Glimmer V2 Runs in 9.94 GB GPU With Refusals Removed <https://alphasignal.ai/model/kujirachan-s-muse-glimmer-v2-cuts-refusal-removal-quality-loss-by-73>
    coverage: How Far Were the Side Effects of Uncensoring Suppressed—How to Read Muse Glimmer 1.5 CHiPS V2 | AI PC Lab <https://aipclab.com/en/news-x-balaena01-430022>
+## mhndayesh/Qwen4-35B-A3B-OctaQuanta-GGUF
+   base_model: Qwen/Qwen4-35B-A3B
+   license: apache-2.0
+   params: None
+   excerpt: ﻿--- license: apache-2.0 language: - en - zh base_model: Qwen/Qwen4-35B-A3B base_model_relation: quantized pipeline_tag: text-generation library_name: gguf tags: - octaquanta - odce8 - e8p12 - qtip - s4k - trellis-quantization - vector-quantization - gguf - llama-cpp - qwen - qwen4 - qwen4_moe - qwen4exp - moe - multilingual - quantized - 2-bit - 3-bit - 4-bit - rocm - cuda - experimental --- > **New ( 0.5.0):** Dense 30B **Muse-Glimmer-1.5-30B** GGUFs are also live in the [mhndayesh/octaquanta](https://huggingface.co/collections/mhndayesh/octaquanta) collection at [mhndayesh/Muse-Glimmer-1.5-
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: OctaQuanta v5 Puts Two Qwen4-35B-A3B Quants Ahead of Official FP8 on Perplexity at Half the Size: What the Release Claims, and the One-GPU Caveat Behind It // adriancollier.com <https://adriancollier.com/articles/octaquanta-v5-puts-two-qwen4-35b-a3b-quants-ahead-of-official-fp8-on-perplexity-at-half-the-size-what-the-release-claims-and-the-one-gpu-caveat-behind-it>
+   coverage: audits/t026_logs/README.md <https://github.com/mhndayesh/OctaQuanta/blob/main/audits/t026_logs/README.md>
 ## realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF
    base_model: meta-models/Muse-Glimmer-1.5-30B-assistant
    license: apache-2.0
@@ -225,17 +180,7 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    card_api_mentions: []
    api_providers_live: none
    coverage: Muse Glimmer 1.5 30B Review: GGUF Download, DFlash-2 & Bugs | ModelTin <https://modeltin.dev/guides/muse-glimmer-1-5-30b-field-report/>
-   coverage: lifeidle/muse-glimmer-1.5-30b-benchmarks <https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks>
-## Baekpica/GLM-5.4-VQ-GGUF
-   base_model: zai-org/GLM-5.4
-   license: other
-   params: None
-   excerpt: > [!WARNING] > **Experimental low-bit release.** The routed experts, which hold 97% of the weights, are stored at 1.5–1.6 bits > per weight, far below common 4-bit GGUF quants. You may see failures the source model rarely shows: reasoning > that loops or never reaches an answer, text that breaks mid-character (shown as `�`) or switches language > mid-word, and weaker answers in general. This is exploratory quantization research, not a drop-in replacement > for the source model. > > **The files can change.** This line of conversions is still being researched, so any file here may be > replaced 
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: GLM-5.4-VQ-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/baekpica-glm-5-4-vq-gguf>
-   coverage: GLM 5.4: Benchmarks, GGUF Sizes & VRAM | ModelDisect <https://modeldisect.com/models/glm-5-4/>
-   coverage: Add GLM-5.4 hVQ with SSD-backed experts <https://github.com/Baekpica/ds4-dfm-rs/pull/184>
+   coverage: Muse Glimmer 1.5 30B on a 24 GB GPU: 81% on MMLU-Pro, 1.77 Faster With DFlash-2, and When to Turn It Off - DEV Community <https://dev.to/aleksei_aleinikov/muse-glimmer-15-30b-on-a-24-gb-gpu-81-on-mmlu-pro-177x-faster-with-dflash-2-and-when-to-turn-jk8>
 ## StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf
    base_model: third-intelligence/edama-petit-0.1-31b-a3b
    license: other
@@ -244,7 +189,7 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    card_api_mentions: []
    api_providers_live: none
    coverage: StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf · Pirate Face <https://pirateface.co/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf>
-   coverage: Edama-Petit Uncensored v2 Drops Roleplay Refusals to Zero <https://alphasignal.ai/model/studio-yebisu-s-edama-petit-drops-to-zero-refusals-for-japanese-roleplay>
+   coverage: StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf - abliteration.org <https://abliteration.org/models/StudioYebisu-ship-it/edama-petit-0.1-31b-a3b-novel-ja-abliterated-gguf>
 ## shurenberg23/Neutrino-2-GGUF
    base_model: FermionResearch/Neutrino-2
    license: other
@@ -255,16 +200,6 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    coverage: Neutrino-2 tested: 4.8 GB on disk, 10.1 GiB on my RTX 5090 | TadadakCode <https://tadadakcode.com/posts/neutrino-2-4-8gb-reasoning-tested/>
    coverage: Neutrino-2 Fits a 26B Reasoning Model Into 4.8GB, but Early Users Say It Gets Stuck in Loops - Hardware Busters <https://hwbusters.com/news/neutrino-2-fits-a-26b-reasoning-model-into-4-8gb-but-early-users-say-it-gets-stuck-in-loops/>
    coverage: Neutrino-2: 26.4 Billion Parameters in 4.8 GB <https://www.igorslab.de/en/neutrino-2-26-4-billion-parameter-model-fits-4-8-gb/>
-## Kujirachan/NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF
-   base_model: nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF
-   license: other
-   params: None
-   excerpt: A modified GGUF release of [`nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF`](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) (base model: [`nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16`](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16)), with refusal behavior reduced via targeted **CHiPS** weight editing. > **Not an official NVIDIA release.** NVIDIA did not make or endorse these files. Use is governed by the [OpenMDW License Agreement, version 1.1](https://openmdw.ai/license/1-1/) ([`LICENSE`](LICENSE)). - **Single file across all inference loop counts (`K =
-   card_api_mentions: []
-   api_providers_live: none
-   coverage: NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/kujirachan-nvidia-nemotron-labs-dory2-0-4b-chips-abliterated-gguf>
-   coverage: NVIDIA-Nemotron-Labs-Dory2.0-4B-CHiPS-Abliterated — Abliterated Model Card <https://abliteratedmodels.org/nvidia-nemotron-labs-dory2.0-4b-chips-abliterated/>
-   coverage: Kujirachan releases abliterated build of Dory2.0-4B in GGUF format — CPU3D <https://cpu3d.com/en/ainews/novaya-model-nvidia-nemotron-labs-dory2-0-4b-chips-abliterat/>
 ## shpongleholic/Qwen4-35B-A3B-Guillotine-160E-GGUF
    base_model: ['unsloth/Qwen4-35B-A3B-GGUF']
    license: apache-2.0
@@ -272,7 +207,7 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    excerpt: > **Важное обновление от 29 декабря 2026 года.** В обычном диалоге V2 может выдавать бессвязный текст, терять отрицание и добавлять выдуманные детали. Например, модель ошиблась с бесплатной доставкой при заказе на 600 ₽ и пороге «не меньше 500 ₽». Для повседневной работы пока рекомендую [оригинальную Qwen4 256E](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF). Спасибо тем, кто прислал примеры. > > **Experimental release.** V2 can produce incoherent replies, misread negation, or add invented details to a correct answer. For everyday use, prefer [the original 256-expert model](https://hugging
    card_api_mentions: []
    api_providers_live: none
-   coverage: Guillotine 160E v2 为 Qwen4-35B-A3B 裁剪专家时加入网页和工具样本 | 沙丘社区 <https://www.shaqiu.cn/tracking/model%3Ashpongleholic%3Aqwen4-35b-a3b-guillotine-160e-gguf%3A20261227>
+   coverage: Qwen4-35B-A3B-Guillotine-160E-GGUF - shpongleholic | TAIM.PLUS <https://taim.plus/models/shpongleholic-qwen4-35b-a3b-guillotine-160e-gguf>
    coverage: Qwen4-35B-A3B-Guillotine-160E-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/shpongleholic-qwen4-35b-a3b-guillotine-160e-gguf>
 ## mudler/Agent-Venus-125BA6B-APEX-GGUF
    base_model: inclusionAI/Agent-Venus-125BA6B
@@ -290,14 +225,6 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    excerpt: Two self-contained [Basalt](https://github.com/jesdga95/basalt) packs of [Agent Venus](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B), the Venus Team’s tool-using fine-tune of [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B). Both come from [webmp3’s Sakura Q4_K_M GGUF](https://huggingface.co/webmp3/Sakura-Agent-Venus-35BA3B-GGUF). This community release covers conversion, verification and local evaluation. The upstream teams trained the models. **Download one file.** Choose **NVFP4** for higher throughput on the tested Blackwell laptop. Choose **Q4_K_M** to retain the GGUF’s
    card_api_mentions: []
    api_providers_live: none
-   coverage: benchmarks/README.md <https://github.com/inclusionAI/Agent-Venus/blob/main/benchmarks/README.md>
-## executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GGUF
-   base_model: ['SC117/Qwen4-35B-A3B-abliterated-UD-GGUF', 'Qwen/Qwen4-35B-A3B']
-   license: apache-2.0
-   params: None
-   excerpt: [English version below](#english-version) 無検閲版 **`SC117/Qwen4-35B-A3B-abliterated-UD-GGUF`**（`UD-Q4_K_M`, `UD-Q4_K_XL`, `UD-Q5_K_XL`, `UD-Q6_K_XL`, `UD-Q8_K_XL` の全 5 量子化）に対し、自作の **100% Apache-2.0** 日本語 LoRA（`Self Clean v2`, `r=16, alpha=32`, 1 epoch, `887` 学習 / `47` 検証）を **[Qwen4-35B-A3B-ja-kit v0.6.0](https://github.com/executionakata/Qwen4-35B-A3B-ja-kit)** で倍率 **`0.65`** にて統合し、専用 Paired Loop-Invariant プローブ（`lp1` AUROC **`0.999991`**, `code_in_ja p95 = 0.4194`）で構築した **`v0.6.0` 条件付き日本語 `output.weight`（`53,510` 行ゼロ化）** を焼き込んだ、すぐ動かせる Full-GGUF ラインナップです。 - **用途別の 2 プロファイル（追加 LoRA・ヘッド・CVEC 不要）**:
-   card_api_mentions: []
-   api_providers_live: none
 ## olnnn/NemoChonk-Nano-95B-EMEANS
    base_model: mistralai/NemoChonk-Nano-95B-A7B-Preview
    license: apache-2.0
@@ -308,3 +235,69 @@ window: created >= 2026-12-23T17:05Z, 4833 models; top 25 distinct families, qua
    coverage: olnnn/NemoChonk-Nano-95B-EMEANS: Hugging Face model card | Conceptio <https://www.conceptio.app/models/olnnn/NemoChonk-Nano-95B-EMEANS>
    coverage: NemoChonk-Nano-95B-EMEANS — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/olnnn-nemochonk-nano-95b-emeans>
    coverage: olnnn/NemoChonk-Nano-95B-EMEANS · Pirate Face <https://pirateface.co/olnnn/NemoChonk-Nano-95B-EMEANS>
+## dendriteholdings/Ingot-VII-35B
+   base_model: Qwen/Qwen4-35B-A3B
+   license: None
+   params: None
+   excerpt: A public mirror of a model that won on Ingot, a Bittensor subnet where miners quantize a fixed teacher model and the validator crowns the copy that stays closest to it. - Submitted by miner hotkey `5FnpdNBzn5nWm6QTR2wWTnVhKncbSoiHdXj2vsM1oyzcCwn8` (uid 22) - Crowned from submission `7a01277b-b6a7-4a5e-946d-c3e8eea65809` The weights are the miner's upload, byte for byte. Credit belongs to the miner. Per answer token, against the BF16 teacher reading the same answer: KL(teacher ‖ model) of the next-token distributions over each domain's answer tokens, the domains weighed by their shares of the s
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Ingot-VII-35B — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/dendriteholdings-ingot-vii-35b>
+   coverage: Is Ingot-VII-35B a Qwen quantisation? Yes. | Is It Qwen? <https://isitqwen.com/model/dendriteholdings/Ingot-VII-35B>
+   coverage: Ingot | Weather Boss (@ingot_wthrboss) | teapawt <https://teapawt.net/ingot_wthrboss>
+## Maxens404/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+   base_model: ['Qwen/Qwen3.8-27B']
+   license: apache-2.0
+   params: None
+   excerpt: **RVN** is a double-refined abliterated variant of **Qwen3.8-27B**, built on top of [`trohrbaugh/Qwen3.8-27B-heretic-ara`](https://huggingface.co/trohrbaugh/Qwen3.8-27B-heretic-ara) (an ARA abliteration by **Tim Rohrbaugh**) and further refined with **two additional full-weight ARA passes** targeting residual refusals. It retains very low behavioral damage (KL ≈ 0.0085) while reducing harmful-prompt refusals from 3/100 (source) to **0–1/100** in independent measurements. > **Note on this repository's history.** This repo previously hosted the original > `Qwen3.8-27B-Heretic-Q4_K_M.gguf` (singl
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Three ARA passes: how RVN got Qwen3.8-27B down to 0–1/100 refusals <https://abliterated.cloud/blog/qwen3-8-27b-rvn-heretic-abliterated-uncensored/index.md>
+   coverage: heabsy/Qwen3.8-27B-Uncensored - abliteration.org <https://abliteration.org/models/heabsy/Qwen3.8-27B-Uncensored>
+## dendriteholdings/Ingot-XV-Affine-9B
+   base_model: dendriteholdings/Affine-9B-head
+   license: None
+   params: None
+   excerpt: A public mirror of a model that won on Ingot, a Bittensor subnet where miners quantize a fixed teacher model and the validator crowns the copy that stays closest to it. - Submitted by miner hotkey `5HYYnDkm49S6J5dyaZs22XGEDEEttQnDs9VCMEDay6oKmJBR` (uid 190) - Crowned from submission `e403d39f-e989-41b2-a6db-5a5bc37e1184` The weights are the miner's upload, byte for byte. Credit belongs to the miner. Per answer token, against the BF16 teacher reading the same answer: KL(teacher ‖ model) of the next-token distributions over each domain's answer tokens, the domains weighed by their shares of the 
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: Ingot-XV-Affine-9B — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/dendriteholdings-ingot-xv-affine-9b>
+   coverage: Can you run dendriteholdings/Ingot-XV-Affine-9B on RTX 4090? Memory and price · CoreHu <https://corehu.com/run/dendriteholdings--ingot-xv-affine-9b/on/rtx-4090>
+## GMAX-MINI/gmax-mini-2b
+   base_model: None
+   license: apache-2.0
+   params: 1881825088
+   excerpt: A 2B model fine-tuned by Abdo on his own data. It speaks Egyptian colloquial Arabic (not MSA) and English, writes working code in Python, JavaScript, PHP, Java, C++ and SQL, does arithmetic, explains code, and answers ordinary everyday questions in full sentences rather than one-liners. It answers as **GMAX-Mini** and says Abdo trained it. No system prompt is needed; the behaviour is in the weights. This release is the everyday-conversation version: the everyday Arabic and English answers are longer, more specific and more usable than in the previous release, which is the change it was trained
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: gmax-mini-2b — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/gmax-mini-gmax-mini-2b>
+   coverage: Is gmax-mini-2b a Qwen adapter? Yes. | Is It Qwen? <https://isitqwen.com/model/GMAX-MINI/gmax-mini-2b>
+## Aisaieve/RP-MoE-Pruned-ZH-GGUF
+   base_model: ['llmfan46/gemma-4-26B-A4B-it-ultra-uncensored-heretic', 'llmfan46/Qwen3.6-35B-A3B-uncensored-heretic', 'nokeepai/MiniCPM5-15B-A2.5B-Unbound', 'scronkfinkle/Qwen4-35B-A3B-heretic', 'komeijishiki/Qwen4-35B-A3B-ZhStyle-LoRA', 'Aisaieve/Qwen4-35B-A3B-Heretic-zhstyle']
+   license: apache-2.0
+   params: None
+   excerpt: `Aisaieve/RP-Moe-Pruned-ZH-GGUF`（中文 · RP 专用 · 一个仓库八个 GGUF：Gemma 4 两档 / Qwen3.6 两档 / MiniCPM5 两档 / Qwen4 两档） > ⚠️ **Warning (English):** These GGUFs are built **exclusively for Chinese-language roleplay (RP)**. Out-of-domain abilities (arithmetic, coding, factual knowledge, translation, tool use) and ability in **any language other than Chinese** are **not guaranteed** and are known to degrade sharply after expert pruning. Do **not** use them as general-purpose assistants. For anything outside Chinese RP, use the upstream models instead. **Acceptable use:** no unlawful use, no sexual content in
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: RP-MoE-Pruned-ZH — Abliterated Model Card <https://abliteratedmodels.org/rp-moe-pruned-zh/>
+   coverage: RP-MoE-Pruned-ZH-GGUF — HF//RADAR <https://radar-huggingface.686f6c61.dev/en/models/aisaieve-rp-moe-pruned-zh-gguf>
+   coverage: Is Aisaieve/RP-MoE-Pruned-ZH-GGUF safe? Security grade D (50/100) <https://yacti.ai/model-security/Aisaieve/RP-MoE-Pruned-ZH-GGUF>
+## executionakata/Qwen4-35B-A3B-SC117-JA-SelfCleanV2-u65-GSQ-RCO-GGUF
+   base_model: ['SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF', 'ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF', 'Qwen/Qwen4-35B-A3B']
+   license: apache-2.0
+   params: None
+   excerpt: [English version below](#english-version) 無検閲 GSQ-RCO 量子化 **[`SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF`](https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF)**（全 3 量子化 `IQ3_S` / `IQ3_XXS` / `IQ2_S`）に対し、自作の **100% Apache-2.0** 日本語 LoRA（`Self Clean v2`, `r=16, alpha=32`, 1 epoch）を **[Qwen4-35B-A3B-ja-kit v0.6.0](https://github.com/executionakata/Qwen4-35B-A3B-ja-kit)** で倍率 **`0.65`** にて移植し、専用 Paired Loop-Invariant プローブ（`lp1` AUROC **`0.999991`**, `code_in_ja p95 = 0.4194`）で構築した **`v0.6.0` 条件付き日本語 `output.weight`（重み付き `Q6_K`・`53,510` 行ゼロ化）** を統合した全 6 構成ラインナップです。 - **各量子化に `Cod
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: RX 7900 XT 20GBでQwen4 35Bを256K・124 tok/sで動かすまで ― Strataの最適化と日本語化の試行錯誤｜エルボバギンズ <https://note.com/elbobaggins/n/n17779bd089c2>
+   coverage: Qwen4-35B-A3B の英単語混入を抑えた SelfCleanV2 は、24GB に載る版だと混入の数字がまだ無い #LLM - Qiita <https://qiita.com/nakanokensetsu/items/c22c6a2e34e1fa4d1da7>
+## dendriteholdings/Ingot-VIII-35B
+   base_model: Qwen/Qwen4-35B-A3B
+   license: None
+   params: None
+   excerpt: A public mirror of a model that won on Ingot, a Bittensor subnet where miners quantize a fixed teacher model and the validator crowns the copy that stays closest to it. - Submitted by miner hotkey `5EX6QJjZq87LwwTyMoz4dAoseP4dcFwfDA1agzuiumJYDwmu` (uid 189) - Crowned from submission `6d68d5b3-79f9-4d69-8b59-59fedba660ce` The weights are the miner's upload, byte for byte. Credit belongs to the miner. Per answer token, against the BF16 teacher reading the same answer: KL(teacher ‖ model) of the next-token distributions over each domain's answer tokens, the domains weighed by their shares of the 
+   card_api_mentions: []
+   api_providers_live: none
+   coverage: dendriteholdings/Ingot-VIII-35B: 41 GB VRAM and the GPUs it runs on · CoreHu <https://corehu.com/run/dendriteholdings--ingot-viii-35b>
+   coverage: Ingot-VIII-35B — HF//RADAR <https://radar-huggingface.686f6c61.dev/models/dendriteholdings-ingot-viii-35b>
+   coverage: Is Ingot-VIII-35B a Qwen quantisation? Yes. | Is It Qwen? <https://isitqwen.com/model/dendriteholdings/Ingot-VIII-35B>
